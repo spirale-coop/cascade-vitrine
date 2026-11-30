@@ -87,12 +87,6 @@ Pour une facture réglée par prélèvement SEPA, l'e-mail qui l'accompagne anno
 
 Si une souscription est annulée après l'envoi du contrat ou de l'avenant, le lien de signature n'affiche plus une erreur « introuvable » : le contributeur voit que le document a été annulé et qu'il n'a rien à faire.
 
-## 23 novembre 2026
-
-### Contrat PDF : le texte avant les annexes :changelog-tag{type="fix"}
-
-Le PDF d'un contrat commence désormais par le texte du contrat et ses zones de signature, suivis des annexes dans l'ordre configuré sur le modèle.
-
 ## 20 novembre 2026
 
 ### Prélèvement calé sur l'échéance de la facture :changelog-tag{type="feature"}

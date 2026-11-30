@@ -87,12 +87,6 @@ For an invoice paid by SEPA direct debit, the accompanying e-mail now announces 
 
 If a subscription is cancelled after the contract or amendment was sent, the signature link no longer shows a "not found" error: the contributor sees that the document was cancelled and that there is nothing for them to do.
 
-## 23 November 2026
-
-### Contract PDF: the text before the appendices :changelog-tag{type="fix"}
-
-A contract PDF now starts with the contract text and its signature areas, followed by the appendices in the order set on the model.
-
 ## 20 November 2026
 
 ### Direct debit aligned with the invoice due date :changelog-tag{type="feature"}
