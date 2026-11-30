@@ -1,9 +1,7 @@
 <script setup lang="ts">
-const localePath = useLocalePath()
 const i18n = useI18n()
 const locale = i18n.locale
 const { terms } = useGlossary()
-const { articles } = await useAideNav()
 
 useSeoMeta({
   title: () => `${i18n.t('aide.glossary.title')} — ${i18n.t('aide.seoSuffix')}`,
@@ -42,16 +40,6 @@ const groups = computed(() => {
   }
   return [...map.entries()]
 })
-
-const articleBySlug = computed(() =>
-  new Map(articles.value.map(a => [a.path.split('/').pop() as string, a]))
-)
-
-function linkedArticles(t: GlossaryTerm) {
-  return t.articles
-    .map(slug => articleBySlug.value.get(slug))
-    .filter(a => a && a.status !== 'draft') as AideArticle[]
-}
 </script>
 
 <template>
@@ -115,18 +103,6 @@ function linkedArticles(t: GlossaryTerm) {
             <p v-if="t.values" class="mt-2 text-sm">
               <span class="font-medium text-highlighted">{{ $t('aide.glossary.values') }}</span>
               <span class="text-muted"> {{ t.values }}</span>
-            </p>
-
-            <p v-if="linkedArticles(t).length" class="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm">
-              <span class="text-muted">{{ $t('aide.glossary.see') }}</span>
-              <NuxtLink
-                v-for="a in linkedArticles(t)"
-                :key="a.path"
-                :to="localePath(a.path)"
-                class="text-primary hover:underline"
-              >
-                {{ a.title }}
-              </NuxtLink>
             </p>
           </article>
         </div>
