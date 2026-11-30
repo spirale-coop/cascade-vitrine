@@ -13,6 +13,96 @@ description: Ce document retrace les évolutions et corrections apportées à l'
 ::
 
 ::page-prose
+## 29 novembre 2026
+
+### Plusieurs réservations d'un même contributeur sur un modèle ponctuel :changelog-tag{type="feature"}
+
+Un même contributeur peut désormais avoir plusieurs souscriptions à un modèle ponctuel : deux événements dans le mois, deux réservations de salle à des dates différentes. Créez-les une à une ou par invitation en masse, où la même adresse peut figurer sur plusieurs lignes. Sur un modèle récurrent ou permanent, un contributeur déjà souscrit reste refusé, comme avant.
+
+## 28 novembre 2026
+
+### Facturation automatique : pas de factures du passé à l'activation :changelog-tag{type="fix"}
+
+Activer « Facturer automatiquement … jours avant » sur un modèle existant ne facture plus d'un coup toutes ses anciennes contributions : seules celles datées à partir du jour de l'activation sont facturées automatiquement. Les plus anciennes restent à facturer à la main, comme avant.
+
+## 27 novembre 2026
+
+### Reçus fiscaux pour les dons :changelog-tag{type="feature"}
+
+Cascade émet désormais les reçus fiscaux de vos donateurs. Indiquez dans les réglages de la cascade que votre organisation peut en délivrer et saisissez son objet statutaire, puis choisissez « Reçu fiscal » sur vos modèles de souscription à 0 % de TVA. Dès qu'une contribution est entièrement payée, le reçu numéroté part par e-mail au donateur avec son PDF, et vous le retrouvez dans la liste des contributions. Réservé aux organisations établies en France.
+
+### Ressources : décrivez vos salles et vos équipements :changelog-tag{type="feature"}
+
+Premier pas vers la réservation de salles : la nouvelle entrée « Ressources » du menu vous permet de décrire vos types de ressources (salles de réunion, postes de coworking…) et leurs caractéristiques (étage, surface, équipements…). Pour chaque type, choisissez sa disponibilité : illimitée, exclusive ou avec une capacité (une salle de 12 places, une autre de 40). Types et ressources s'archivent et se restaurent à tout moment.
+
+### Créneaux à l'heure sur les modèles ponctuels :changelog-tag{type="feature"}
+
+Un modèle ponctuel peut désormais se réserver « À l'heure » plutôt qu'à la journée : vous saisissez une date et une heure de début et de fin, sur un ou plusieurs jours. Le créneau apparaît avec ses heures dans la liste des souscriptions, sur le contrat et sur la facture.
+
+### Montant fixé dans le modèle de souscription :changelog-tag{type="feature"}
+
+Un modèle de souscription peut maintenant porter son propre prix : choisissez « Fixé dans le modèle » et indiquez un prix HT, ou activez « Gratuit ». Chaque nouvelle souscription reçoit ce prix, qu'elle soit créée par vous, par le contributeur ou par invitation en masse. Changer le prix du modèle ne vaut que pour les nouvelles souscriptions.
+
+### Forme juridique, capital et registre sur vos factures :changelog-tag{type="feature"}
+
+Vos factures portent désormais les mentions légales liées à votre forme juridique : la forme (SAS, association, ASBL…), le capital social, la ville du greffe (RCS) ou le tribunal de l'entreprise (RPM), et « En liquidation » le cas échéant. Renseignez-les dans la nouvelle section « Identité légale » des réglages de la cascade : Cascade ne demande que les mentions qui concernent votre pays et votre forme. Si votre organisation est déjà inscrite, elles vous seront demandées à la prochaine modification de vos réglages.
+
+### Montant de TVA et communication structurée belge sur les factures :changelog-tag{type="feature"}
+
+Chaque facture et chaque avoir indique désormais le montant de la TVA en euros, à côté de son taux, et un avoir rappelle la date de la facture qu'il corrige. Pour les organisations belges, une facture payable par virement demande une communication structurée (+++123/4567/89002+++), pour rapprocher plus facilement les paiements reçus.
+
+### Confirmation du mandat SEPA par e-mail :changelog-tag{type="feature"}
+
+Dès qu'un contributeur a signé son mandat de prélèvement SEPA, il reçoit un e-mail de confirmation avec le nom de votre organisation, votre identifiant créancier, la référence du mandat, les 4 derniers chiffres de son IBAN et la date de signature. Il garde ainsi une trace écrite de son mandat avant le premier prélèvement.
+
+### Numéro de TVA vérifié à la saisie :changelog-tag{type="improvement"}
+
+Une faute de frappe dans un numéro de TVA français ou belge est désormais repérée dès la saisie, plutôt qu'au moment de facturer : Cascade vérifie sa forme, sa clé de contrôle et sa cohérence avec le pays de l'organisation. Le champ reste facultatif.
+
+### Le contrat présenté comme sur le PDF pendant sa rédaction :changelog-tag{type="improvement"}
+
+Quand vous rédigez un contrat, un avenant ou un modèle de contrat, votre texte est maintenant posé sur une feuille, avec au-dessus le bloc des parties (logo, représentant, SIRET, adresse) et en dessous les signatures, comme sur le PDF. Vous voyez ce que Cascade ajoute de lui-même et ce qu'il est inutile de répéter.
+
+### Une souscription reste active jusqu'au soir de son dernier jour :changelog-tag{type="fix"}
+
+Une souscription passait « Terminée » dès le matin de son dernier jour, alors que ce jour est compris. Elle reste désormais active jusqu'au soir, et modifiable ce jour-là.
+
+### Montants avec deux décimales sur les factures :changelog-tag{type="fix"}
+
+Un montant avec des centimes s'affiche désormais avec deux décimales sur les factures et dans les messages : « 13,40 € » et non plus « 13,4 € ». Un montant rond reste sans décimale (« 150 € »).
+
+### Interface entièrement en français :changelog-tag{type="fix"}
+
+Les derniers textes qui apparaissaient en anglais dans l'interface (« Search… » dans les listes déroulantes, pagination, messages quand une liste est vide…) sont désormais en français, y compris sur les pages de connexion et de signature.
+
+## 25 novembre 2026
+
+### Date du prélèvement annoncée dans l'e-mail de facture :changelog-tag{type="improvement"}
+
+Pour une facture réglée par prélèvement SEPA, l'e-mail qui l'accompagne annonce désormais la date du prélèvement et la référence du mandat : le contributeur sait quand son compte sera débité sans avoir à ouvrir le PDF.
+
+## 24 novembre 2026
+
+### Une page claire quand le contrat à signer a été annulé :changelog-tag{type="improvement"}
+
+Si une souscription est annulée après l'envoi du contrat ou de l'avenant, le lien de signature n'affiche plus une erreur « introuvable » : le contributeur voit que le document a été annulé et qu'il n'a rien à faire.
+
+## 23 novembre 2026
+
+### Contrat PDF : le texte avant les annexes :changelog-tag{type="fix"}
+
+Le PDF d'un contrat commence désormais par le texte du contrat et ses zones de signature, suivis des annexes dans l'ordre configuré sur le modèle.
+
+## 20 novembre 2026
+
+### Prélèvement calé sur l'échéance de la facture :changelog-tag{type="feature"}
+
+Le délai de prélèvement se règle maintenant par rapport à l'échéance de la facture : « Prélever … jours après l'échéance de la facture », un nombre négatif prélevant avant. Avec des conditions « 30 jours fin de mois », vos contributeurs ne sont plus prélevés avant la date annoncée sur leur facture. Le prélèvement fonctionne aussi avec la facturation manuelle, et un exemple de dates s'affiche sous le champ.
+
+### Factures en prélèvement : mention du prélèvement et repli sur le virement :changelog-tag{type="feature"}
+
+Une facture réglée par prélèvement indique désormais le montant et la date du prélèvement, les 4 derniers chiffres du compte, la référence du mandat et votre identifiant créancier, comme l'exige la réglementation. Si le contributeur n'a pas encore de mandat au moment de la facturation, la contribution passe en virement plutôt que de n'être jamais prélevée, et un avertissement le signale dans la liste des contributions.
+
 ## 19 novembre 2026
 
 ### Export comptable des ventes vers Pennylane :changelog-tag{type="feature"}

@@ -13,6 +13,96 @@ description: This document tracks the improvements and fixes made to the applica
 ::
 
 ::page-prose
+## 29 November 2026
+
+### Several bookings by the same contributor on a one-off model :changelog-tag{type="feature"}
+
+The same contributor can now have several subscriptions to a one-off model: two events in the month, two room bookings on different dates. Create them one by one or through bulk invitation, where the same address can appear on several rows. On a recurring or permanent model, a contributor who is already subscribed is still refused, as before.
+
+## 28 November 2026
+
+### Automatic invoicing: no past invoices on activation :changelog-tag{type="fix"}
+
+Turning on "Invoice automatically … days before" on an existing model no longer invoices all its past contributions at once: only those dated from the day of activation onwards are invoiced automatically. Older ones are still invoiced by hand, as before.
+
+## 27 November 2026
+
+### Tax receipts for donations :changelog-tag{type="feature"}
+
+Cascade now issues tax receipts to your donors. State in the cascade settings that your organization can issue them and enter its statutory purpose, then choose "Tax receipt" on your subscription models at 0% VAT. As soon as a contribution is fully paid, the numbered receipt is e-mailed to the donor with its PDF, and you find it in the contributions list. Available to organizations based in France.
+
+### Resources: describe your rooms and equipment :changelog-tag{type="feature"}
+
+A first step towards room booking: the new "Resources" menu entry lets you describe your resource types (meeting rooms, coworking desks…) and their characteristics (floor, surface area, equipment…). For each type, choose its availability: unlimited, exclusive or with a capacity (one room for 12 people, another for 40). Types and resources can be archived and restored at any time.
+
+### Hourly slots on one-off models :changelog-tag{type="feature"}
+
+A one-off model can now be booked "By the hour" instead of by the day: you enter a start and end date and time, over one or several days. The slot shows with its times in the subscriptions list, on the contract and on the invoice.
+
+### Price set in the subscription model :changelog-tag{type="feature"}
+
+A subscription model can now carry its own price: choose "Set in the model" and enter a price excluding VAT, or turn on "Free". Every new subscription gets this price, whether it is created by you, by the contributor or through bulk invitation. Changing the model's price only applies to new subscriptions.
+
+### Legal form, share capital and register on your invoices :changelog-tag{type="feature"}
+
+Your invoices now carry the legal mentions tied to your legal form: the form (SAS, association, ASBL…), the share capital, the registry city (RCS) or the enterprise court (RPM), and "In liquidation" where relevant. Fill them in from the new "Legal identity" section of the cascade settings: Cascade only asks for the mentions that apply to your country and form. If your organization is already registered, you will be asked for them the next time you edit your settings.
+
+### VAT amount and Belgian structured communication on invoices :changelog-tag{type="feature"}
+
+Every invoice and credit note now shows the VAT amount in euros next to its rate, and a credit note recalls the date of the invoice it corrects. For Belgian organizations, an invoice paid by bank transfer asks for a structured communication (+++123/4567/89002+++), making incoming payments easier to match.
+
+### SEPA mandate confirmation by e-mail :changelog-tag{type="feature"}
+
+As soon as a contributor has signed their SEPA direct debit mandate, they receive a confirmation e-mail with your organization's name, your creditor identifier, the mandate reference, the last 4 digits of their IBAN and the signature date. They keep a written record of their mandate before the first debit.
+
+### VAT number checked on entry :changelog-tag{type="improvement"}
+
+A typo in a French or Belgian VAT number is now caught as soon as it is entered, rather than at invoicing time: Cascade checks its format, its check digits and that it matches the organization's country. The field remains optional.
+
+### The contract shown as on the PDF while you write it :changelog-tag{type="improvement"}
+
+When you write a contract, an amendment or a contract template, your text now sits on a sheet, with the parties block above it (logo, representative, SIRET, address) and the signatures below, as on the PDF. You see what Cascade adds by itself and what there is no need to repeat.
+
+### A subscription stays active until the end of its last day :changelog-tag{type="fix"}
+
+A subscription switched to "Ended" on the morning of its last day, although that day is included. It now stays active until the evening, and can still be edited that day.
+
+### Amounts with two decimals on invoices :changelog-tag{type="fix"}
+
+An amount with cents now shows two decimals on invoices and in messages: "€13.40" instead of "€13.4". A round amount stays without decimals ("€150").
+
+### Interface fully in French :changelog-tag{type="fix"}
+
+The last texts that appeared in English in the interface ("Search…" in drop-down lists, pagination, empty-list messages…) are now in French, including on the login and signature pages.
+
+## 25 November 2026
+
+### Debit date announced in the invoice e-mail :changelog-tag{type="improvement"}
+
+For an invoice paid by SEPA direct debit, the accompanying e-mail now announces the debit date and the mandate reference: the contributor knows when their account will be debited without opening the PDF.
+
+## 24 November 2026
+
+### A clear page when the contract to sign was cancelled :changelog-tag{type="improvement"}
+
+If a subscription is cancelled after the contract or amendment was sent, the signature link no longer shows a "not found" error: the contributor sees that the document was cancelled and that there is nothing for them to do.
+
+## 23 November 2026
+
+### Contract PDF: the text before the appendices :changelog-tag{type="fix"}
+
+A contract PDF now starts with the contract text and its signature areas, followed by the appendices in the order set on the model.
+
+## 20 November 2026
+
+### Direct debit aligned with the invoice due date :changelog-tag{type="feature"}
+
+The direct debit delay is now set relative to the invoice due date: "Debit … days after the invoice due date", a negative number debiting before it. With "30 days end of month" terms, your contributors are no longer debited before the date stated on their invoice. Direct debit also works with manual invoicing, and an example of the dates shows under the field.
+
+### Direct debit invoices: debit notice and fallback to bank transfer :changelog-tag{type="feature"}
+
+An invoice paid by direct debit now states the debit amount and date, the last 4 digits of the account, the mandate reference and your creditor identifier, as regulations require. If the contributor has no mandate yet at invoicing time, the contribution switches to bank transfer rather than never being debited, and a warning flags it in the contributions list.
+
 ## 19 November 2026
 
 ### Sales accounting export to Pennylane :changelog-tag{type="feature"}
