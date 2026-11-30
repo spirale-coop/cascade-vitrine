@@ -14,7 +14,14 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       // Shows the help center (/aide) button in the header and mobile menu.
-      helpCenterLink: true
+      helpCenterLink: true,
+      // Self-hosted Umami (cookieless audience measurement). The script is only
+      // added to the pages when both values are set, e.g.
+      // scriptUrl: 'https://stats.cascade.coop/script.js'.
+      umami: {
+        scriptUrl: '',
+        websiteId: ''
+      }
     }
   },
   nitro: {

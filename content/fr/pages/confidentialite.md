@@ -45,11 +45,18 @@ Si vous nous écrivez, nous conservons votre adresse e-mail et le contenu de vot
 
 ### Hébergement et protection du site
 
-Le site est servi par **OVH** et passe par **Cloudflare**, qui le protège et accélère son affichage. Pour envoyer les pages à votre navigateur, ces prestataires reçoivent votre adresse IP et les informations techniques de votre requête. Nous ne mesurons pas la fréquentation du site et n'utilisons aucun outil de statistiques.
+Le site est servi par **OVH** et passe par **Cloudflare**, qui le protège et accélère son affichage. Pour envoyer les pages à votre navigateur, ces prestataires reçoivent votre adresse IP et les informations techniques de votre requête.
 
 - **Pourquoi :** diffuser le site et le protéger contre les attaques.
 - **Sur quelle base :** notre intérêt légitime à assurer la disponibilité et la sécurité du site.
 - **Prestataires :** OVH SAS et Cloudflare, Inc.
+
+### Mesure d'audience
+
+Pour savoir quelles pages sont lues et comment les visiteurs arrivent sur le site, nous utilisons **Umami**, un outil de statistiques libre que nous hébergeons nous-mêmes : les données ne sont transmises à aucun tiers. Umami ne dépose pas de cookie et n'enregistre pas votre adresse IP. Il enregistre la page consultée, le site d'où vous venez, votre type d'appareil, votre navigateur, votre langue et votre pays, déduit de votre adresse IP sans la conserver. Les visites ne sont pas rattachées à une personne : nous n'en tirons que des statistiques globales. Si votre navigateur envoie le signal « Do Not Track », votre visite n'est pas comptée.
+
+- **Pourquoi :** connaître la fréquentation du site et améliorer son contenu.
+- **Sur quelle base :** notre intérêt légitime à mesurer l'audience du site, dans les conditions où la CNIL dispense ces outils de consentement.
 
 ### Préférence d'affichage
 
@@ -62,6 +69,7 @@ Ce site **ne dépose pas de cookies de suivi ni de cookies publicitaires**, c'es
 ## Combien de temps conservons-nous vos données ?
 
 - **Messages et demandes de rendez-vous :** 3 ans après le dernier contact
+- **Statistiques de fréquentation :** 25 mois
 
 ## Qui reçoit vos données ?
 
