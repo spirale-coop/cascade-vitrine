@@ -72,7 +72,7 @@ The documents are only requested when the contract is signed. Here is the journe
 - If you switch a model to **Adhésion simple** (Simple membership), the list of documents is emptied on saving.
 - The documents are never requested with [Add a contract without a signature (already signed on paper)](/en/aide/contrats-et-signature/ajouter-un-contrat-sans-signature).
 - The list is read from the model when the contributor opens the signing page: changing the list therefore also affects contracts already sent but not yet signed. Do not count on it to retrieve a missing document from a contributor who has already signed. A document already uploaded stays saved under its name, even if you later remove or rename the row.
-- The link received by the contributor expires 10 days after the subscription's effective date. See [Resend the invitation to sign](/en/aide/contrats-et-signature/relancer-l-invitation-a-signer): for now, resending the invitation generates a link that keeps this same deadline.
+- The link received by the contributor expires 10 days after the subscription's effective date. Resending the invitation generates a new link: while the effective date is still ahead, it keeps the same deadline; if that date has already passed, it is valid for 10 days from the resend. See [Resend the invitation to sign](/en/aide/contrats-et-signature/relancer-l-invitation-a-signer).
 - The "documents to approve" email goes to a single manager, the first one of the organization, not to all of them: the other managers simply see the entry in the menu.
 - A file sent by the contributor but never submitted with their signature is deleted automatically, between 24 and 48 hours after it was uploaded (see [What Cascade does every day](/en/aide/general/ce-que-cascade-fait-chaque-jour)).
 
@@ -83,7 +83,7 @@ The documents are only requested when the contract is signed. Here is the journe
 Not for now. Everything you add to the list must be uploaded before signing. If a document is only useful in some cases, request it separately, outside Cascade.
 :::
 :::accordion-item{label="The contributor can no longer open the upload page."}
-Check the effective date of their subscription: their link expires 10 days after it. Resending the invitation does not extend this deadline for now.
+Check the effective date of their subscription: their link expires 10 days after it. If that date has already passed, resend the invitation: the new link is valid for 10 days from the resend.
 :::
 :::accordion-item{label="I added a document while some contributors have already signed: will it be requested again?"}
 No, a contributor who has already signed is not asked again, unless one of their documents is rejected. Ask them for the document directly.

@@ -70,6 +70,8 @@ This section only appears if the subscription model's sending method is **Factur
 
 Both are taken from the subscription model; your changes only apply to this contribution.
 
+If your organization has defined its accounting accounts or budget codes (in the Cascade settings), two optional lists appear: **Compte comptable** (Accounting account) and **Code budget** (Budget code). They are prefilled with those of the subscription model; for a credit note, choosing the corrected contribution prefills them with that contribution's values. This choice can no longer be changed after creation.
+
 ![The Invoicing section](/aide/creer-une-contribution-ou-un-avoir/contribution-avoir-main-06-facturation.png)
 
 ### 7. Create the contribution

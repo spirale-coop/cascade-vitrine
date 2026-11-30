@@ -12,9 +12,7 @@ const cards = computed(() => [
     icon: m.icon,
     description: m.description,
     to: `/aide/${m.slug}`,
-    badge: m.readable
-      ? { label: t('aide.hub.guidesOf', { x: m.readable, y: m.articles.length }, m.articles.length), color: 'primary' as const }
-      : { label: t('aide.hub.comingSoon'), color: 'neutral' as const }
+    badge: m.readable ? undefined : { label: t('aide.hub.comingSoon'), color: 'neutral' as const }
   })),
   {
     key: 'glossaire',

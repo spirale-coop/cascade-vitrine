@@ -7,7 +7,7 @@ actors: ["Gérant"]
 enBref: "Change les réglages d'un modèle de souscription déjà créé : TVA, facturation, moyen de paiement par défaut, contrat, avenants… Les souscriptions, contributions et factures existantes ne sont pas réécrites : seule la suite tient compte des nouveaux réglages."
 where: "Modèles de souscription › (le modèle) › Enregistrer les modifications"
 status: review
-needs: ["creer-un-modele-de-souscription"]
+needs: ["creer-un-modele-de-souscription", "consulter-la-liste-des-modeles"]
 glossary: ["avenant", "contrat", "contribution", "date-de-fin-par-defaut-des-souscriptions", "delai-avant-facturation", "delai-de-prelevement", "facture", "modele-d-avenant", "modele-de-contrat", "modele-de-souscription", "moyen-de-paiement-par-defaut", "souscription", "taux-de-tva"]
 video: ""
 videoStatus: none

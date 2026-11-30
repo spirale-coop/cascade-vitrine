@@ -25,14 +25,23 @@ videoStatus: none
 In the menu, click **Souscriptions** (Subscriptions). The list shows one row per subscription: the contributor, the subscription model, the first effective date, the end date, the status and the amount. If a subscription has several versions, it still takes up only one row, and it is its most recent version that is summarized.
 
 A small document icon, with no column title, marks subscriptions with a contract: hover over it to read **Avec contrat** (With contract), or **Avec contrat et avenants** (With contract and amendments) when the subscription already has several versions.
+
+![The list of subscriptions and the Souscriptions (Subscriptions) menu entry](/aide/consulter-et-filtrer-les-souscriptions/souscriptions-liste-01-ouvrir.png)
+
 ### 2. Find a subscription with the search
 
 Type a few letters in the **Rechercher…** (Search…) field. The list updates by itself, without validating, and keeps only the subscriptions whose contributor name or subscription model name contains this text (upper and lower case do not matter). Clear the field to see the whole list again.
+
+![The search « Lambda » keeps only one subscription](/aide/consulter-et-filtrer-les-souscriptions/souscriptions-liste-02-recherche.png)
+
 ### 3. Sort the columns
 
 Click a column header to sort the list: **Contributeur** (Contributor), **Modèle de souscription** (Subscription model), **Date de première prise d'effet** (First effective date), **Date de fin** (End date) or **Statut** (Status). A first click sorts in ascending order, a second in descending order; the header icon shows the current sort direction. Sorting by status follows the order of a subscription's life: **À venir** (Upcoming), then **Actif** (Active), then **Terminé** (Ended).
 
 The **Montant** (Amount) column and the contract icon column cannot be sorted.
+
+![Sorting by first effective date](/aide/consulter-et-filtrer-les-souscriptions/souscriptions-liste-03-tri.png)
+
 ### 4. Read the status, the end date and the amount
 
 On a narrow screen, scroll the table to the right to see the last columns.
@@ -40,14 +49,23 @@ On a narrow screen, scroll the table to the right to see the last columns.
 - **Date de fin** (End date): a dash means the subscription has no planned end.
 - **Statut** (Status): **À venir** (Upcoming) as long as the first effective date has not arrived, **Terminé** (Ended) as soon as the end date of the most recent version is reached (the day itself included), **Actif** (Active) otherwise.
 - **Montant** (Amount): the amount incl. VAT of the most recent version, calculated with the subscription model's VAT rate. It is the amount of one contribution, whether one-off or generated at each due date.
+
+![The Statut (Status) and Montant (Amount) columns](/aide/consulter-et-filtrer-les-souscriptions/souscriptions-liste-04-statut.png)
+
 ### 5. Go further from a row
 
 - Click anywhere on a row (or on the contributor's name) to open the subscription, in its most recent version: see [Edit a subscription](/en/aide/souscriptions/modifier-une-souscription) and [View a subscription's version history](/en/aide/souscriptions/consulter-l-historique-des-versions).
 - When the subscription's contract is signed, a **Contributions** link appears at the end of the row. It opens in a new tab on all the contributions of this subscription, with no period limit: see [View and filter contributions](/en/aide/contributions/consulter-et-filtrer-les-contributions).
 - When the contract is awaiting signature and you are one of the model's signers, a **Signer** (Sign) button appears instead, and opens the signature page in a new tab: see [Countersign a contract (signer)](/en/aide/contrats-et-signature/contresigner-un-contrat).
+
+![The Contributions link at the end of the row](/aide/consulter-et-filtrer-les-souscriptions/souscriptions-liste-05-contributions.png)
+
 ### 6. Browse the pages
 
 At the bottom of the list, choose the number of subscriptions shown per page (50, 100, 200 or 500; 100 by default) and move from one page to another with the pagination. The search and the sort stay applied when you change page.
+
+![The number of rows per page and the pagination](/aide/consulter-et-filtrer-les-souscriptions/souscriptions-liste-06-pagination.png)
+
 ## What happens next?
 
 - Above the list, **Créer une souscription** (Create a subscription) opens the form to invite a contributor, and **Inviter plusieurs contributeurs** (Invite several contributors) lets you invite several at once: see [Create a subscription (invite a contributor)](/en/aide/souscriptions/creer-une-souscription) and [Invite several contributors in bulk](/en/aide/souscriptions/inviter-plusieurs-contributeurs-en-masse).

@@ -72,7 +72,7 @@ Les documents ne sont demandés qu'au moment de la signature du contrat. Voici l
 - Si tu passes un modèle en **Adhésion simple**, la liste des documents est vidée à l'enregistrement.
 - Les documents ne sont jamais demandés avec [Ajouter un contrat sans signature (déjà signé sur papier)](/aide/contrats-et-signature/ajouter-un-contrat-sans-signature).
 - La liste est lue sur le modèle au moment où le contributeur ouvre la page de signature : modifier la liste concerne donc aussi les contrats déjà envoyés mais pas encore signés. N'y compte pas pour récupérer un document manquant chez un contributeur qui a déjà signé. Un document déjà déposé reste enregistré sous son nom, même si tu retires ou renommes ensuite la ligne.
-- Le lien reçu par le contributeur expire 10 jours après la date de prise d'effet de la souscription. Voir [Relancer l'invitation à signer](/aide/contrats-et-signature/relancer-l-invitation-a-signer) : pour l'instant, renvoyer l'invitation génère un lien qui garde cette même date limite.
+- Le lien reçu par le contributeur expire 10 jours après la date de prise d'effet de la souscription. Renvoyer l'invitation génère un nouveau lien : tant que la date de prise d'effet est à venir, il garde la même date limite ; si elle est déjà passée, il est valable 10 jours à partir du renvoi. Voir [Relancer l'invitation à signer](/aide/contrats-et-signature/relancer-l-invitation-a-signer).
 - L'e-mail « documents à valider » part vers un seul gérant, le premier de l'organisation, et pas vers tous : les autres gérants voient simplement l'entrée dans le menu.
 - Un fichier envoyé par le contributeur mais jamais soumis avec sa signature est supprimé automatiquement, entre 24 et 48 heures après son dépôt (voir [Ce que Cascade fait chaque jour](/aide/general/ce-que-cascade-fait-chaque-jour)).
 
@@ -83,7 +83,7 @@ Les documents ne sont demandés qu'au moment de la signature du contrat. Voici l
 Non, pour l'instant. Tout ce que tu ajoutes à la liste doit être déposé avant la signature. Si un document n'est utile que dans certains cas, demande-le à part, hors de Cascade.
 :::
 :::accordion-item{label="Le contributeur n'arrive plus à ouvrir la page de dépôt."}
-Vérifie la date de prise d'effet de sa souscription : son lien expire 10 jours après. Renvoyer l'invitation ne prolonge pas ce délai pour l'instant.
+Vérifie la date de prise d'effet de sa souscription : son lien expire 10 jours après. Si cette date est déjà passée, renvoie-lui l'invitation : le nouveau lien est valable 10 jours à partir du renvoi.
 :::
 :::accordion-item{label="J'ai ajouté un document alors que des contributeurs ont déjà signé : le redemande-t-on ?"}
 Non, le contributeur qui a déjà signé n'est pas sollicité de nouveau, sauf si l'un de ses documents est rejeté. Demande-lui le document directement.

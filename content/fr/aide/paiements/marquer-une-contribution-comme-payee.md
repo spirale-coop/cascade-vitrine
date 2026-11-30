@@ -57,7 +57,7 @@ Si le montant dépasse le reste dû, le message « Le montant ne peut pas dépas
 
 Clique sur **Enregistrer**. La fenêtre se ferme et le message **Paiement enregistré** confirme l'opération.
 
-Pour retrouver le détail des paiements d'une contribution, survole le montant de la colonne **Reçu / Total** : chaque paiement apparaît avec son montant, sa date, son moyen de paiement et son statut (**Payé** ou **En attente**).
+Pour retrouver le détail des paiements d'une contribution, survole le montant de la colonne **Reçu / Total** : chaque paiement apparaît avec son montant, sa date, son moyen de paiement et son statut (**Payé**, **En attente**, **En cours** pour un prélèvement demandé à la banque, ou **Échoué**).
 
 ![Le détail des paiements au survol de la colonne Reçu / Total](/aide/marquer-une-contribution-comme-payee/marquer-contribution-payee-06-historique.png)
 
@@ -74,6 +74,7 @@ Pour retrouver le détail des paiements d'une contribution, survole le montant d
 - Les montants de la fenêtre sont TTC, alors que la colonne **Montant HT** de la liste est hors taxes.
 - Le montant reçu est plafonné au reste dû : un trop-perçu s'enregistre sur une nouvelle contribution (voir les questions fréquentes).
 - Le prélèvement SEPA et la carte bancaire ne s'enregistrent pas à la main : seuls les espèces, le virement et le chèque sont proposés.
+- Après l'échec d'un prélèvement, un paiement **En attente** de remplacement apparaît : tu peux enregistrer à la main le paiement reçu.
 - Une contribution payée mais pas encore facturée affiche **Payée** : son statut ne dit pas qu'une facture reste à émettre. Repère-la à la colonne **N° facture** vide.
 
 ## Questions fréquentes

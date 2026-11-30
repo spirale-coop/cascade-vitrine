@@ -70,6 +70,8 @@ Cette section n'apparaît que si le modèle de souscription est en mode d'envoi 
 
 Les deux sont repris du modèle de souscription ; tes changements ne valent que pour cette contribution.
 
+Si ton organisation a défini ses comptes comptables ou ses codes budget (dans les réglages de la cascade), deux listes facultatives apparaissent : **Compte comptable** et **Code budget**. Elles sont préremplies avec ceux du modèle de souscription ; pour un avoir, choisir la contribution corrigée les préremplit avec les valeurs de cette contribution. Ce choix ne se modifie plus après la création.
+
 ![La section Facturation](/aide/creer-une-contribution-ou-un-avoir/contribution-avoir-main-06-facturation.png)
 
 ### 7. Crée la contribution

@@ -24,11 +24,17 @@ videoStatus: none
 ### 1. Open the bulk invitation page
 
 In the menu, go to **Souscriptions** (Subscriptions), then click **Inviter plusieurs contributeurs** (Invite several contributors). The page runs in two steps: **Import du fichier** (File import), then **Confirmation**.
+
+![The list of subscriptions and the Inviter plusieurs contributeurs (Invite several contributors) button](/aide/inviter-plusieurs-contributeurs-en-masse/invitation-masse-01-liste.png)
+
 ### 2. Choose the subscription model
 
 In **Modèle de souscription** (Subscription model), open the list and choose the model to which all the contributors in the file will be invited. Each model shows its description. As long as you have not chosen one, nothing else appears.
 
 A file is used for only one model. If you change model after importing a file, the import is cleared: you need to import again.
+
+![The list of subscription models offered](/aide/inviter-plusieurs-contributeurs-en-masse/invitation-masse-02a-modele-liste.png)
+
 ### 3. Write the invitation message
 
 In **Message d'invitation** (Invitation message), you can write a text, formatted if you wish (headings, lists, bold, links). It is optional and the same for the whole batch: it will be included in each contributor's invitation email. You can edit it until you click **Suivant** (Next), even after importing the file.
@@ -44,6 +50,9 @@ In the **Modèle Excel à compléter** (Excel template to fill in) box, click **
 - One column per custom contract field that the model reserves for you (for example **Emplacement** (Location)), with the name the model gives it. The fields reserved for the contributor are not in the file: they fill them in themselves.
 
 The payment method is not in the file: each subscription takes the model's one. See [Choose the default payment method and the direct debit lead time](/en/aide/modeles-de-souscription/choisir-le-moyen-de-paiement-par-defaut).
+
+![The Modèle Excel à compléter (Excel template to fill in) box, with the Télécharger le modèle (Download the template) button](/aide/inviter-plusieurs-contributeurs-en-masse/invitation-masse-02b-modele-choisi.png)
+
 ### 5. Import the file and fix the errors
 
 In **Import du fichier complété** (Import of the completed file), drag your file into the area or click it to choose it. Only **.xlsx** files are accepted, and only the first sheet is read. Completely empty rows are ignored.
@@ -56,15 +65,27 @@ Cascade then checks each row with the same rules as the form for creating a subs
 Invalid rows will not be sent. You can fix them in your file and import it again, or continue without them. If there is no valid row, an **Aucune ligne valide** (No valid row) box appears and you cannot continue. If the file does not match the template (columns changed or file from another model), a message asks you to download the template again.
 
 Click **Suivant** (Next).
+
+![The imported file: valid rows and invalid rows with their errors](/aide/inviter-plusieurs-contributeurs-en-masse/invitation-masse-03-validation.png)
+
 ### 6. Check the confirmation
 
 The **Confirmation** screen states how many invitations will be sent, and how many invalid rows will be ignored. Below, the **Aperçu du contrat (premier contributeur valide)** (Contract preview (first valid contributor)) shows the contract as it will be generated for the first valid contributor in the file: read it over. The other contributors receive the same contract, with their own information.
 
 Nothing is created yet at this stage. **Précédent** (Previous) takes you back to the import to fix something.
+
+![The confirmation screen with the contract preview](/aide/inviter-plusieurs-contributeurs-en-masse/invitation-masse-04-confirmation.png)
+
 ### 7. Send the invitations
 
 Click **Envoyer les invitations** (Send the invitations). A window asks you to confirm: **Envoyer les invitations ?** (Send the invitations?) Click **Confirmer** (Confirm).
+
+![The confirmation window for sending](/aide/inviter-plusieurs-contributeurs-en-masse/invitation-masse-05-confirmer.png)
+
 You go back to the list of subscriptions, with a message such as « 3 invitations en cours d'envoi. » (3 invitations being sent.). The list updates by itself for about a minute, as the subscriptions are created.
+
+![The list of subscriptions after sending, with the sending-in-progress message](/aide/inviter-plusieurs-contributeurs-en-masse/invitation-masse-06-liste-apres.png)
+
 ## What happens next?
 
 - **One subscription per valid row**: each invited contributor has their subscription, created in the background, with their contract generated from the contract template. The rows are processed one by one: the failure of one does not block the others. Find them in the list: see [View and filter subscriptions](/en/aide/souscriptions/consulter-et-filtrer-les-souscriptions).

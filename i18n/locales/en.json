@@ -837,8 +837,6 @@
       "notionsDescription": "A model sets the rules. Each contributor subscribes to it. The subscription generates contributions, which are settled by payments.",
       "popularHeadline": "Popular articles",
       "popularTitle": "Where to start",
-      "guides": "Coming soon | {n} guide available | {n} guides available",
-      "guidesOf": "{x}/{y} guide available | {x}/{y} guides available",
       "comingSoon": "Coming soon",
       "terms": "{n} terms",
       "glossaryCard": "The Cascade vocabulary, from A to Z.",
@@ -920,7 +918,6 @@
       "filterAll": "All",
       "filterNotions": "Concepts",
       "filterModel": "In the subscription model",
-      "see": "See:",
       "values": "Possible values:",
       "index": "Index"
     },

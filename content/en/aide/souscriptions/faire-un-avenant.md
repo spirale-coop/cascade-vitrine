@@ -85,7 +85,7 @@ Go back to **Souscriptions** (Subscriptions) and open the contributor: the amend
 
 - An amendment is created only if the contributor has already signed. As soon as they have signed, a change creates a new version, even if the signer has not yet countersigned.
 - Contributions that have already been invoiced are never modified or deleted: only uninvoiced automatic contributions are replaced. Contributions created by hand are kept.
-- The link received by the contributor expires 10 days after the amendment's effective date. Therefore choose a recent effective date: with an older date, the link may be expired as soon as it is sent. The signer's link does not expire.
+- The link received by the contributor is valid for 10 days from sending when the amendment's effective date has already passed, and until 10 days after the effective date when it is upcoming: a backdated amendment therefore always leaves 10 days to sign. The signer's link does not expire.
 - The contributor's information (name, email, company name, address…) is saved directly: it is not versioned and does not appear in the changed elements.
 - Once the amendment is sent, its text is frozen: editing the subscription afterwards does not rewrite it. To start over while it is not signed on both sides, click **Annuler** (Cancel) (on the amendment's row in the **Historique** (History), or at the top of the page): the amendment is deleted. Once signed, it can no longer be cancelled. See [Cancel a subscription](/en/aide/souscriptions/annuler-une-souscription).
 - If you leave the amendment page without sending it, the new version already exists: open the contributor and click **Créer l'avenant** (Create the amendment) in the **Historique** (History).

@@ -6,7 +6,9 @@ const { t } = useI18n()
 useSeoMeta({ robots: 'noindex, nofollow' })
 const { modules } = await useAideNav()
 
-// Fixed-width side columns, fluid centre, frame up to 1920px.
+// Fixed-width side columns, fluid centre, frame up to 1920px. The "On this
+// page" column only appears from xl: between lg and xl the article would be
+// squeezed between the two side columns.
 const navUi = {
   root: 'gap-5',
   label: 'px-3 pb-1 pt-1 text-xs font-semibold uppercase tracking-wide text-dimmed',
@@ -40,7 +42,7 @@ const items = computed(() => [
 
 <template>
   <UContainer class="mt-8 max-w-[1920px] lg:mt-16">
-    <div class="lg:grid lg:grid-cols-[18rem_minmax(0,1fr)] lg:items-start lg:gap-14">
+    <div class="lg:grid lg:grid-cols-[16rem_minmax(0,1fr)] lg:items-start lg:gap-8 2xl:grid-cols-[18rem_minmax(0,1fr)] 2xl:gap-14">
       <!-- Section latérale -->
       <aside class="hidden lg:sticky lg:top-[calc(var(--ui-header-height)+1.5rem)] lg:block">
         <div class="max-h-[calc(100vh-var(--ui-header-height)-3rem)] overflow-y-auto rounded-xl border border-default bg-default p-3 shadow-md [scrollbar-width:thin]">
@@ -65,15 +67,15 @@ const items = computed(() => [
       </div>
 
       <!-- Contenu de la page -->
-      <div class="min-w-0 p-6 lg:px-12 lg:pb-14 lg:pt-6">
+      <div class="min-w-0 p-6 lg:px-8 lg:pb-14 lg:pt-6 2xl:px-12">
         <div
           class="flex flex-col"
-          :class="$slots.right ? 'lg:grid lg:grid-cols-[minmax(0,1fr)_14rem] lg:items-start lg:gap-16' : ''"
+          :class="$slots.right ? 'xl:grid xl:grid-cols-[minmax(0,1fr)_14rem] xl:items-start xl:gap-12 2xl:gap-16' : ''"
         >
           <div class="min-w-0">
             <slot />
           </div>
-          <div v-if="$slots.right" class="order-first lg:order-last lg:sticky lg:top-[calc(var(--ui-header-height)+1.5rem)]">
+          <div v-if="$slots.right" class="order-first lg:hidden xl:order-last xl:block xl:sticky xl:top-[calc(var(--ui-header-height)+1.5rem)]">
             <slot name="right" />
           </div>
         </div>

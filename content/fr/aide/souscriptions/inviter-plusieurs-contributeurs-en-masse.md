@@ -24,11 +24,17 @@ videoStatus: none
 ### 1. Ouvre la page d'invitation en masse
 
 Dans le menu, va dans **Souscriptions**, puis clique sur **Inviter plusieurs contributeurs**. La page se déroule en deux étapes : **Import du fichier**, puis **Confirmation**.
+
+![La liste des souscriptions et le bouton Inviter plusieurs contributeurs](/aide/inviter-plusieurs-contributeurs-en-masse/invitation-masse-01-liste.png)
+
 ### 2. Choisis le modèle de souscription
 
 Dans **Modèle de souscription**, ouvre la liste et choisis le modèle sur lequel tous les contributeurs du fichier seront invités. Chaque modèle affiche sa description. Tant que tu n'en as pas choisi, rien d'autre n'apparaît.
 
 Un fichier ne sert qu'à un seul modèle. Si tu changes de modèle après avoir importé un fichier, l'import est effacé : il faut importer à nouveau.
+
+![La liste des modèles de souscription proposés](/aide/inviter-plusieurs-contributeurs-en-masse/invitation-masse-02a-modele-liste.png)
+
 ### 3. Écris le message d'invitation
 
 Dans **Message d'invitation**, tu peux écrire un texte, mis en forme si tu veux (titres, listes, gras, liens). Il est facultatif et il est le même pour tout le lot : il sera inclus dans l'e-mail d'invitation de chaque contributeur. Tu peux le modifier jusqu'au bouton **Suivant**, même après avoir importé le fichier.
@@ -44,6 +50,9 @@ Dans l'encadré **Modèle Excel à compléter**, clique sur **Télécharger le m
 - Une colonne par champ personnalisé du contrat que le modèle te réserve (par exemple **Emplacement**), avec le nom que le modèle lui donne. Les champs réservés au contributeur ne figurent pas dans le fichier : il les complète lui-même.
 
 Le moyen de paiement n'est pas dans le fichier : chaque souscription reprend celui du modèle. Voir [Choisir le moyen de paiement par défaut et le délai de prélèvement](/aide/modeles-de-souscription/choisir-le-moyen-de-paiement-par-defaut).
+
+![L'encadré Modèle Excel à compléter, avec le bouton Télécharger le modèle](/aide/inviter-plusieurs-contributeurs-en-masse/invitation-masse-02b-modele-choisi.png)
+
 ### 5. Importe le fichier et corrige les erreurs
 
 Dans **Import du fichier complété**, glisse ton fichier dans la zone ou clique dessus pour le choisir. Seuls les fichiers **.xlsx** sont acceptés, et seule la première feuille est lue. Les lignes entièrement vides sont ignorées.
@@ -56,15 +65,27 @@ Cascade vérifie alors chaque ligne avec les mêmes règles que le formulaire de
 Les lignes invalides ne seront pas envoyées. Tu peux les corriger dans ton fichier et l'importer à nouveau, ou continuer sans elles. S'il n'y a aucune ligne valide, un encadré **Aucune ligne valide** s'affiche et tu ne peux pas continuer. Si le fichier ne correspond pas au modèle (colonnes modifiées ou fichier d'un autre modèle), un message t'invite à télécharger à nouveau le modèle.
 
 Clique sur **Suivant**.
+
+![Le fichier importé : lignes valides et lignes invalides avec leurs erreurs](/aide/inviter-plusieurs-contributeurs-en-masse/invitation-masse-03-validation.png)
+
 ### 6. Vérifie la confirmation
 
 L'écran **Confirmation** annonce combien d'invitations seront envoyées, et combien de lignes invalides seront ignorées. Dessous, l'**Aperçu du contrat (premier contributeur valide)** montre le contrat tel qu'il sera généré pour le premier contributeur valide du fichier : relis-le. Les autres contributeurs reçoivent le même contrat, avec leurs propres informations.
 
 Rien n'est encore créé à ce stade. **Précédent** te ramène à l'import pour corriger quelque chose.
+
+![L'écran de confirmation avec l'aperçu du contrat](/aide/inviter-plusieurs-contributeurs-en-masse/invitation-masse-04-confirmation.png)
+
 ### 7. Envoie les invitations
 
 Clique sur **Envoyer les invitations**. Une fenêtre te demande de confirmer : **Envoyer les invitations ?** Clique sur **Confirmer**.
+
+![La fenêtre de confirmation de l'envoi](/aide/inviter-plusieurs-contributeurs-en-masse/invitation-masse-05-confirmer.png)
+
 Tu reviens à la liste des souscriptions, avec un message du type « 3 invitations en cours d'envoi. ». La liste se met à jour toute seule pendant environ une minute, au fur et à mesure que les souscriptions sont créées.
+
+![La liste des souscriptions après l'envoi, avec le message d'envoi en cours](/aide/inviter-plusieurs-contributeurs-en-masse/invitation-masse-06-liste-apres.png)
+
 ## Et ensuite ?
 
 - **Une souscription par ligne valide** : chaque contributeur invité a sa souscription, créée en arrière-plan, avec son contrat généré à partir du modèle de contrat. Les lignes sont traitées une par une : l'échec de l'une ne bloque pas les autres. Retrouve-les dans la liste : voir [Consulter et filtrer les souscriptions](/aide/souscriptions/consulter-et-filtrer-les-souscriptions).
