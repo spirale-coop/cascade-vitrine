@@ -55,10 +55,6 @@ Chaque facture et chaque avoir indique désormais le montant de la TVA en euros,
 
 Dès qu'un contributeur a signé son mandat de prélèvement SEPA, il reçoit un e-mail de confirmation avec le nom de votre organisation, votre identifiant créancier, la référence du mandat, les 4 derniers chiffres de son IBAN et la date de signature. Il garde ainsi une trace écrite de son mandat avant le premier prélèvement.
 
-### Numéro de TVA vérifié à la saisie :changelog-tag{type="improvement"}
-
-Une faute de frappe dans un numéro de TVA français ou belge est désormais repérée dès la saisie, plutôt qu'au moment de facturer : Cascade vérifie sa forme, sa clé de contrôle et sa cohérence avec le pays de l'organisation. Le champ reste facultatif.
-
 ### Le contrat présenté comme sur le PDF pendant sa rédaction :changelog-tag{type="improvement"}
 
 Quand vous rédigez un contrat, un avenant ou un modèle de contrat, votre texte est maintenant posé sur une feuille, avec au-dessus le bloc des parties (logo, représentant, SIRET, adresse) et en dessous les signatures, comme sur le PDF. Vous voyez ce que Cascade ajoute de lui-même et ce qu'il est inutile de répéter.
@@ -66,14 +62,6 @@ Quand vous rédigez un contrat, un avenant ou un modèle de contrat, votre texte
 ### Une souscription reste active jusqu'au soir de son dernier jour :changelog-tag{type="fix"}
 
 Une souscription passait « Terminée » dès le matin de son dernier jour, alors que ce jour est compris. Elle reste désormais active jusqu'au soir, et modifiable ce jour-là.
-
-### Montants avec deux décimales sur les factures :changelog-tag{type="fix"}
-
-Un montant avec des centimes s'affiche désormais avec deux décimales sur les factures et dans les messages : « 13,40 € » et non plus « 13,4 € ». Un montant rond reste sans décimale (« 150 € »).
-
-### Interface entièrement en français :changelog-tag{type="fix"}
-
-Les derniers textes qui apparaissaient en anglais dans l'interface (« Search… » dans les listes déroulantes, pagination, messages quand une liste est vide…) sont désormais en français, y compris sur les pages de connexion et de signature.
 
 ## 25 novembre 2026
 

@@ -55,10 +55,6 @@ Every invoice and credit note now shows the VAT amount in euros next to its rate
 
 As soon as a contributor has signed their SEPA direct debit mandate, they receive a confirmation e-mail with your organization's name, your creditor identifier, the mandate reference, the last 4 digits of their IBAN and the signature date. They keep a written record of their mandate before the first debit.
 
-### VAT number checked on entry :changelog-tag{type="improvement"}
-
-A typo in a French or Belgian VAT number is now caught as soon as it is entered, rather than at invoicing time: Cascade checks its format, its check digits and that it matches the organization's country. The field remains optional.
-
 ### The contract shown as on the PDF while you write it :changelog-tag{type="improvement"}
 
 When you write a contract, an amendment or a contract template, your text now sits on a sheet, with the parties block above it (logo, representative, SIRET, address) and the signatures below, as on the PDF. You see what Cascade adds by itself and what there is no need to repeat.
@@ -66,14 +62,6 @@ When you write a contract, an amendment or a contract template, your text now si
 ### A subscription stays active until the end of its last day :changelog-tag{type="fix"}
 
 A subscription switched to "Ended" on the morning of its last day, although that day is included. It now stays active until the evening, and can still be edited that day.
-
-### Amounts with two decimals on invoices :changelog-tag{type="fix"}
-
-An amount with cents now shows two decimals on invoices and in messages: "€13.40" instead of "€13.4". A round amount stays without decimals ("€150").
-
-### Interface fully in French :changelog-tag{type="fix"}
-
-The last texts that appeared in English in the interface ("Search…" in drop-down lists, pagination, empty-list messages…) are now in French, including on the login and signature pages.
 
 ## 25 November 2026
 
