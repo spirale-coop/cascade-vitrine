@@ -2,7 +2,7 @@
 title: "Invoice automatically"
 module: "Invoicing"
 moduleSlug: facturation
-order: 2
+order: 3
 actors: ["Manager"]
 enBref: "When the model has an invoicing lead time, Cascade issues and sends each contribution's invoice by itself, on the morning of its invoicing day. You find it in the list of contributions, with the status Facturée (Invoiced)."
 where: "Contributions › (the contribution) › N° facture (Invoice no.)"
@@ -17,7 +17,7 @@ videoStatus: none
 
 - The subscription model must have the **Facture** (Invoice) sending method and a number of days in **Facturer automatiquement … jours avant la date de contribution** (Invoice automatically … days before the contribution date). The setting itself is explained in [Set up automatic invoicing](/en/aide/modeles-de-souscription/configurer-la-facturation-automatique); this article describes what happens next.
 - Your organization's billing information must be complete (address, SIRET, IBAN). See [Edit the Cascade settings (legal identity, IBAN, VAT, address, logo, prefix)](/en/aide/cascade-et-organisation/modifier-les-reglages-de-la-cascade).
-- The contributor must have a billing address and a contact email address. See [Create a subscription (invite a contributor)](/en/aide/souscriptions/creer-une-souscription).
+- The contributor must have a billing address, a contact email address and, unless they are an individual or an organization without a company number, a SIRET (or BCE number). See [Create a subscription (invite a contributor)](/en/aide/souscriptions/creer-une-souscription).
 
 ## Steps
 
@@ -57,7 +57,7 @@ In **Contributions**, the contribution goes from **À facturer** (To invoice) to
 - If you enable automatic invoicing on a model that already has **À facturer** (To invoice) contributions whose invoicing day has passed, all of them are invoiced and sent on the next run, even the oldest ones.
 - Credit notes are never invoiced automatically: invoice them from the list (see [Invoice contributions (one or several at a time)](/en/aide/facturation/facturer-des-contributions)).
 - A contribution already paid before being invoiced is invoiced anyway.
-- A contribution is not invoiced if your organization's billing address or SIRET, the contributor's billing address or the model's operation type is missing. It stays **À facturer**, without any message: it will go out on the first run after the fix.
+- A contribution is not invoiced if your organization's billing address or SIRET, the contributor's billing address, their SIRET (or BCE number) or the model's operation type is missing. The contributor's SIRET is not required if they are declared as **Un particulier, ou une structure sans numéro d'entreprise** (An individual, or an organization without a company number) (see **Qui est facturé ?** (Who is invoiced?) in the Create a subscription article). A contributor who has not yet answered this question is considered undeclared: they are not invoiced automatically. It stays **À facturer**, without any message: it will go out on the first run after the fix.
 - An issued invoice is never modified. There is no button to launch the run by hand.
 
 ## Frequently asked questions

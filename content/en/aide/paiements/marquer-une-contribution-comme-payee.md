@@ -57,7 +57,7 @@ If the amount exceeds the remaining balance, the message « Le montant ne peut p
 
 Click **Enregistrer** (Save). The window closes and the message **Paiement enregistré** (Payment saved) confirms the operation.
 
-To see the details of a contribution's payments, hover over the amount in the **Reçu / Total** (Received / Total) column: each payment appears with its amount, date, payment method and status (**Payé** (Paid) or **En attente** (Pending)).
+To see the details of a contribution's payments, hover over the amount in the **Reçu / Total** (Received / Total) column: each payment appears with its amount, date, payment method and status (**Payé** (Paid), **En attente** (Pending), **En cours** (In progress) for a direct debit requested from the bank, or **Échoué** (Failed)).
 
 ![The payment details shown when hovering over the Reçu / Total (Received / Total) column](/aide/marquer-une-contribution-comme-payee/marquer-contribution-payee-06-historique.png)
 
@@ -74,6 +74,7 @@ To see the details of a contribution's payments, hover over the amount in the **
 - The amounts in the window include VAT, whereas the **Montant HT** (Amount excl. VAT) column of the list is excluding tax.
 - The amount received is capped at the remaining balance: an overpayment is recorded on a new contribution (see the frequently asked questions).
 - SEPA direct debit and bank card payments cannot be recorded by hand: only cash, transfer and cheque are offered.
+- After a failed direct debit, a replacement **En attente** (Pending) payment appears: you can record the payment received by hand.
 - A contribution that is paid but not yet invoiced shows **Payée** (Paid): its status does not say that an invoice is still to be issued. Spot it by its empty **N° facture** (Invoice no.) column.
 
 ## Frequently asked questions

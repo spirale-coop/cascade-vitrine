@@ -25,14 +25,23 @@ videoStatus: none
 Dans le menu, clique sur **Souscriptions**. La liste affiche une ligne par souscription : le contributeur, le modèle de souscription, la date de première prise d'effet, la date de fin, le statut et le montant. Si une souscription a plusieurs versions, elle n'occupe quand même qu'une seule ligne, et c'est sa version la plus récente qui est résumée.
 
 Une petite icône de document, sans titre de colonne, indique les souscriptions avec contrat : survole-la pour lire **Avec contrat**, ou **Avec contrat et avenants** quand la souscription a déjà plusieurs versions.
+
+![La liste des souscriptions et l'entrée Souscriptions du menu](/aide/consulter-et-filtrer-les-souscriptions/souscriptions-liste-01-ouvrir.png)
+
 ### 2. Retrouve une souscription avec la recherche
 
 Tape quelques lettres dans le champ **Rechercher…**. La liste se met à jour toute seule, sans valider, et ne garde que les souscriptions dont le nom du contributeur ou le nom du modèle de souscription contient ce texte (les majuscules et les minuscules n'ont pas d'importance). Efface le champ pour revoir toute la liste.
+
+![La recherche « Lambda » ne garde qu'une souscription](/aide/consulter-et-filtrer-les-souscriptions/souscriptions-liste-02-recherche.png)
+
 ### 3. Trie les colonnes
 
 Clique sur l'en-tête d'une colonne pour trier la liste : **Contributeur**, **Modèle de souscription**, **Date de première prise d'effet**, **Date de fin** ou **Statut**. Un premier clic trie dans l'ordre croissant, un deuxième dans l'ordre décroissant ; l'icône de l'en-tête indique le sens du tri en cours. Le tri par statut suit l'ordre de la vie d'une souscription : **À venir**, puis **Actif**, puis **Terminé**.
 
 Les colonnes **Montant** et celle de l'icône de contrat ne se trient pas.
+
+![Le tri par date de première prise d'effet](/aide/consulter-et-filtrer-les-souscriptions/souscriptions-liste-03-tri.png)
+
 ### 4. Lis le statut, la date de fin et le montant
 
 Sur un écran étroit, fais défiler le tableau vers la droite pour voir les dernières colonnes.
@@ -40,14 +49,23 @@ Sur un écran étroit, fais défiler le tableau vers la droite pour voir les der
 - **Date de fin** : un tiret signifie que la souscription n'a pas de fin prévue.
 - **Statut** : **À venir** tant que la première date de prise d'effet n'est pas arrivée, **Terminé** dès que la date de fin de la version la plus récente est atteinte (le jour même compris), **Actif** sinon.
 - **Montant** : le montant TTC de la version la plus récente, calculé avec le taux de TVA du modèle de souscription. C'est le montant d'une contribution, qu'elle soit ponctuelle ou générée à chaque échéance.
+
+![Les colonnes Statut et Montant](/aide/consulter-et-filtrer-les-souscriptions/souscriptions-liste-04-statut.png)
+
 ### 5. Va plus loin depuis une ligne
 
 - Clique n'importe où sur une ligne (ou sur le nom du contributeur) pour ouvrir la souscription, dans sa version la plus récente : voir [Modifier une souscription](/aide/souscriptions/modifier-une-souscription) et [Consulter l'historique des versions d'une souscription](/aide/souscriptions/consulter-l-historique-des-versions).
 - Quand le contrat de la souscription est signé, un lien **Contributions** apparaît en bout de ligne. Il s'ouvre dans un nouvel onglet sur toutes les contributions de cette souscription, sans limite de période : voir [Consulter et filtrer les contributions](/aide/contributions/consulter-et-filtrer-les-contributions).
 - Quand le contrat attend la signature et que tu fais partie des signataires du modèle, un bouton **Signer** apparaît à la place, et ouvre la page de signature dans un nouvel onglet : voir [Contresigner un contrat (signataire)](/aide/contrats-et-signature/contresigner-un-contrat).
+
+![Le lien Contributions en bout de ligne](/aide/consulter-et-filtrer-les-souscriptions/souscriptions-liste-05-contributions.png)
+
 ### 6. Parcours les pages
 
 En bas de la liste, choisis le nombre de souscriptions affichées par page (50, 100, 200 ou 500 ; 100 par défaut) et passe d'une page à l'autre avec la pagination. La recherche et le tri restent appliqués quand tu changes de page.
+
+![Le nombre de lignes par page et la pagination](/aide/consulter-et-filtrer-les-souscriptions/souscriptions-liste-06-pagination.png)
+
 ## Et ensuite ?
 
 - Au-dessus de la liste, **Créer une souscription** ouvre le formulaire d'invitation d'un contributeur, et **Inviter plusieurs contributeurs** permet d'en inviter plusieurs d'un coup : voir [Créer une souscription (inviter un contributeur)](/aide/souscriptions/creer-une-souscription) et [Inviter plusieurs contributeurs en masse](/aide/souscriptions/inviter-plusieurs-contributeurs-en-masse).

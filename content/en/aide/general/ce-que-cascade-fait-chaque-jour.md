@@ -4,7 +4,7 @@ module: "General"
 moduleSlug: general
 order: 1
 actors: ["Manager"]
-enBref: "Every morning, without any action on your part, Cascade creates the upcoming contributions, then issues and sends the invoices that have come due. This page gives the times and the rules of these automatic runs."
+enBref: "Cascade creates the upcoming contributions, issues the invoices and carries out other automatic checks. This page sets out the times, the rules and the activation conditions of these runs."
 where: "Automatic (no screen)"
 status: review
 needs: []
@@ -13,10 +13,12 @@ video: ""
 videoStatus: none
 ---
 
+> Reference page: the other pages link here rather than repeating the times and rules of the automatic runs.
+
 ## Before you start
 
-- Nothing to do: these runs happen every day, for all Cascades.
-- The times are the server's, in universal time (UTC): **5 a.m.** and **6 a.m.** UTC correspond to **6 and 7 a.m. in Paris in winter**, **7 and 8 a.m. in summer**. In what follows, "5 a.m." and "6 a.m." refer to these UTC times.
+- Nothing to do: these runs are automatic for all Cascades. Some only concern connected organizations or require a feature to be enabled.
+- The times are the server's, in universal time (UTC): **5, 6 and 7 a.m. UTC** correspond to **6, 7 and 8 a.m. in Paris in winter**, and to **7, 8 and 9 a.m. in summer**. In what follows, the times given are UTC.
 
 ## Every day
 
@@ -43,12 +45,26 @@ This run concerns contributions whose subscription model has the sending method 
 - it is positive and does not have an invoice yet;
 - its invoicing day (its date minus the model's number of days) is today or already past.
 
-The invoice is dated today, its due date follows the model's payment terms, and it goes out immediately by email to the contributor. See [Invoice automatically](/en/aide/facturation/facturer-automatiquement) and [Email the invoice to the contributor](/en/aide/facturation/envoyer-la-facture-par-e-mail).
+The invoice is dated today, its due date follows the model's payment terms, and it goes out immediately by email to the contributor. If your organization is connected to SuperPDP, it is also sent to the approved platform; the email goes out in every case. See [Invoice automatically](/en/aide/facturation/facturer-automatiquement) and [Email the invoice to the contributor](/en/aide/facturation/envoyer-la-facture-par-e-mail).
 
 - **Catch-up**: a contribution whose invoicing day has already passed (subscription signed late, contribution created by hand, missed run) is invoiced on the next run.
 - **Credit notes**: they are never invoiced automatically. Invoice them from the list: see [Invoice contributions (one or several at a time)](/en/aide/facturation/facturer-des-contributions).
 - **Missing data**: a contribution is not invoiced if your organization's billing address or SIRET, the contributor's billing address, or the operation type is missing. It stays pending, without any message, and will be invoiced on the first run after the correction. See [Edit the Cascade settings (legal identity, IBAN, VAT, address, logo, prefix)](/en/aide/cascade-et-organisation/modifier-les-reglages-de-la-cascade).
-- **SEPA direct debit**: the invoice serves as advance notice. If the planned debit date falls less than 2 days after the invoice, it is pushed back to 2 days after. For now, no direct debit is actually executed: only its date is prepared. See [Choose the default payment method and the direct debit lead time](/en/aide/modeles-de-souscription/choisir-le-moyen-de-paiement-par-defaut).
+- **SEPA direct debit**: the invoice serves as advance notice. If the planned debit date falls less than 2 days after the invoice, it is pushed back to 2 days after. Once automatic direct debit is enabled, the 7 a.m. run requests the eligible debits that have come due. See [Choose the default payment method and the direct debit lead time](/en/aide/modeles-de-souscription/choisir-le-moyen-de-paiement-par-defaut).
+
+### 7 a.m. — Direct debits that have come due are requested
+
+Once automatic direct debit is enabled, Cascade requests every morning the eligible SEPA direct debits whose date has arrived or passed. The payment changes to **En cours** (In progress), then **Payé** (Paid) or **Échoué** (Failed) depending on the bank's response. The feature is disabled by default in production: until it is enabled, no automatic direct debit goes out.
+
+In particular, a payment is not debited if the contribution is not invoiced yet, is already paid or partially paid, if another direct debit is in progress or has failed, if the amount is below €0.50 or above €10,000, if the organization's Stripe account is not operational or if the contributor has no active SEPA mandate. After a failure, Cascade does not start a new direct debit automatically: take over, for example by recording a payment. See [Choose the default payment method and the direct debit lead time](/en/aide/modeles-de-souscription/choisir-le-moyen-de-paiement-par-defaut).
+
+### Every hour — The SuperPDP connection is checked again
+
+For each organization connected to SuperPDP, Cascade checks the connection status again: a connection that is **En vérification** (Under verification) can change to **Opérationnel** (Operational); if SuperPDP withdraws access, it changes to **Déconnecté** (Disconnected). This feature is hidden in production as long as no organization is connected.
+
+### Every 15 minutes — The status of e-invoices is updated
+
+For connected and operational organizations, Cascade regularly refreshes the status of the invoices sent to the approved platform: filed, issued, received, made available, rejected, disputed… It is shown in the badge next to the **N° facture** (Invoice no.). This check repeats throughout the day, not just at a fixed daily time.
 
 ### During the night — Abandoned files are deleted
 
@@ -62,7 +78,7 @@ A file uploaded by a contributor but never sent with their signature (a supporti
 ## Good to know
 
 - There is no button to launch these runs by hand. To invoice right away, invoice from the contributions list.
-- The two runs are in this order on purpose: a contribution created at 5 a.m. whose invoicing day has already arrived is invoiced at 6 a.m., the same morning.
+- The 5 a.m. and 6 a.m. runs are in this order on purpose: a contribution created at 5 a.m. whose invoicing day has already arrived is invoiced at 6 a.m., the same morning. The direct debit run follows at 7 a.m., when it is enabled.
 - A signed amendment replaces the uninvoiced automatic contributions from its effective date; contributions that have already been invoiced and those created by hand are kept. See [Make an amendment](/en/aide/souscriptions/faire-un-avenant).
 - An issued invoice is never modified, even if an amendment later changes the amount.
 

@@ -38,11 +38,16 @@ Ce qui est créé dépend de la récurrence du modèle :
 
 Les périodes sont mensuelles pour l'instant. Chaque contribution est datée du premier jour de sa période, sauf la première, datée du jour de prise d'effet.
 
-Le montant est celui de la souscription, avec un prorata pour la première période si la souscription démarre en cours de mois, et pour la dernière si elle se termine en cours de mois. Exemple : pour 100 € HT par mois et une prise d'effet le 16 novembre, la première contribution est de 50 € HT (15 jours sur les 30 du mois, le jour de prise d'effet compris). Pour une date de fin, c'est le même calcul, sur les jours écoulés jusqu'à cette date.
+Le montant est celui de la souscription. Lorsque la case **Prorata** du modèle est activée (c'est le cas par défaut), un prorata s'applique à la première période si la souscription démarre en cours de mois, et à la dernière si elle se termine en cours de mois. Exemple : pour 100 € HT par mois et une prise d'effet le 16 novembre, la première contribution est de 50 € HT (15 jours sur les 30 du mois, le jour de prise d'effet compris). Pour une date de fin, c'est le même calcul, sur les jours écoulés jusqu'à cette date.
+
+Si la case **Prorata** est désactivée, la première et la dernière période sont dues au montant plein. Cascade tient compte du réglage du modèle au moment où chaque contribution est créée : la dernière contribution suit donc le réglage en vigueur lors de sa création.
 
 ### 3. Retrouve les contributions dans la liste
 
 Dans le menu, va dans **Contributions**. Les contributions créées par Cascade portent une icône de calendrier : survole-la pour lire **Automatique**. Celles que tu crées toi-même portent une icône en forme de main (**Manuelle**). Pour les retrouver plus vite, voir [Consulter et filtrer les contributions](/aide/contributions/consulter-et-filtrer-les-contributions).
+
+![La liste des contributions : l'icône de calendrier indique une contribution créée automatiquement](/aide/generer-automatiquement-les-contributions-recurrentes/generer-contributions-recurrentes-01-liste.png)
+
 ## Et ensuite ?
 
 - **Statut** : chaque contribution est **À facturer** si le modèle de souscription est en mode d'envoi Facture, sinon **Nouvelle**.
@@ -68,6 +73,6 @@ Vérifie que le modèle demande un contrat : dans ce cas, les contributions n'ap
 Pour une souscription sans date de fin, Cascade crée les contributions 2 ans à l'avance et prolonge cet horizon chaque matin : il y en aura toujours pour les 2 prochaines années.
 :::
 :::accordion-item{label="La première contribution est plus petite que les autres."}
-La souscription a démarré en cours de mois : la première période est calculée au prorata des jours restants.
+La souscription a démarré en cours de mois et la case **Prorata** du modèle était activée lors de la création : la première période est calculée au prorata des jours restants. Si la case est désactivée lors de la création, la première période est au montant plein.
 :::
 ::

@@ -24,31 +24,55 @@ videoStatus: none
 ### 1. Ouvre la souscription
 
 Dans le menu, va dans **Souscriptions**, puis clique sur le nom du contributeur. La page s'ouvre sur la dernière version de la souscription.
+
+![La liste des souscriptions, avec le nom du contributeur à ouvrir](/aide/modifier-une-souscription/modifier-souscription-01-liste.png)
+
 En haut de la page, l'**Historique** liste les versions de la souscription (la version affichée est en gras) avec, pour chacune, l'état de son contrat. Si le contrat n'a pas encore été envoyé, un bouton **Créer le contrat** y figure. Le formulaire de modification se trouve juste en dessous.
+
+![L'historique de la souscription, au-dessus du formulaire](/aide/modifier-une-souscription/modifier-souscription-02-historique.png)
+
 ### 2. Change les dates
 
 Dans la section **Dates de souscription** :
 
 - **Prise d'effet** : si le modèle de souscription a une récurrence, tu choisis dans une liste de débuts de période (par exemple « Semaine du 22 juin 2026 » pour une récurrence hebdomadaire, « Juillet 2026 » pour une récurrence mensuelle). La liste propose les périodes proches, passées comme à venir. Sans récurrence, un calendrier te laisse choisir n'importe quel jour.
 - **Date de fin** : facultative. Laisse le champ vide pour une souscription sans fin.
+
+![La liste des débuts de période proposés pour la prise d'effet](/aide/modifier-une-souscription/modifier-souscription-03-prise-effet.png)
+
 ### 3. Change le montant
 
 La section **Montant de souscription** n'apparaît que si le modèle de souscription te fait fixer le montant. Modifie le **Montant HT** : le **Montant TTC** se recalcule avec le taux de TVA du modèle. Tu peux aussi saisir le montant TTC, et le montant HT suit. Si le taux de TVA est nul, le montant TTC n'est pas proposé.
+
+![Un nouveau Montant HT et son équivalent TTC](/aide/modifier-une-souscription/modifier-souscription-04-montant.png)
+
 ### 4. Choisis le moyen de paiement
 
 Le **Moyen de paiement** est celui de la souscription (à l'origine, celui du modèle). Change-le si elle sera réglée autrement : Virement SEPA, Prélèvement SEPA, Carte bancaire, Espèces ou Chèque. Le prélèvement SEPA est refusé si le modèle n'a pas de délai de prélèvement : voir [Choisir le moyen de paiement par défaut et le délai de prélèvement](/aide/modeles-de-souscription/choisir-le-moyen-de-paiement-par-defaut).
+
+![Le champ Moyen de paiement](/aide/modifier-une-souscription/modifier-souscription-05-moyen-paiement.png)
+
 ### 5. Corrige les informations du contributeur
 
-La section **Informations du contributeur** reprend le **Nom** et l'**Email** du signataire côté contributeur, la **Raison sociale ou nom** et, si le modèle a pour mode d'envoi **Facture**, l'adresse, le **N° TVA** et le **SIRET** (ou l'identifiant d'entreprise du pays choisi). Tous les champs marqués d'une étoile sont obligatoires. Renseigne le N° TVA ou le SIRET et l'autre devient obligatoire.
+La section **Informations du contributeur** reprend le **Nom** et l'**Email** du signataire côté contributeur, la **Raison sociale ou nom** et, si le modèle a pour mode d'envoi **Facture**, la question **Qui est facturé ?** (obligatoire), puis le **SIRET** (ou l'identifiant d'entreprise du pays choisi), le **N° TVA** et l'adresse. Le SIRET et le N° TVA n'apparaissent que si tu choisis **Une organisation avec un numéro d'entreprise** : le SIRET et la **Raison sociale ou nom** sont alors obligatoires. Si tu choisis **Un particulier, ou une structure sans numéro d'entreprise**, la raison sociale peut rester vide (Cascade reprend le nom du signataire) et le SIRET et le N° TVA déjà enregistrés sont effacés. Les autres champs marqués d'une étoile sont obligatoires.
 
 Si le modèle de contrat comporte des champs personnalisés, ils apparaissent aussi : ceux qui te reviennent dans la section **Contrat de souscription**, ceux du contributeur dans cette section. Ils sont tous obligatoires.
 
-Quand l'administrateur a donné au contributeur un accès à la plateforme, un encadré t'indique que ses informations légales (raison sociale, adresse, N° TVA, SIRET) ne sont plus modifiables ici. Le nom et l'e-mail du signataire restent modifiables.
+Quand l'administrateur a donné au contributeur un accès à la plateforme, un encadré t'indique que ses informations légales (Qui est facturé ?, raison sociale, adresse, N° TVA, SIRET) ne sont plus modifiables ici. Le nom et l'e-mail du signataire restent modifiables.
+
+![La section Informations du contributeur](/aide/modifier-une-souscription/modifier-souscription-06-contributeur.png)
+
 ### 6. Enregistre
 
 Clique sur **Enregistrer**. Le message **Modifié(e)** confirme la modification.
+
+![Le bouton Enregistrer](/aide/modifier-une-souscription/modifier-souscription-07-enregistrer.png)
+
 - Si le modèle de souscription demande un contrat, tu arrives sur la page **Création du contrat** quand le contrat n'a pas encore été créé : le texte du contrat reprend déjà tes nouvelles valeurs (ici un montant de 45,6 € TTC). Relis-le, puis envoie-le : voir [Envoyer un contrat en signature](/aide/contrats-et-signature/envoyer-un-contrat-en-signature). Si le contrat a déjà été envoyé, tu reviens au formulaire de la souscription.
 - Sans contrat (Adhésion simple), tu restes sur la page de la souscription.
+
+![Après l'enregistrement : la page Création du contrat reprend les nouvelles valeurs](/aide/modifier-une-souscription/modifier-souscription-08-resultat.png)
+
 ## Et ensuite ?
 
 - **Aucun e-mail n'est envoyé** au contributeur quand tu enregistres. S'il n'a pas reçu ou perdu son invitation, voir [Relancer l'invitation à signer](/aide/contrats-et-signature/relancer-l-invitation-a-signer). Ce qu'il voit en signant est décrit dans [Signer un contrat (contributeur)](/aide/contrats-et-signature/signer-un-contrat).
@@ -60,6 +84,9 @@ Clique sur **Enregistrer**. Le message **Modifié(e)** confirme la modification.
 
 - **Le formulaire est grisé** (et le bouton **Enregistrer** disparaît) dans trois cas : un avenant existe déjà pour la version affichée (alerte **Avenant existant**), la souscription est terminée (alerte **Souscription expirée**), ou elle est ponctuelle. Pour une souscription ponctuelle, aucune alerte n'explique le blocage.
 - Une souscription terminée n'est plus modifiable : sa date de fin est passée.
+
+![L'alerte Souscription expirée au-dessus du formulaire grisé](/aide/modifier-une-souscription/modifier-souscription-09-expiree.png)
+
 - **Le moment de la signature change tout.** Tant que le contributeur n'a pas signé, ou si le modèle est en Adhésion simple, la souscription est modifiée sur place : il n'y a ni nouvelle version ni avenant. Dès qu'il a signé, voir [Faire un avenant](/aide/souscriptions/faire-un-avenant), qui détaille aussi les dates minimales, la confirmation des changements et les éléments repris dans l'avenant.
 - Le **Nom**, l'**Email** et les informations légales du contributeur sont toujours enregistrés directement, même après signature : ils ne créent pas de version.
 - Le bouton **Annuler** (en haut de la page, ou sur la ligne d'une version dans l'**Historique**) supprime la souscription et son contrat. Il est proposé tant que le contrat n'est pas signé, y compris sans contrat. Une fois le contrat signé, il disparaît. Voir [Annuler une souscription](/aide/souscriptions/annuler-une-souscription).

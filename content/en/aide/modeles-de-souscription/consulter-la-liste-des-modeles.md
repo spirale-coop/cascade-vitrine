@@ -23,6 +23,9 @@ videoStatus: none
 ### 1. Open the list
 
 In the menu, click **Modèles de souscription** (Subscription models). The page opens with the same title, the **Créer un modèle** (Create a model) button at the top right and the table of models.
+
+![The menu, with the Modèles de souscription (Subscription models) entry](/aide/consulter-la-liste-des-modeles/liste-modeles-souscription-01-menu.png)
+
 ### 2. Read the table
 
 Each row is a subscription model, with five columns:
@@ -34,6 +37,9 @@ Each row is a subscription model, with five columns:
 - **Mode d'adhésion** (Membership mode): **Contrat** (Contract) (the contributor signs a contract) or **Adhésion simple** (Simple membership) (they join without a contract).
 
 The models are sorted by name, from A to Z. A model's other settings (VAT rate, default payment method, lead times, contract text…) are not in the table: you read them by opening the model.
+
+![The table header and the Cascade's models](/aide/consulter-la-liste-des-modeles/liste-modeles-souscription-02-tableau.png)
+
 ### 3. Find a model
 
 Type a few letters in the **Rechercher…** (Search…) field: the table keeps only the models whose name contains this text. The search only covers the name, not the other columns. Clear the field to see all the models again.
@@ -41,13 +47,24 @@ Type a few letters in the **Rechercher…** (Search…) field: the table keeps o
 If no name matches, the table shows **Aucun modèle de souscription** (No subscription model), as for a Cascade that does not have any yet.
 
 A click on the **Nom** (Name) header reverses the order (from Z to A); it is the only column that can be sorted. The selector at the bottom left chooses the number of rows per page (**100 par page** (100 per page) initially), the arrows at the bottom right change page.
+
+![A search that keeps the models whose name contains « Loyer » (Rent)](/aide/consulter-la-liste-des-modeles/liste-modeles-souscription-03a-recherche.png)
+
+![A search with no results](/aide/consulter-la-liste-des-modeles/liste-modeles-souscription-03b-recherche-sans-resultat.png)
+
 ### 4. Open a model or create one
 
 - To edit a model, click anywhere on its row: there is no « Modifier » (Edit) button. See [Edit a subscription model](/en/aide/modeles-de-souscription/modifier-un-modele-de-souscription).
 - To add one, click **Créer un modèle** (Create a model) at the top right. See [Create a subscription model](/en/aide/modeles-de-souscription/creer-un-modele-de-souscription).
+
+![The Créer un modèle (Create a model) button](/aide/consulter-la-liste-des-modeles/liste-modeles-souscription-04-creer.png)
+
 ### 5. Start from an empty list
 
 In a Cascade without a model, the table is replaced by the message **Aucun modèle de souscription** (No subscription model) and a second button, **Créer un modèle de souscription** (Create a subscription model), which leads to the same form as **Créer un modèle** (Create a model). You need at least one model before inviting a contributor: see [Create a subscription (invite a contributor)](/en/aide/souscriptions/creer-une-souscription).
+
+![The empty list of a Cascade without a model](/aide/consulter-la-liste-des-modeles/liste-modeles-souscription-05-etat-vide.png)
+
 ## What happens next?
 
 Viewing the list changes nothing and sends nothing to anyone. Once a model is chosen, you move on either to editing it, or to creating a subscription that uses it (see [View and filter subscriptions](/en/aide/souscriptions/consulter-et-filtrer-les-souscriptions) to find those that already exist).

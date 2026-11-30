@@ -38,11 +38,15 @@ What is created depends on the model's recurrence:
 
 Periods are monthly for now. Each contribution is dated the first day of its period, except the first, dated the effective date.
 
-The amount is the subscription's amount, prorated for the first period if the subscription starts mid-month, and for the last if it ends mid-month. Example: for €100 excl. VAT per month and an effective date of November 16, the first contribution is €50 excl. VAT (15 days out of the month's 30, the effective date included). For an end date, it is the same calculation, on the days elapsed up to that date.
+The amount is the subscription's amount. When the model's **Prorata** (Pro rata) box is checked (the default), the first period is prorated if the subscription starts mid-month, and the last if it ends mid-month. Example: for €100 excl. VAT per month and an effective date of November 16, the first contribution is €50 excl. VAT (15 days out of the month's 30, the effective date included). For an end date, it is the same calculation, on the days elapsed up to that date.
+
+If the **Prorata** box is unchecked, the first and last periods are due in full. Cascade uses the model's setting at the time each contribution is created: the last contribution therefore follows the setting in force when it is created.
 
 ### 3. Find the contributions in the list
 
 In the menu, go to **Contributions**. Contributions created by Cascade carry a calendar icon: hover over it to read **Automatique** (Automatic). Those you create yourself carry a hand-shaped icon (**Manuelle** (Manual)). To find them faster, see [View and filter contributions](/en/aide/contributions/consulter-et-filtrer-les-contributions).
+
+![The contributions list: the calendar icon indicates a contribution created automatically](/aide/generer-automatiquement-les-contributions-recurrentes/generer-contributions-recurrentes-01-liste.png)
 ## What happens next?
 
 - **Status**: each contribution is **À facturer** (To invoice) if the subscription model uses the Facture (Invoice) sending method, otherwise **Nouvelle** (New).
@@ -68,6 +72,6 @@ Check whether the model requires a contract: in that case, the contributions onl
 For a subscription with no end date, Cascade creates the contributions 2 years in advance and extends this horizon every morning: there will always be some for the next 2 years.
 :::
 :::accordion-item{label="The first contribution is smaller than the others."}
-The subscription started mid-month: the first period is prorated on the remaining days.
+The subscription started mid-month and the model's **Prorata** box was checked when it was created: the first period is prorated on the remaining days. If the box is unchecked at creation, the first period is at the full amount.
 :::
 ::

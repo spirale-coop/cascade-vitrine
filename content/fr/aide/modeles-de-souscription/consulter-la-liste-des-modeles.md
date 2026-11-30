@@ -23,6 +23,9 @@ videoStatus: none
 ### 1. Ouvre la liste
 
 Dans le menu, clique sur **Modèles de souscription**. La page s'ouvre avec le même titre, le bouton **Créer un modèle** en haut à droite et le tableau des modèles.
+
+![Le menu, avec l'entrée Modèles de souscription](/aide/consulter-la-liste-des-modeles/liste-modeles-souscription-01-menu.png)
+
 ### 2. Lis le tableau
 
 Chaque ligne est un modèle de souscription, avec cinq colonnes :
@@ -34,6 +37,9 @@ Chaque ligne est un modèle de souscription, avec cinq colonnes :
 - **Mode d'adhésion** : **Contrat** (le contributeur signe un contrat) ou **Adhésion simple** (il rejoint sans contrat).
 
 Les modèles sont classés par nom, de A à Z. Les autres réglages d'un modèle (taux de TVA, moyen de paiement par défaut, délais, texte du contrat…) ne sont pas dans le tableau : ils se lisent en ouvrant le modèle.
+
+![L'en-tête du tableau et les modèles de la cascade](/aide/consulter-la-liste-des-modeles/liste-modeles-souscription-02-tableau.png)
+
 ### 3. Retrouve un modèle
 
 Tape quelques lettres dans le champ **Rechercher…** : le tableau ne garde que les modèles dont le nom contient ce texte. La recherche ne porte que sur le nom, pas sur les autres colonnes. Efface le champ pour revoir tous les modèles.
@@ -41,13 +47,24 @@ Tape quelques lettres dans le champ **Rechercher…** : le tableau ne garde que 
 Si aucun nom ne correspond, le tableau affiche **Aucun modèle de souscription**, comme pour une cascade qui n'en a pas encore.
 
 Un clic sur l'en-tête **Nom** inverse l'ordre (de Z à A) ; c'est la seule colonne qui se trie. Le sélecteur en bas à gauche choisit le nombre de lignes par page (**100 par page** au départ), les flèches en bas à droite changent de page.
+
+![Une recherche qui garde les modèles dont le nom contient « Loyer »](/aide/consulter-la-liste-des-modeles/liste-modeles-souscription-03a-recherche.png)
+
+![Une recherche sans résultat](/aide/consulter-la-liste-des-modeles/liste-modeles-souscription-03b-recherche-sans-resultat.png)
+
 ### 4. Ouvre un modèle ou crée-en un
 
 - Pour modifier un modèle, clique n'importe où sur sa ligne : il n'y a pas de bouton « Modifier ». Voir [Modifier un modèle de souscription](/aide/modeles-de-souscription/modifier-un-modele-de-souscription).
 - Pour en ajouter un, clique sur **Créer un modèle** en haut à droite. Voir [Créer un modèle de souscription](/aide/modeles-de-souscription/creer-un-modele-de-souscription).
+
+![Le bouton Créer un modèle](/aide/consulter-la-liste-des-modeles/liste-modeles-souscription-04-creer.png)
+
 ### 5. Pars d'une liste vide
 
 Dans une cascade sans modèle, le tableau est remplacé par le message **Aucun modèle de souscription** et un second bouton, **Créer un modèle de souscription**, qui mène au même formulaire que **Créer un modèle**. Il te faut au moins un modèle avant d'inviter un contributeur : voir [Créer une souscription (inviter un contributeur)](/aide/souscriptions/creer-une-souscription).
+
+![La liste vide d'une cascade sans modèle](/aide/consulter-la-liste-des-modeles/liste-modeles-souscription-05-etat-vide.png)
+
 ## Et ensuite ?
 
 Consulter la liste ne change rien et n'envoie rien à personne. Une fois un modèle choisi, tu passes soit à sa modification, soit à la création d'une souscription qui l'utilise (voir [Consulter et filtrer les souscriptions](/aide/souscriptions/consulter-et-filtrer-les-souscriptions) pour retrouver celles qui existent déjà).
