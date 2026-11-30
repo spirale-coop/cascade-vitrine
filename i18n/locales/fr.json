@@ -837,8 +837,6 @@
       "notionsDescription": "Un modèle fixe les règles. Chaque contributeur y souscrit. La souscription génère des contributions, que l'on règle par des paiements.",
       "popularHeadline": "Articles populaires",
       "popularTitle": "Par où commencer",
-      "guides": "Bientôt disponible | {n} guide disponible | {n} guides disponibles",
-      "guidesOf": "{x}/{y} guide disponible | {x}/{y} guides disponibles",
       "comingSoon": "Bientôt disponible",
       "terms": "{n} termes",
       "glossaryCard": "Le vocabulaire de Cascade, de A à Z.",
