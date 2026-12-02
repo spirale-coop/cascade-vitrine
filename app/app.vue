@@ -16,6 +16,20 @@ function urlFor(code: 'fr' | 'en') {
   return SITE_URL + '/en' + (barePath.value === '/' ? '' : barePath.value)
 }
 
+// Self-hosted Umami: counted only on the production domain (not localhost or
+// previews), and not at all for browsers that send "Do Not Track".
+const umami = useRuntimeConfig().public.umami
+const umamiScript = umami.scriptUrl && umami.websiteId
+  ? [{
+      key: 'umami',
+      src: umami.scriptUrl,
+      defer: true,
+      'data-website-id': umami.websiteId,
+      'data-domains': 'www.cascade.coop',
+      'data-do-not-track': 'true'
+    }]
+  : []
+
 const isEnglish = computed(() => locale.value === 'en')
 const canonical = computed(() => urlFor(isEnglish.value && !isFallback.value ? 'en' : 'fr'))
 
@@ -57,7 +71,7 @@ useHead(() => ({
           { key: 'alt-default', rel: 'alternate', hreflang: 'x-default', href: urlFor('fr') }
         ])
   ],
-  script: [{ key: 'ld-json', type: 'application/ld+json', innerHTML: jsonLd.value }]
+  script: [{ key: 'ld-json', type: 'application/ld+json', innerHTML: jsonLd.value }, ...umamiScript]
 }))
 
 useSeoMeta({

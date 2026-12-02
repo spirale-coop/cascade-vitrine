@@ -45,11 +45,18 @@ If you write to us, we keep your email address and the content of your message i
 
 ### Hosting and protection of the website
 
-The website is served by **OVH** and goes through **Cloudflare**, which protects it and speeds up its display. To deliver pages to your browser, these providers receive your IP address and the technical details of your request. We do not measure the website's traffic and use no analytics tool.
+The website is served by **OVH** and goes through **Cloudflare**, which protects it and speeds up its display. To deliver pages to your browser, these providers receive your IP address and the technical details of your request.
 
 - **Why:** to deliver the website and protect it against attacks.
 - **Legal basis:** our legitimate interest in keeping the website available and secure.
 - **Providers:** OVH SAS and Cloudflare, Inc.
+
+### Audience measurement
+
+To know which pages are read and how visitors reach the website, we use **Umami**, an open-source analytics tool that we host ourselves: the data is not passed on to any third party. Umami sets no cookie and does not record your IP address. It records the page viewed, the website you came from, your type of device, your browser, your language and your country, derived from your IP address without keeping it. Visits are not linked to a person: we only draw aggregate statistics from them. If your browser sends the "Do Not Track" signal, your visit is not counted.
+
+- **Why:** to know the website's traffic and improve its content.
+- **Legal basis:** our legitimate interest in measuring the website's audience, under the conditions in which the CNIL (the French data protection authority) exempts such tools from consent.
 
 ### Display preference
 
@@ -62,6 +69,7 @@ This website **does not set tracking or advertising cookies**, which is why it s
 ## How long do we keep your data?
 
 - **Messages and booking requests:** 3 years after the last contact
+- **Traffic statistics:** 25 months
 
 ## Who receives your data?
 
@@ -77,5 +85,5 @@ If you believe your rights are not being respected, you can lodge a complaint wi
 
 This policy may change. The date of the last update is shown below.
 
-*Last updated: November 2026*
+*Last updated: December 2026*
 ::
