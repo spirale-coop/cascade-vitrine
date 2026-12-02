@@ -15,12 +15,11 @@ export default defineNuxtConfig({
     public: {
       // Shows the help center (/aide) button in the header and mobile menu.
       helpCenterLink: true,
-      // Self-hosted Umami (cookieless audience measurement). The script is only
-      // added to the pages when both values are set, e.g.
-      // scriptUrl: 'https://umami.cascade.coop/script.js'.
+      // Self-hosted Umami (cookieless audience measurement). Empty either value
+      // to stop loading the script.
       umami: {
         scriptUrl: 'https://umami.cascade.coop/script.js',
-        websiteId: ''
+        websiteId: 'b812c714-f47a-4fd0-a869-cb63133bde3c'
       }
     }
   },
