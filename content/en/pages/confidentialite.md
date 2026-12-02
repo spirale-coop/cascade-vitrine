@@ -85,5 +85,5 @@ If you believe your rights are not being respected, you can lodge a complaint wi
 
 This policy may change. The date of the last update is shown below.
 
-*Last updated: November 2026*
+*Last updated: December 2026*
 ::

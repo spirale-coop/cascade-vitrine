@@ -85,5 +85,5 @@ Si vous estimez que vos droits ne sont pas respectés, vous pouvez introduire un
 
 Cette politique peut évoluer. La date de dernière mise à jour figure ci-dessous.
 
-*Dernière mise à jour : novembre 2026*
+*Dernière mise à jour : décembre 2026*
 ::

@@ -17,9 +17,9 @@ export default defineNuxtConfig({
       helpCenterLink: true,
       // Self-hosted Umami (cookieless audience measurement). The script is only
       // added to the pages when both values are set, e.g.
-      // scriptUrl: 'https://stats.cascade.coop/script.js'.
+      // scriptUrl: 'https://umami.cascade.coop/script.js'.
       umami: {
-        scriptUrl: '',
+        scriptUrl: 'https://umami.cascade.coop/script.js',
         websiteId: ''
       }
     }
