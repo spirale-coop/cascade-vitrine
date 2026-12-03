@@ -5,6 +5,13 @@ const { t } = useI18n()
 
 useSeoMeta({ robots: 'noindex, nofollow' })
 const { modules } = await useAideNav()
+const askAiOpen = useAskAiOpen()
+
+function openAskAi() {
+  askAiOpen.value = true
+  // Same event name as the hub button (data-umami-event), tagged with where it came from.
+  ;(window as { umami?: { track: (name: string, data?: object) => void } }).umami?.track('aide-ia-ouvrir', { from: 'menu' })
+}
 
 // Fixed-width side columns, fluid centre, frame up to 1920px. The "On this
 // page" column only appears from xl: between lg and xl the article would be
@@ -22,7 +29,8 @@ const items = computed(() => [
   [
     { label: t('aide.nav.home'), icon: 'i-lucide-life-buoy', to: localePath('/aide'), exact: true },
     { label: t('aide.nav.glossary'), icon: 'i-lucide-book-open-text', to: localePath('/aide/glossaire') },
-    { label: t('aide.hub.changelogTitle'), icon: 'i-lucide-scroll-text', to: localePath('/changelog') }
+    { label: t('aide.hub.changelogTitle'), icon: 'i-lucide-scroll-text', to: localePath('/changelog') },
+    { label: t('aide.ia.button'), icon: 'i-lucide-sparkles', onSelect: openAskAi }
   ],
   [
     { label: t('aide.nav.themes'), type: 'label' as const },
@@ -81,5 +89,7 @@ const items = computed(() => [
         </div>
       </div>
     </div>
+
+    <AideAskAi :trigger="false" />
   </UContainer>
 </template>

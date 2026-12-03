@@ -1,12 +1,15 @@
 <script setup lang="ts">
 /**
- * "Ask an AI" button of the help hub: a short how-to for asking any AI
- * assistant, which reads the help center in Markdown (/aide.md, see
- * server/middleware/aide-markdown.ts) from the starter message.
+ * "Ask an AI" dialog: a short how-to for asking any AI assistant, which reads
+ * the help center in Markdown (/aide.md, see server/middleware/aide-markdown.ts)
+ * from the starter message. On the help hub it brings its own button; in the
+ * help sidebar the menu entry opens it through useAskAiOpen().
  */
+withDefaults(defineProps<{ trigger?: boolean }>(), { trigger: true })
+
 const { t } = useI18n()
 
-const open = ref(false)
+const open = useAskAiOpen()
 const copied = ref(false)
 
 async function copyPrompt() {
@@ -28,6 +31,7 @@ async function copyPrompt() {
     :ui="{ content: 'sm:max-w-xl' }"
   >
     <UButton
+      v-if="trigger"
       :label="t('aide.ia.button')"
       icon="i-lucide-sparkles"
       color="neutral"
