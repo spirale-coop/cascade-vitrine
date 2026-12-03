@@ -5,6 +5,13 @@ const localePath = useLocalePath()
 const colorMode = useColorMode()
 const showHelpLink = useRuntimeConfig().public.helpCenterLink
 
+// Help pages have a Markdown twin (server/middleware/aide-markdown.ts): point agents to it.
+useHead({
+  link: computed(() => /^(\/en)?\/aide(\/|$)/.test(route.path)
+    ? [{ rel: 'alternate', type: 'text/markdown', href: `${route.path.replace(/\/$/, '')}.md` }]
+    : [])
+})
+
 const colorModeTooltip = computed(() => colorMode.value === 'dark' ? t('nav.lightMode') : t('nav.darkMode'))
 
 const links = computed(() => [

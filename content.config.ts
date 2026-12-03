@@ -8,6 +8,22 @@ const experimentsSchema = z.object({
   url: z.string().optional()
 })
 
+const aideSchema = z.object({
+  module: z.string(),
+  moduleSlug: z.string(),
+  order: z.number().default(0),
+  actors: z.array(z.string()).default([]),
+  enBref: z.string().default(''),
+  where: z.string().default(''),
+  status: z.enum(['draft', 'review', 'valid']).default('draft'),
+  needs: z.array(z.string()).default([]),
+  glossary: z.array(z.string()).default([]),
+  video: z.string().default(''),
+  videoStatus: z.enum(['none', 'script', 'todo', 'review', 'done']).default('none'),
+  // Raw Markdown, kept for the .md version of the help (server/middleware/aide-markdown.ts).
+  rawbody: z.string().default('')
+})
+
 export default defineContentConfig({
   collections: {
     pages_fr: defineCollection({
@@ -21,36 +37,12 @@ export default defineContentConfig({
     aide_fr: defineCollection({
       type: 'page',
       source: { include: 'fr/aide/**', prefix: '/aide' },
-      schema: z.object({
-        module: z.string(),
-        moduleSlug: z.string(),
-        order: z.number().default(0),
-        actors: z.array(z.string()).default([]),
-        enBref: z.string().default(''),
-        where: z.string().default(''),
-        status: z.enum(['draft', 'review', 'valid']).default('draft'),
-        needs: z.array(z.string()).default([]),
-        glossary: z.array(z.string()).default([]),
-        video: z.string().default(''),
-        videoStatus: z.enum(['none', 'script', 'todo', 'review', 'done']).default('none')
-      })
+      schema: aideSchema
     }),
     aide_en: defineCollection({
       type: 'page',
       source: { include: 'en/aide/**', prefix: '/aide' },
-      schema: z.object({
-        module: z.string(),
-        moduleSlug: z.string(),
-        order: z.number().default(0),
-        actors: z.array(z.string()).default([]),
-        enBref: z.string().default(''),
-        where: z.string().default(''),
-        status: z.enum(['draft', 'review', 'valid']).default('draft'),
-        needs: z.array(z.string()).default([]),
-        glossary: z.array(z.string()).default([]),
-        video: z.string().default(''),
-        videoStatus: z.enum(['none', 'script', 'todo', 'review', 'done']).default('none')
-      })
+      schema: aideSchema
     }),
     experiments_fr: defineCollection({
       type: 'data',

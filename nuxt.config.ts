@@ -1,3 +1,21 @@
+import { readdirSync, readFileSync } from 'node:fs'
+import { AIDE_MODULES } from './app/utils/aide'
+
+/** The .md twin of every readable help page, to prerender (server/middleware/aide-markdown.ts). Nothing links to them, so the crawler would never find them. */
+function aideMarkdownRoutes() {
+  const routes: string[] = []
+  for (const prefix of ['', '/en']) {
+    const lang = prefix ? 'en' : 'fr'
+    routes.push(`${prefix}/aide.md`, `${prefix}/aide/glossaire.md`, ...AIDE_MODULES.map(m => `${prefix}/aide/${m.slug}.md`))
+    for (const file of readdirSync(`content/${lang}/aide`, { recursive: true, encoding: 'utf8' })) {
+      if (file.endsWith('.md') && !/^status: draft$/m.test(readFileSync(`content/${lang}/aide/${file}`, 'utf8'))) {
+        routes.push(`${prefix}/aide/${file}`)
+      }
+    }
+  }
+  return routes
+}
+
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   modules: ['@nuxt/ui', '@nuxt/content', '@nuxtjs/i18n'],
@@ -19,8 +37,8 @@ export default defineNuxtConfig({
     }
   },
   nitro: {
-    // Not linked from any page, so the crawler would never find it.
-    prerender: { routes: ['/sitemap.xml'] }
+    // Not linked from any page, so the crawler would never find them.
+    prerender: { routes: ['/sitemap.xml', ...aideMarkdownRoutes()] }
   },
   i18n: {
     locales: [
