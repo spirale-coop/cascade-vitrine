@@ -95,7 +95,7 @@ steps:
     status: available
   - icon: i-lucide-file-signature
     label: Souscription & invitation
-    automation: Parcours guidé, signature électronique, et invitation en masse par import CSV
+    automation: Parcours guidé, signature électronique, et invitation en masse par import Excel
     status: available
   - icon: i-lucide-file-check
     label: Contractualisation
@@ -103,7 +103,7 @@ steps:
     status: available
   - icon: i-lucide-file-diff
     label: Avenants
-    automation: Détection des changements et régénération automatique du contrat
+    automation: Détection des changements et génération de l'avenant à signer
     status: available
   - icon: i-lucide-shield-check
     label: Documents à valider
@@ -111,11 +111,11 @@ steps:
     status: available
   - icon: i-lucide-hand-coins
     label: Contributions
-    automation: Génération automatique à chaque échéance, cas particuliers gérés à la main
+    automation: Générées automatiquement à l'avance pour chaque échéance, cas particuliers gérés à la main
     status: available
   - icon: i-lucide-receipt-text
     label: Facturation & export comptable
-    automation: Facture conforme générée automatiquement à chaque paiement, export comptable prêt pour Pennylane
+    automation: Facture conforme générée automatiquement avant chaque échéance, export comptable prêt pour Pennylane
     status: available
   - icon: i-lucide-credit-card
     label: Paiements

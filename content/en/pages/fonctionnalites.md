@@ -22,11 +22,11 @@ lots:
     description: Define once the rules that will apply to every subscription derived from them.
     mockup: subscription-model
     features:
-      - 'Recurrence: one-off or recurring (weekly, monthly, quarterly, annual)'
+      - 'Recurrence: one-off (by the day or by the hour), monthly or permanent with no end date (weekly, quarterly and annual cycles coming soon)'
       - Amount set by the manager for each subscription, or in the model (price excl. VAT, or free)
-      - Billing by invoice or by email notification
+      - Invoice sent by email (plain email notification coming soon)
       - Membership by contract, by agreeing to terms or simple, with a contract and amendment template
-      - Simple receipt or tax receipt once the contribution is paid
+      - Tax receipt sent automatically once the donation is paid
     automation: A single model, applied automatically to every new subscription. Define as many different models as you need.
   - icon: i-lucide-file-signature
     title: Subscription & invitation
@@ -34,9 +34,9 @@ lots:
     mockup: subscriptions
     features:
       - Subscription derived from a subscription model
-      - Bulk invitation via CSV import
-      - Electronic signature and supporting documents collected at creation
-      - Full version history and alerts before due dates
+      - Bulk invitation by importing an Excel file
+      - Electronic signature and supporting documents collected at signature
+      - Full version history
     automation: Bulk import to onboard large volumes of subscribers at once.
   - icon: i-lucide-file-check
     title: Contracting
@@ -45,20 +45,20 @@ lots:
     features:
       - Contract generated from the subscription details, filled in by you or by the subscriber
       - 'Membership by agreeing to terms: the contributor signs your terms, with no countersignature on your side'
-      - 'Status tracking: to sign, signed, rejected'
+      - 'Status tracking: invitation sent, to be signed by the contributor, documents to review, to countersign, signed'
       - Electronic signature
-      - Archiving and export of the signed contract
-    automation: The contract is generated at the time of subscription.
+      - Signed contract archived and downloadable as PDF
+    automation: "The contract is pre-filled from the model at subscription: you just review and send it."
   - icon: i-lucide-file-diff
     title: Amendments
-    description: Detect changes on a subscription or on a model, and generate an amendment on the affected contracts.
+    description: Detect changes on a subscription and generate the amendment to the affected contract.
     mockup: amendments
     features:
-      - Automatic change detection (amount, resources, duration…)
+      - Automatic change detection (amount, dates, billing address…)
       - Amendment generation
       - Full version history
       - Notification to the contributor for signature
-    automation: "Every change creates an amendment. Coming soon: a change made from a subscription model will generate amendments in bulk."
+    automation: "Every change to a subscription under contract prepares the amendment, ready to review and send for signature. Coming soon: a change made from a subscription model will generate amendments in bulk."
   - icon: i-lucide-shield-check
     title: Documents to review
     description: Collect supporting documents at signature and track their review by the manager.
@@ -67,16 +67,17 @@ lots:
       - Requested documents configurable per subscription model
       - Documents collected at subscription signature
       - Accepted or rejected with reason by the manager
-    automation: The subscription status stays on hold until every required document is reviewed.
+    automation: The contract waits until every required document is accepted before moving on to your countersignature.
   - icon: i-lucide-hand-coins
     title: Contributions
     description: Manage one-off or recurring contributions.
     mockup: contributions
     features:
       - Recurring contributions generated for each subscription, with correctly prorated amounts
-      - Payments triggered automatically at each due date
+      - SEPA direct debit triggered automatically on the due date
       - Manual contributions to handle special cases, without losing the subscription's context
       - Manual invoicing, one at a time or in bulk
+      - Spotting and settling amount gaps after an amendment
     automation: A single operational cockpit for managing the collective's financial activity.
   - icon: i-lucide-receipt-text
     title: Invoicing
@@ -86,14 +87,14 @@ lots:
       - Invoice generation from contributions
       - Credit note management
       - Legal numbering and full content (VAT, mandatory notices, IBAN…)
-      - 'Statuses: issued, paid, overdue'
-      - E-invoices sent through SuperPDP, an approved platform, with status tracking
+      - 'Statuses: to invoice, invoiced, partially paid, paid'
       - Accounting export ready for Pennylane (customer, revenue and VAT accounts, analytic codes)
-    automation: Invoices issued and sent automatically at each due date, with no manual intervention.
+    automation: Invoice issued and sent automatically before each due date, according to the lead time set in the model.
   - icon: i-lucide-line-chart
     title: Oversight
     description: Understand the collective's resources, contributions, and flows at a glance.
     mockup: pilotage
+    status: upcoming
     features:
       - Dashboards by resource or occupant
       - Overview of contributions and payments
@@ -131,7 +132,7 @@ lots:
     features:
       - Direct sync with accounting software (the Pennylane export is already available)
       - Payments synced with existing providers (direct debit through Stripe is already available)
-      - E-invoicing compliant with regulatory requirements (sending through SuperPDP is already available)
+      - E-invoicing compliant with regulatory requirements, through the approved platform SuperPDP (being activated)
     automation: Entries sync automatically with your existing tools, with no re-entry.
   - icon: i-lucide-heart-handshake
     title: Nonprofit mode

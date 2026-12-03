@@ -104,62 +104,62 @@
       "windowTitle": "cascade.coop — Subscription models",
       "tiers-lieux": {
         "title": "Shared office",
-        "subtitle": "Applied to 12 active subscriptions",
+        "subtitle": "VAT rate: 0%",
         "rules": [
-          { "label": "Recurrence", "value": "Monthly" },
-          { "label": "Amount", "value": "Set — €340" },
-          { "label": "Billing", "value": "By invoice" },
-          { "label": "Membership", "value": "Contract + automatic amendment" }
+          { "label": "Recurrence", "value": "Recurring — monthly" },
+          { "label": "Contribution amount", "value": "Set by the manager" },
+          { "label": "Sending method", "value": "Invoice" },
+          { "label": "Membership mode", "value": "Contract" }
         ]
       },
       "cooperatives": {
         "title": "Cooperative member share",
-        "subtitle": "Applied to 34 active subscriptions",
+        "subtitle": "VAT rate: 0%",
         "rules": [
-          { "label": "Recurrence", "value": "One-time" },
-          { "label": "Amount", "value": "Fixed — €50" },
-          { "label": "Billing", "value": "By invoice" },
-          { "label": "Membership", "value": "Simple membership" }
+          { "label": "Recurrence", "value": "Permanent (no end date)" },
+          { "label": "Contribution amount", "value": "Set by the manager" },
+          { "label": "Sending method", "value": "Invoice" },
+          { "label": "Membership mode", "value": "Contract" }
         ]
       },
       "ateliers": {
         "title": "Workshop membership",
-        "subtitle": "Applied to 27 active subscriptions",
+        "subtitle": "VAT rate: 0%",
         "rules": [
-          { "label": "Recurrence", "value": "Monthly" },
-          { "label": "Amount", "value": "Set — €25" },
-          { "label": "Billing", "value": "By notification" },
-          { "label": "Membership", "value": "Membership + amendment" }
+          { "label": "Recurrence", "value": "Recurring — monthly" },
+          { "label": "Contribution amount", "value": "Set by the manager" },
+          { "label": "Sending method", "value": "Invoice" },
+          { "label": "Membership mode", "value": "Contract" }
         ]
       },
       "federation": {
         "title": "Annual section dues",
-        "subtitle": "Applied to 38 active subscriptions",
+        "subtitle": "VAT rate: 0%",
         "rules": [
-          { "label": "Recurrence", "value": "Annual" },
-          { "label": "Amount", "value": "Tiered — €80 to €400" },
-          { "label": "Billing", "value": "By invoice" },
-          { "label": "Membership", "value": "Membership + federation charter" }
+          { "label": "Recurrence", "value": "One-time" },
+          { "label": "Contribution amount", "value": "Set by the manager" },
+          { "label": "Sending method", "value": "Invoice" },
+          { "label": "Membership mode", "value": "Contract" }
         ]
       },
       "creche": {
         "title": "Regular childcare",
-        "subtitle": "Applied to 16 active subscriptions",
+        "subtitle": "VAT rate: 0%",
         "rules": [
-          { "label": "Recurrence", "value": "Monthly" },
-          { "label": "Amount", "value": "Set — €480" },
-          { "label": "Billing", "value": "By invoice" },
-          { "label": "Membership", "value": "Contract + parent duty roster" }
+          { "label": "Recurrence", "value": "Recurring — monthly" },
+          { "label": "Contribution amount", "value": "Set by the manager" },
+          { "label": "Sending method", "value": "Invoice" },
+          { "label": "Membership mode", "value": "Contract" }
         ]
       },
       "fanfare": {
         "title": "Musician's dues",
-        "subtitle": "Applied to 28 active subscriptions",
+        "subtitle": "VAT rate: 0%",
         "rules": [
-          { "label": "Recurrence", "value": "Annual" },
-          { "label": "Amount", "value": "Set — €90" },
-          { "label": "Billing", "value": "By invoice" },
-          { "label": "Membership", "value": "Membership + group charter" }
+          { "label": "Recurrence", "value": "One-time" },
+          { "label": "Contribution amount", "value": "Set by the manager" },
+          { "label": "Sending method", "value": "Invoice" },
+          { "label": "Membership mode", "value": "Contract" }
         ]
       }
     },
@@ -168,49 +168,49 @@
       "tiers-lieux": {
         "subtitle": "Contributions — La Grange temporary use",
         "items": [
-          { "subscription": "Atelier Nomade — Monthly rent", "date": "1 March 2026", "paymentMethod": "Bank transfer", "amount": "340 €", "status": "Invoiced", "color": "neutral" },
-          { "subscription": "Studio Kerne — Monthly rent", "date": "1 April 2026", "paymentMethod": "SEPA direct debit", "amount": "260 €", "status": "To invoice", "color": "warning" },
-          { "subscription": "Atelier Nomade — Meeting room, 2h", "date": "14 March 2026", "paymentMethod": "Card payment", "amount": "15 €", "status": "Invoiced", "color": "neutral" }
+          { "subscription": "Atelier Nomade — Monthly rent", "date": "March 2026", "paymentMethod": "SEPA bank transfer", "amount": "340 €", "status": "Invoiced", "color": "primary" },
+          { "subscription": "Studio Kerne — Monthly rent", "date": "April 2026", "paymentMethod": "SEPA direct debit", "amount": "260 €", "status": "To invoice", "color": "warning" },
+          { "subscription": "Atelier Nomade — Meeting room, 2h", "date": "14 March 2026", "paymentMethod": "Bank card", "amount": "15 €", "status": "Invoiced", "color": "primary" }
         ]
       },
       "cooperatives": {
         "subtitle": "Contributions — Lieux Vivants Cooperative",
         "items": [
-          { "subscription": "Lucas Martin — Membership share", "date": "1 January 2026", "paymentMethod": "Bank transfer", "amount": "50 €", "status": "Invoiced", "color": "neutral" },
+          { "subscription": "Lucas Martin — Membership share", "date": "1 January 2026", "paymentMethod": "SEPA bank transfer", "amount": "50 €", "status": "Invoiced", "color": "primary" },
           { "subscription": "Sophie Dubois — Membership share", "date": "3 March 2026", "paymentMethod": "SEPA direct debit", "amount": "50 €", "status": "To invoice", "color": "warning" },
-          { "subscription": "Atelier Nomade — Share ×3", "date": "1 January 2026", "paymentMethod": "Bank transfer", "amount": "150 €", "status": "Invoiced", "color": "neutral" }
+          { "subscription": "Atelier Nomade — Share ×3", "date": "1 January 2026", "paymentMethod": "SEPA bank transfer", "amount": "150 €", "status": "Invoiced", "color": "primary" }
         ]
       },
       "ateliers": {
         "subtitle": "Contributions — Les Mains Vertes Workshop",
         "items": [
-          { "subscription": "Marie Petit — Workshop membership", "date": "1 March 2026", "paymentMethod": "Card payment", "amount": "18 €", "status": "Invoiced", "color": "neutral" },
-          { "subscription": "Thomas Roy — Woodworking machine", "date": "1 April 2026", "paymentMethod": "SEPA direct debit", "amount": "24 €", "status": "To invoice", "color": "warning" },
-          { "subscription": "Léa Fontaine — Membership + locker", "date": "5 March 2026", "paymentMethod": "Cash", "amount": "30 €", "status": "Invoiced", "color": "neutral" }
+          { "subscription": "Marie Petit — Workshop membership", "date": "March 2026", "paymentMethod": "Bank card", "amount": "18 €", "status": "Invoiced", "color": "primary" },
+          { "subscription": "Thomas Roy — Woodworking machine", "date": "April 2026", "paymentMethod": "SEPA direct debit", "amount": "24 €", "status": "To invoice", "color": "warning" },
+          { "subscription": "Léa Fontaine — Membership + locker", "date": "March 2026 (from the 5th)", "paymentMethod": "Cash", "amount": "30 €", "status": "Invoiced", "color": "primary" }
         ]
       },
       "federation": {
         "subtitle": "Contributions — French Multisport Federation",
         "items": [
-          { "subscription": "Rhône Section — Annual dues", "date": "1 March 2026", "paymentMethod": "Bank transfer", "amount": "180 €", "status": "Invoiced", "color": "neutral" },
-          { "subscription": "Isère Section — Annual dues", "date": "1 April 2026", "paymentMethod": "SEPA direct debit", "amount": "120 €", "status": "To invoice", "color": "warning" },
-          { "subscription": "Loire Section — Annual dues", "date": "15 March 2026", "paymentMethod": "Bank transfer", "amount": "320 €", "status": "Invoiced", "color": "neutral" }
+          { "subscription": "Rhône Section — Annual dues", "date": "2026", "paymentMethod": "SEPA bank transfer", "amount": "180 €", "status": "Invoiced", "color": "primary" },
+          { "subscription": "Isère Section — Annual dues", "date": "2026", "paymentMethod": "SEPA direct debit", "amount": "120 €", "status": "To invoice", "color": "warning" },
+          { "subscription": "Loire Section — Annual dues", "date": "2026 (from 15 March)", "paymentMethod": "SEPA bank transfer", "amount": "320 €", "status": "Invoiced", "color": "primary" }
         ]
       },
       "creche": {
         "subtitle": "Contributions — Daycare \"Les petits fripons\"",
         "items": [
-          { "subscription": "Haddad Family — Regular care", "date": "1 March 2026", "paymentMethod": "SEPA direct debit", "amount": "780 €", "status": "Invoiced", "color": "neutral" },
-          { "subscription": "Rousseau Family — Regular care", "date": "1 April 2026", "paymentMethod": "Bank transfer", "amount": "480 €", "status": "To invoice", "color": "warning" },
-          { "subscription": "Morel Family — Regular care", "date": "1 March 2026", "paymentMethod": "Card payment", "amount": "320 €", "status": "Invoiced", "color": "neutral" }
+          { "subscription": "Haddad Family — Regular care", "date": "March 2026", "paymentMethod": "SEPA direct debit", "amount": "780 €", "status": "Invoiced", "color": "primary" },
+          { "subscription": "Rousseau Family — Regular care", "date": "April 2026", "paymentMethod": "SEPA bank transfer", "amount": "480 €", "status": "To invoice", "color": "warning" },
+          { "subscription": "Morel Family — Regular care", "date": "March 2026", "paymentMethod": "Bank card", "amount": "320 €", "status": "Invoiced", "color": "primary" }
         ]
       },
       "fanfare": {
         "subtitle": "Contributions — Faubourg Marching Band",
         "items": [
-          { "subscription": "Nora Benali — Annual dues", "date": "1 January 2026", "paymentMethod": "Bank transfer", "amount": "90 €", "status": "Invoiced", "color": "neutral" },
-          { "subscription": "Julien Costa — Annual dues", "date": "1 January 2027", "paymentMethod": "Cash", "amount": "70 €", "status": "To invoice", "color": "warning" },
-          { "subscription": "Inès Lambert — Tuba rental", "date": "5 March 2026", "paymentMethod": "SEPA direct debit", "amount": "20 €", "status": "Invoiced", "color": "neutral" }
+          { "subscription": "Nora Benali — Annual dues", "date": "2026", "paymentMethod": "SEPA bank transfer", "amount": "90 €", "status": "Invoiced", "color": "primary" },
+          { "subscription": "Julien Costa — Annual dues", "date": "2027", "paymentMethod": "Cash", "amount": "70 €", "status": "To invoice", "color": "warning" },
+          { "subscription": "Inès Lambert — Tuba rental", "date": "5 March 2026", "paymentMethod": "SEPA direct debit", "amount": "20 €", "status": "Invoiced", "color": "primary" }
         ]
       }
     },
@@ -272,125 +272,125 @@
     },
     "subscriptionsMockup": {
       "windowTitle": "Subscriptions",
-      "headline": "Active subscriptions",
-      "newButton": "New subscription",
+      "headline": "Subscriptions",
+      "newButton": "Create a subscription",
       "columns": {
         "occupant": "Contributor",
         "model": "Subscription model",
-        "contribution": "Contribution",
+        "contribution": "Amount",
         "status": "Status"
       },
       "tiers-lieux": {
-        "subtitle": "La Grange temporary use — 4 active occupants",
+        "subtitle": "La Grange temporary use — 4 subscriptions",
         "rows": [
-          { "occupant": "Atelier Nomade", "model": "Shared office", "contribution": "340 € / month", "statut": "Up to date" },
-          { "occupant": "Collectif Lisière", "model": "Shared office", "contribution": "210 € / month", "statut": "Amendment in progress" },
-          { "occupant": "La Filature Coop", "model": "Shared office", "contribution": "480 € / month", "statut": "Up to date" },
-          { "occupant": "Studio Kerne", "model": "Shared office", "contribution": "260 € / month", "statut": "Pending" }
+          { "occupant": "Atelier Nomade", "model": "Shared office", "contribution": "€340", "statut": "Active" },
+          { "occupant": "Collectif Lisière", "model": "Shared office", "contribution": "€210", "statut": "Active" },
+          { "occupant": "La Filature Coop", "model": "Shared office", "contribution": "€480", "statut": "Active" },
+          { "occupant": "Studio Kerne", "model": "Shared office", "contribution": "€260", "statut": "Upcoming" }
         ]
       },
       "cooperatives": {
-        "subtitle": "Lieux Vivants Cooperative — 4 active co-op members",
+        "subtitle": "Lieux Vivants Cooperative — 4 subscriptions",
         "rows": [
-          { "occupant": "Lucas Martin", "model": "Cooperative member share", "contribution": "50 €", "statut": "Up to date" },
-          { "occupant": "Sophie Dubois", "model": "Cooperative member share", "contribution": "50 €", "statut": "Amendment in progress" },
-          { "occupant": "Atelier Nomade", "model": "Cooperative member share", "contribution": "150 €", "statut": "Up to date" },
-          { "occupant": "Studio Kerne", "model": "Cooperative member share", "contribution": "50 €", "statut": "Pending" }
+          { "occupant": "Lucas Martin", "model": "Cooperative member share", "contribution": "€50", "statut": "Active" },
+          { "occupant": "Sophie Dubois", "model": "Cooperative member share", "contribution": "€50", "statut": "Active" },
+          { "occupant": "Atelier Nomade", "model": "Cooperative member share", "contribution": "€150", "statut": "Active" },
+          { "occupant": "Studio Kerne", "model": "Cooperative member share", "contribution": "€50", "statut": "Upcoming" }
         ]
       },
       "ateliers": {
-        "subtitle": "Les Mains Vertes Workshop — 4 active members",
+        "subtitle": "Les Mains Vertes Workshop — 4 subscriptions",
         "rows": [
-          { "occupant": "Marie Petit", "model": "Workshop membership", "contribution": "18 € / month", "statut": "Up to date" },
-          { "occupant": "Thomas Roy", "model": "Workshop membership", "contribution": "24 € / month", "statut": "Amendment in progress" },
-          { "occupant": "Léa Fontaine", "model": "Workshop membership", "contribution": "30 € / month", "statut": "Up to date" },
-          { "occupant": "Studio Kerne", "model": "Workshop membership", "contribution": "18 € / month", "statut": "Pending" }
+          { "occupant": "Marie Petit", "model": "Workshop membership", "contribution": "€18", "statut": "Active" },
+          { "occupant": "Thomas Roy", "model": "Workshop membership", "contribution": "€24", "statut": "Active" },
+          { "occupant": "Léa Fontaine", "model": "Workshop membership", "contribution": "€30", "statut": "Active" },
+          { "occupant": "Studio Kerne", "model": "Workshop membership", "contribution": "€18", "statut": "Upcoming" }
         ]
       },
       "federation": {
-        "subtitle": "French Multisport Federation — 4 active sections",
+        "subtitle": "French Multisport Federation — 4 subscriptions",
         "rows": [
-          { "occupant": "Rhône Section", "model": "Annual section dues", "contribution": "180 € / year", "statut": "Up to date" },
-          { "occupant": "Loire Section", "model": "Annual section dues", "contribution": "320 € / year", "statut": "Up to date" },
-          { "occupant": "Isère Section", "model": "Annual section dues", "contribution": "120 € / year", "statut": "Amendment in progress" },
-          { "occupant": "Var Section", "model": "Annual section dues", "contribution": "150 € / year", "statut": "Pending" }
+          { "occupant": "Rhône Section", "model": "Annual section dues", "contribution": "€180", "statut": "Active" },
+          { "occupant": "Loire Section", "model": "Annual section dues", "contribution": "€320", "statut": "Active" },
+          { "occupant": "Isère Section", "model": "Annual section dues", "contribution": "€120", "statut": "Active" },
+          { "occupant": "Var Section", "model": "Annual section dues", "contribution": "€150", "statut": "Upcoming" }
         ]
       },
       "creche": {
-        "subtitle": "Daycare \"Les petits fripons\" — 4 active families",
+        "subtitle": "Daycare \"Les petits fripons\" — 4 subscriptions",
         "rows": [
-          { "occupant": "Rousseau Family", "model": "Regular childcare", "contribution": "480 € / month", "statut": "Up to date" },
-          { "occupant": "Haddad Family", "model": "Regular childcare", "contribution": "780 € / month", "statut": "Up to date" },
-          { "occupant": "Morel Family", "model": "Regular childcare", "contribution": "320 € / month", "statut": "Amendment in progress" },
-          { "occupant": "Petit Family", "model": "Regular childcare", "contribution": "160 € / month", "statut": "Pending" }
+          { "occupant": "Rousseau Family", "model": "Regular childcare", "contribution": "€480", "statut": "Active" },
+          { "occupant": "Haddad Family", "model": "Regular childcare", "contribution": "€780", "statut": "Active" },
+          { "occupant": "Morel Family", "model": "Regular childcare", "contribution": "€320", "statut": "Active" },
+          { "occupant": "Petit Family", "model": "Regular childcare", "contribution": "€160", "statut": "Upcoming" }
         ]
       },
       "fanfare": {
-        "subtitle": "Faubourg Marching Band — 4 active musicians",
+        "subtitle": "Faubourg Marching Band — 4 subscriptions",
         "rows": [
-          { "occupant": "Nora Benali", "model": "Musician's dues", "contribution": "90 € / year", "statut": "Up to date" },
-          { "occupant": "Julien Costa", "model": "Musician's dues", "contribution": "70 € / year", "statut": "Up to date" },
-          { "occupant": "Inès Lambert", "model": "Musician's dues", "contribution": "110 € / year", "statut": "Amendment in progress" },
-          { "occupant": "Yanis Roche", "model": "Musician's dues", "contribution": "40 € / year", "statut": "Pending" }
+          { "occupant": "Nora Benali", "model": "Musician's dues", "contribution": "€90", "statut": "Active" },
+          { "occupant": "Julien Costa", "model": "Musician's dues", "contribution": "€70", "statut": "Active" },
+          { "occupant": "Inès Lambert", "model": "Musician's dues", "contribution": "€110", "statut": "Active" },
+          { "occupant": "Yanis Roche", "model": "Musician's dues", "contribution": "€40", "statut": "Upcoming" }
         ]
       }
     },
     "invoicesMockup": {
-      "windowTitle": "Invoicing",
-      "headline": "Invoices",
-      "newButton": "New invoice",
+      "windowTitle": "Contributions",
+      "headline": "Invoiced contributions",
+      "newButton": "Launch invoicing",
       "tiers-lieux": {
-        "subtitle": "La Grange temporary use — 4 in progress",
+        "subtitle": "La Grange temporary use — 4 invoices",
         "rows": [
-          { "label": "Invoice #2024-114", "org": "La Filature Coop", "amount": "480 €", "status": "Paid" },
-          { "label": "Invoice #2024-113", "org": "Atelier Nomade", "amount": "340 €", "status": "Issued" },
-          { "label": "Invoice #2024-112", "org": "Collectif Lisière", "amount": "210 €", "status": "Paid" },
-          { "label": "Invoice #2024-110", "org": "Studio Kerne", "amount": "260 €", "status": "Overdue" }
+          { "label": "GRA-F-26030014", "org": "La Filature Coop", "amount": "480 €", "status": "Paid" },
+          { "label": "GRA-F-26030013", "org": "Atelier Nomade", "amount": "340 €", "status": "Invoiced" },
+          { "label": "GRA-F-26030012", "org": "Collectif Lisière", "amount": "210 €", "status": "Paid" },
+          { "label": "GRA-F-26030010", "org": "Studio Kerne", "amount": "260 €", "status": "Partially paid" }
         ]
       },
       "cooperatives": {
-        "subtitle": "Lieux Vivants Cooperative — 4 in progress",
+        "subtitle": "Lieux Vivants Cooperative — 4 invoices",
         "rows": [
-          { "label": "Invoice #2024-214", "org": "Lucas Martin", "amount": "50 €", "status": "Paid" },
-          { "label": "Invoice #2024-213", "org": "Sophie Dubois", "amount": "50 €", "status": "Issued" },
-          { "label": "Invoice #2024-212", "org": "Atelier Nomade", "amount": "150 €", "status": "Paid" },
-          { "label": "Invoice #2024-210", "org": "Studio Kerne", "amount": "50 €", "status": "Overdue" }
+          { "label": "LIE-F-26030014", "org": "Lucas Martin", "amount": "50 €", "status": "Paid" },
+          { "label": "LIE-F-26030013", "org": "Sophie Dubois", "amount": "50 €", "status": "Invoiced" },
+          { "label": "LIE-F-26030012", "org": "Atelier Nomade", "amount": "150 €", "status": "Paid" },
+          { "label": "LIE-F-26030010", "org": "Studio Kerne", "amount": "50 €", "status": "Partially paid" }
         ]
       },
       "ateliers": {
-        "subtitle": "Les Mains Vertes Workshop — 4 in progress",
+        "subtitle": "Les Mains Vertes Workshop — 4 invoices",
         "rows": [
-          { "label": "Invoice #2024-314", "org": "Marie Petit", "amount": "18 €", "status": "Paid" },
-          { "label": "Invoice #2024-313", "org": "Thomas Roy", "amount": "24 €", "status": "Issued" },
-          { "label": "Invoice #2024-312", "org": "Léa Fontaine", "amount": "30 €", "status": "Paid" },
-          { "label": "Invoice #2024-310", "org": "Studio Kerne", "amount": "18 €", "status": "Overdue" }
+          { "label": "MVE-F-26030014", "org": "Marie Petit", "amount": "18 €", "status": "Paid" },
+          { "label": "MVE-F-26030013", "org": "Thomas Roy", "amount": "24 €", "status": "Invoiced" },
+          { "label": "MVE-F-26030012", "org": "Léa Fontaine", "amount": "30 €", "status": "Paid" },
+          { "label": "MVE-F-26030010", "org": "Studio Kerne", "amount": "18 €", "status": "Partially paid" }
         ]
       },
       "federation": {
-        "subtitle": "French Multisport Federation — 4 in progress",
+        "subtitle": "French Multisport Federation — 4 invoices",
         "rows": [
-          { "label": "Invoice #2024-414", "org": "Loire Section", "amount": "320 €", "status": "Paid" },
-          { "label": "Invoice #2024-413", "org": "Rhône Section", "amount": "180 €", "status": "Issued" },
-          { "label": "Invoice #2024-412", "org": "Isère Section", "amount": "120 €", "status": "Paid" },
-          { "label": "Invoice #2024-410", "org": "Var Section", "amount": "150 €", "status": "Overdue" }
+          { "label": "FFM-F-26030014", "org": "Loire Section", "amount": "320 €", "status": "Paid" },
+          { "label": "FFM-F-26030013", "org": "Rhône Section", "amount": "180 €", "status": "Invoiced" },
+          { "label": "FFM-F-26030012", "org": "Isère Section", "amount": "120 €", "status": "Paid" },
+          { "label": "FFM-F-26030010", "org": "Var Section", "amount": "150 €", "status": "Partially paid" }
         ]
       },
       "creche": {
-        "subtitle": "Daycare \"Les petits fripons\" — 4 in progress",
+        "subtitle": "Daycare \"Les petits fripons\" — 4 invoices",
         "rows": [
-          { "label": "Invoice #2024-514", "org": "Haddad Family", "amount": "780 €", "status": "Paid" },
-          { "label": "Invoice #2024-513", "org": "Rousseau Family", "amount": "480 €", "status": "Issued" },
-          { "label": "Invoice #2024-512", "org": "Morel Family", "amount": "320 €", "status": "Paid" },
-          { "label": "Invoice #2024-510", "org": "Petit Family", "amount": "160 €", "status": "Overdue" }
+          { "label": "PFR-F-26030014", "org": "Haddad Family", "amount": "780 €", "status": "Paid" },
+          { "label": "PFR-F-26030013", "org": "Rousseau Family", "amount": "480 €", "status": "Invoiced" },
+          { "label": "PFR-F-26030012", "org": "Morel Family", "amount": "320 €", "status": "Paid" },
+          { "label": "PFR-F-26030010", "org": "Petit Family", "amount": "160 €", "status": "Partially paid" }
         ]
       },
       "fanfare": {
-        "subtitle": "Faubourg Marching Band — 4 in progress",
+        "subtitle": "Faubourg Marching Band — 4 invoices",
         "rows": [
-          { "label": "Invoice #2024-614", "org": "Nora Benali", "amount": "90 €", "status": "Paid" },
-          { "label": "Invoice #2024-613", "org": "Julien Costa", "amount": "70 €", "status": "Issued" },
-          { "label": "Invoice #2024-612", "org": "Inès Lambert", "amount": "110 €", "status": "Paid" },
-          { "label": "Invoice #2024-610", "org": "Yanis Roche", "amount": "40 €", "status": "Overdue" }
+          { "label": "FAN-F-26030014", "org": "Nora Benali", "amount": "90 €", "status": "Paid" },
+          { "label": "FAN-F-26030013", "org": "Julien Costa", "amount": "70 €", "status": "Invoiced" },
+          { "label": "FAN-F-26030012", "org": "Inès Lambert", "amount": "110 €", "status": "Paid" },
+          { "label": "FAN-F-26030010", "org": "Yanis Roche", "amount": "40 €", "status": "Partially paid" }
         ]
       }
     },
@@ -458,118 +458,118 @@
       "windowTitle": "Contract",
       "tiers-lieux": {
         "subtitle": "Shared office — Atelier Nomade",
-        "ref": "#1520455",
+        "ref": "no. GRA-260012",
         "steps": [
           { "label": "Contract generated from the model", "state": "done" },
           { "label": "Sent for electronic signature", "state": "done" },
-          { "label": "Contributor signature", "state": "current" }
+          { "label": "To be signed by the contributor", "state": "current" }
         ]
       },
       "cooperatives": {
         "subtitle": "Cooperative member share — Lucas Martin",
-        "ref": "#2240",
+        "ref": "no. LIE-260034",
         "steps": [
           { "label": "Contract generated from the model", "state": "done" },
           { "label": "Sent for electronic signature", "state": "done" },
-          { "label": "Co-op member signature", "state": "current" }
+          { "label": "To be signed by the contributor", "state": "current" }
         ]
       },
       "ateliers": {
         "subtitle": "Workshop membership — Marie Petit",
-        "ref": "#3312",
+        "ref": "no. MVE-260027",
         "steps": [
           { "label": "Contract generated from the model", "state": "done" },
           { "label": "Sent for electronic signature", "state": "done" },
-          { "label": "Member signature", "state": "current" }
+          { "label": "To be signed by the contributor", "state": "current" }
         ]
       },
       "federation": {
         "subtitle": "Annual section dues — Rhône Section",
-        "ref": "#4508",
+        "ref": "no. FFM-260038",
         "steps": [
           { "label": "Contract generated from the model", "state": "done" },
           { "label": "Sent for electronic signature", "state": "done" },
-          { "label": "Section manager's signature", "state": "current" }
+          { "label": "To be signed by the contributor", "state": "current" }
         ]
       },
       "creche": {
         "subtitle": "Regular childcare — Haddad Family",
-        "ref": "#5108",
+        "ref": "no. PFR-260016",
         "steps": [
           { "label": "Contract generated from the model", "state": "done" },
           { "label": "Sent for electronic signature", "state": "done" },
-          { "label": "Parents' signature", "state": "current" }
+          { "label": "To be signed by the contributor", "state": "current" }
         ]
       },
       "fanfare": {
         "subtitle": "Musician's dues — Inès Lambert",
-        "ref": "#6021",
+        "ref": "no. FAN-260028",
         "steps": [
           { "label": "Contract generated from the model", "state": "done" },
           { "label": "Sent for electronic signature", "state": "done" },
-          { "label": "Musician's signature", "state": "current" }
+          { "label": "To be signed by the contributor", "state": "current" }
         ]
       }
     },
     "amendmentsMockup": {
       "windowTitle": "Amendment",
-      "changeLabel": "Change detected",
-      "note": "Amendment and contract updated automatically, with no re-entry.",
-      "tiers-lieux": { "ref": "Amendment #2 — Contract #1520455", "fieldLabel": "Monthly amount", "before": "€340", "after": "€374" },
-      "cooperatives": { "ref": "Amendment #1 — Contract #2240", "fieldLabel": "Number of shares", "before": "1 share", "after": "2 shares" },
-      "ateliers": { "ref": "Amendment #1 — Contract #3312", "fieldLabel": "Workbench slots", "before": "Workbench 3", "after": "Workbench 3 + 5" },
-      "federation": { "ref": "Amendment #1 — Contract #4508", "fieldLabel": "Dues tier", "before": "Under 50 registered members", "after": "50 to 150 registered members" },
-      "creche": { "ref": "Amendment #1 — Contract #5108", "fieldLabel": "Care days", "before": "3 days / week", "after": "5 days / week" },
-      "fanfare": { "ref": "Amendment #2 — Contract #6021", "fieldLabel": "Instrument on loan", "before": "Percussion", "after": "Percussion + tuba" }
+      "changeLabel": "Modified items",
+      "note": "Amendment text generated from the model, ready to send for signature.",
+      "tiers-lieux": { "ref": "Amendment to contract no. GRA-260012", "fieldLabel": "Amount excl. VAT", "before": "€340", "after": "€374" },
+      "cooperatives": { "ref": "Amendment to contract no. LIE-260034", "fieldLabel": "Number of shares", "before": "1 share", "after": "2 shares" },
+      "ateliers": { "ref": "Amendment to contract no. MVE-260027", "fieldLabel": "Workbench slots", "before": "Workbench 3", "after": "Workbench 3 + 5" },
+      "federation": { "ref": "Amendment to contract no. FFM-260038", "fieldLabel": "Dues tier", "before": "Under 50 registered members", "after": "50 to 150 registered members" },
+      "creche": { "ref": "Amendment to contract no. PFR-260016", "fieldLabel": "Care days", "before": "3 days / week", "after": "5 days / week" },
+      "fanfare": { "ref": "Amendment to contract no. FAN-260028", "fieldLabel": "Instrument on loan", "before": "Percussion", "after": "Percussion + tuba" }
     },
     "documentsMockup": {
       "windowTitle": "Documents to review",
       "tiers-lieux": {
-        "subtitle": "Atelier Nomade — Subscription #482",
+        "subtitle": "Atelier Nomade — Shared office",
         "rows": [
-          { "label": "Proof of identity", "status": "Approved", "color": "success" },
-          { "label": "Proof of address", "status": "To review", "color": "warning" },
-          { "label": "Bank details", "status": "Approved", "color": "success" }
+          { "label": "Proof of identity", "status": "Accepted", "color": "success" },
+          { "label": "Proof of address", "status": "Pending", "color": "warning" },
+          { "label": "Bank details", "status": "Accepted", "color": "success" }
         ]
       },
       "cooperatives": {
-        "subtitle": "Lucas Martin — Subscription #212",
+        "subtitle": "Lucas Martin — Cooperative member share",
         "rows": [
-          { "label": "Proof of identity", "status": "Approved", "color": "success" },
-          { "label": "Signed cooperative commitment", "status": "To review", "color": "warning" },
-          { "label": "Bank details", "status": "Approved", "color": "success" }
+          { "label": "Proof of identity", "status": "Accepted", "color": "success" },
+          { "label": "Signed cooperative commitment", "status": "Pending", "color": "warning" },
+          { "label": "Bank details", "status": "Accepted", "color": "success" }
         ]
       },
       "ateliers": {
-        "subtitle": "Marie Petit — Subscription #318",
+        "subtitle": "Marie Petit — Workshop membership",
         "rows": [
-          { "label": "Proof of identity", "status": "Approved", "color": "success" },
-          { "label": "Signed workshop charter", "status": "To review", "color": "warning" },
-          { "label": "Liability insurance", "status": "Approved", "color": "success" }
+          { "label": "Proof of identity", "status": "Accepted", "color": "success" },
+          { "label": "Signed workshop charter", "status": "Pending", "color": "warning" },
+          { "label": "Liability insurance", "status": "Accepted", "color": "success" }
         ]
       },
       "federation": {
-        "subtitle": "Rhône Section — Subscription #450",
+        "subtitle": "Rhône Section — Annual section dues",
         "rows": [
-          { "label": "Section founding minutes", "status": "Approved", "color": "success" },
-          { "label": "List of section members", "status": "To review", "color": "warning" },
-          { "label": "Bank details", "status": "Approved", "color": "success" }
+          { "label": "Section founding minutes", "status": "Accepted", "color": "success" },
+          { "label": "List of section members", "status": "Pending", "color": "warning" },
+          { "label": "Bank details", "status": "Accepted", "color": "success" }
         ]
       },
       "creche": {
-        "subtitle": "Haddad Family — Subscription #510",
+        "subtitle": "Haddad Family — Regular childcare",
         "rows": [
-          { "label": "Up-to-date health record", "status": "Approved", "color": "success" },
-          { "label": "Proof of address", "status": "To review", "color": "warning" },
-          { "label": "Insurance certificate", "status": "Approved", "color": "success" }
+          { "label": "Up-to-date health record", "status": "Accepted", "color": "success" },
+          { "label": "Proof of address", "status": "Pending", "color": "warning" },
+          { "label": "Insurance certificate", "status": "Accepted", "color": "success" }
         ]
       },
       "fanfare": {
-        "subtitle": "Inès Lambert — Subscription #602",
+        "subtitle": "Inès Lambert — Musician's dues",
         "rows": [
-          { "label": "Proof of identity", "status": "Approved", "color": "success" },
-          { "label": "Instrument loan authorization", "status": "To review", "color": "warning" },
-          { "label": "Bank details", "status": "Approved", "color": "success" }
+          { "label": "Proof of identity", "status": "Accepted", "color": "success" },
+          { "label": "Instrument loan authorization", "status": "Pending", "color": "warning" },
+          { "label": "Bank details", "status": "Accepted", "color": "success" }
         ]
       }
     },

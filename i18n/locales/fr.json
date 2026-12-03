@@ -104,62 +104,62 @@
       "windowTitle": "cascade.coop — Modèles de souscription",
       "tiers-lieux": {
         "title": "Bureau partagé",
-        "subtitle": "Appliqué à 12 souscriptions actives",
+        "subtitle": "Taux de TVA : 0 %",
         "rules": [
-          { "label": "Récurrence", "value": "Mensuelle" },
-          { "label": "Montant", "value": "Paramétré — 340 €" },
-          { "label": "Facturation", "value": "Par facture" },
-          { "label": "Adhésion", "value": "Contrat + avenant automatique" }
+          { "label": "Récurrence", "value": "Récurrent — mensuel" },
+          { "label": "Montant de contribution", "value": "Fixé par le gérant" },
+          { "label": "Mode d'envoi", "value": "Facture" },
+          { "label": "Mode d'adhésion", "value": "Contrat" }
         ]
       },
       "cooperatives": {
         "title": "Part sociale coopérateur",
-        "subtitle": "Appliqué à 34 souscriptions actives",
+        "subtitle": "Taux de TVA : 0 %",
         "rules": [
-          { "label": "Récurrence", "value": "Ponctuelle" },
-          { "label": "Montant", "value": "Fixé — 50 €" },
-          { "label": "Facturation", "value": "Par facture" },
-          { "label": "Adhésion", "value": "Adhésion simple" }
+          { "label": "Récurrence", "value": "Permanent (sans échéance)" },
+          { "label": "Montant de contribution", "value": "Fixé par le gérant" },
+          { "label": "Mode d'envoi", "value": "Facture" },
+          { "label": "Mode d'adhésion", "value": "Contrat" }
         ]
       },
       "ateliers": {
         "title": "Adhésion atelier",
-        "subtitle": "Appliqué à 27 souscriptions actives",
+        "subtitle": "Taux de TVA : 0 %",
         "rules": [
-          { "label": "Récurrence", "value": "Mensuelle" },
-          { "label": "Montant", "value": "Paramétré — 25 €" },
-          { "label": "Facturation", "value": "Par notification" },
-          { "label": "Adhésion", "value": "Adhésion + avenant" }
+          { "label": "Récurrence", "value": "Récurrent — mensuel" },
+          { "label": "Montant de contribution", "value": "Fixé par le gérant" },
+          { "label": "Mode d'envoi", "value": "Facture" },
+          { "label": "Mode d'adhésion", "value": "Contrat" }
         ]
       },
       "federation": {
         "title": "Cotisation annuelle de section",
-        "subtitle": "Appliqué à 38 souscriptions actives",
+        "subtitle": "Taux de TVA : 0 %",
         "rules": [
-          { "label": "Récurrence", "value": "Annuelle" },
-          { "label": "Montant", "value": "Barème — 80 à 400 €" },
-          { "label": "Facturation", "value": "Par facture" },
-          { "label": "Adhésion", "value": "Adhésion + charte fédérale" }
+          { "label": "Récurrence", "value": "Ponctuel" },
+          { "label": "Montant de contribution", "value": "Fixé par le gérant" },
+          { "label": "Mode d'envoi", "value": "Facture" },
+          { "label": "Mode d'adhésion", "value": "Contrat" }
         ]
       },
       "creche": {
         "title": "Accueil régulier",
-        "subtitle": "Appliqué à 16 souscriptions actives",
+        "subtitle": "Taux de TVA : 0 %",
         "rules": [
-          { "label": "Récurrence", "value": "Mensuelle" },
-          { "label": "Montant", "value": "Paramétré — 480 €" },
-          { "label": "Facturation", "value": "Par facture" },
-          { "label": "Adhésion", "value": "Contrat + tour de garde parental" }
+          { "label": "Récurrence", "value": "Récurrent — mensuel" },
+          { "label": "Montant de contribution", "value": "Fixé par le gérant" },
+          { "label": "Mode d'envoi", "value": "Facture" },
+          { "label": "Mode d'adhésion", "value": "Contrat" }
         ]
       },
       "fanfare": {
         "title": "Cotisation musicien",
-        "subtitle": "Appliqué à 28 souscriptions actives",
+        "subtitle": "Taux de TVA : 0 %",
         "rules": [
-          { "label": "Récurrence", "value": "Annuelle" },
-          { "label": "Montant", "value": "Paramétré — 90 €" },
-          { "label": "Facturation", "value": "Par facture" },
-          { "label": "Adhésion", "value": "Adhésion + charte du groupe" }
+          { "label": "Récurrence", "value": "Ponctuel" },
+          { "label": "Montant de contribution", "value": "Fixé par le gérant" },
+          { "label": "Mode d'envoi", "value": "Facture" },
+          { "label": "Mode d'adhésion", "value": "Contrat" }
         ]
       }
     },
@@ -168,49 +168,49 @@
       "tiers-lieux": {
         "subtitle": "Contributions — Occupation temporaire La Grange",
         "items": [
-          { "subscription": "Atelier Nomade — Loyer mensuel", "date": "01 mars 2026", "paymentMethod": "Virement", "amount": "340 €", "status": "Facturée", "color": "neutral" },
-          { "subscription": "Studio Kerne — Loyer mensuel", "date": "01 avril 2026", "paymentMethod": "Prélèvement SEPA", "amount": "260 €", "status": "À facturer", "color": "warning" },
-          { "subscription": "Atelier Nomade — Salle de réunion, 2h", "date": "14 mars 2026", "paymentMethod": "Carte bancaire", "amount": "15 €", "status": "Facturée", "color": "neutral" }
+          { "subscription": "Atelier Nomade — Loyer mensuel", "date": "Mars 2026", "paymentMethod": "Virement SEPA", "amount": "340 €", "status": "Facturée", "color": "primary" },
+          { "subscription": "Studio Kerne — Loyer mensuel", "date": "Avril 2026", "paymentMethod": "Prélèvement SEPA", "amount": "260 €", "status": "À facturer", "color": "warning" },
+          { "subscription": "Atelier Nomade — Salle de réunion, 2h", "date": "14 mars 2026", "paymentMethod": "Carte bancaire", "amount": "15 €", "status": "Facturée", "color": "primary" }
         ]
       },
       "cooperatives": {
         "subtitle": "Contributions — Coopérative Lieux Vivants",
         "items": [
-          { "subscription": "Lucas Martin — Part sociale", "date": "01 janvier 2026", "paymentMethod": "Virement", "amount": "50 €", "status": "Facturée", "color": "neutral" },
+          { "subscription": "Lucas Martin — Part sociale", "date": "01 janvier 2026", "paymentMethod": "Virement SEPA", "amount": "50 €", "status": "Facturée", "color": "primary" },
           { "subscription": "Sophie Dubois — Part sociale", "date": "03 mars 2026", "paymentMethod": "Prélèvement SEPA", "amount": "50 €", "status": "À facturer", "color": "warning" },
-          { "subscription": "Atelier Nomade — Part sociale ×3", "date": "01 janvier 2026", "paymentMethod": "Virement", "amount": "150 €", "status": "Facturée", "color": "neutral" }
+          { "subscription": "Atelier Nomade — Part sociale ×3", "date": "01 janvier 2026", "paymentMethod": "Virement SEPA", "amount": "150 €", "status": "Facturée", "color": "primary" }
         ]
       },
       "ateliers": {
         "subtitle": "Contributions — Atelier Les Mains Vertes",
         "items": [
-          { "subscription": "Marie Petit — Adhésion atelier", "date": "01 mars 2026", "paymentMethod": "Carte bancaire", "amount": "18 €", "status": "Facturée", "color": "neutral" },
-          { "subscription": "Thomas Roy — Machine à bois", "date": "01 avril 2026", "paymentMethod": "Prélèvement SEPA", "amount": "24 €", "status": "À facturer", "color": "warning" },
-          { "subscription": "Léa Fontaine — Adhésion + casier", "date": "05 mars 2026", "paymentMethod": "Espèces", "amount": "30 €", "status": "Facturée", "color": "neutral" }
+          { "subscription": "Marie Petit — Adhésion atelier", "date": "Mars 2026", "paymentMethod": "Carte bancaire", "amount": "18 €", "status": "Facturée", "color": "primary" },
+          { "subscription": "Thomas Roy — Machine à bois", "date": "Avril 2026", "paymentMethod": "Prélèvement SEPA", "amount": "24 €", "status": "À facturer", "color": "warning" },
+          { "subscription": "Léa Fontaine — Adhésion + casier", "date": "Mars 2026 (à partir du 5)", "paymentMethod": "Espèces", "amount": "30 €", "status": "Facturée", "color": "primary" }
         ]
       },
       "federation": {
         "subtitle": "Contributions — Fédération Française Multisports",
         "items": [
-          { "subscription": "Section du Rhône — Cotisation annuelle", "date": "01 mars 2026", "paymentMethod": "Virement", "amount": "180 €", "status": "Facturée", "color": "neutral" },
-          { "subscription": "Section de l'Isère — Cotisation annuelle", "date": "01 avril 2026", "paymentMethod": "Prélèvement SEPA", "amount": "120 €", "status": "À facturer", "color": "warning" },
-          { "subscription": "Section de la Loire — Cotisation annuelle", "date": "15 mars 2026", "paymentMethod": "Virement", "amount": "320 €", "status": "Facturée", "color": "neutral" }
+          { "subscription": "Section du Rhône — Cotisation annuelle", "date": "2026", "paymentMethod": "Virement SEPA", "amount": "180 €", "status": "Facturée", "color": "primary" },
+          { "subscription": "Section de l'Isère — Cotisation annuelle", "date": "2026", "paymentMethod": "Prélèvement SEPA", "amount": "120 €", "status": "À facturer", "color": "warning" },
+          { "subscription": "Section de la Loire — Cotisation annuelle", "date": "2026 (à partir du 15 mars)", "paymentMethod": "Virement SEPA", "amount": "320 €", "status": "Facturée", "color": "primary" }
         ]
       },
       "creche": {
         "subtitle": "Contributions — Crèche « Les petits fripons »",
         "items": [
-          { "subscription": "Famille Haddad — Accueil régulier", "date": "01 mars 2026", "paymentMethod": "Prélèvement SEPA", "amount": "780 €", "status": "Facturée", "color": "neutral" },
-          { "subscription": "Famille Rousseau — Accueil régulier", "date": "01 avril 2026", "paymentMethod": "Virement", "amount": "480 €", "status": "À facturer", "color": "warning" },
-          { "subscription": "Famille Morel — Accueil régulier", "date": "01 mars 2026", "paymentMethod": "Carte bancaire", "amount": "320 €", "status": "Facturée", "color": "neutral" }
+          { "subscription": "Famille Haddad — Accueil régulier", "date": "Mars 2026", "paymentMethod": "Prélèvement SEPA", "amount": "780 €", "status": "Facturée", "color": "primary" },
+          { "subscription": "Famille Rousseau — Accueil régulier", "date": "Avril 2026", "paymentMethod": "Virement SEPA", "amount": "480 €", "status": "À facturer", "color": "warning" },
+          { "subscription": "Famille Morel — Accueil régulier", "date": "Mars 2026", "paymentMethod": "Carte bancaire", "amount": "320 €", "status": "Facturée", "color": "primary" }
         ]
       },
       "fanfare": {
         "subtitle": "Contributions — Fanfare du Faubourg",
         "items": [
-          { "subscription": "Nora Benali — Cotisation annuelle", "date": "01 janvier 2026", "paymentMethod": "Virement", "amount": "90 €", "status": "Facturée", "color": "neutral" },
-          { "subscription": "Julien Costa — Cotisation annuelle", "date": "01 janvier 2027", "paymentMethod": "Espèces", "amount": "70 €", "status": "À facturer", "color": "warning" },
-          { "subscription": "Inès Lambert — Location tuba", "date": "05 mars 2026", "paymentMethod": "Prélèvement SEPA", "amount": "20 €", "status": "Facturée", "color": "neutral" }
+          { "subscription": "Nora Benali — Cotisation annuelle", "date": "2026", "paymentMethod": "Virement SEPA", "amount": "90 €", "status": "Facturée", "color": "primary" },
+          { "subscription": "Julien Costa — Cotisation annuelle", "date": "2027", "paymentMethod": "Espèces", "amount": "70 €", "status": "À facturer", "color": "warning" },
+          { "subscription": "Inès Lambert — Location tuba", "date": "05 mars 2026", "paymentMethod": "Prélèvement SEPA", "amount": "20 €", "status": "Facturée", "color": "primary" }
         ]
       }
     },
@@ -272,125 +272,125 @@
     },
     "subscriptionsMockup": {
       "windowTitle": "Souscriptions",
-      "headline": "Souscriptions en cours",
-      "newButton": "Nouvelle souscription",
+      "headline": "Souscriptions",
+      "newButton": "Créer une souscription",
       "columns": {
         "occupant": "Contributeur",
         "model": "Modèle de souscription",
-        "contribution": "Contribution",
+        "contribution": "Montant",
         "status": "Statut"
       },
       "tiers-lieux": {
-        "subtitle": "Occupation temporaire La Grange — 4 occupants actifs",
+        "subtitle": "Occupation temporaire La Grange — 4 souscriptions",
         "rows": [
-          { "occupant": "Atelier Nomade", "model": "Bureau partagé", "contribution": "340 € / mois", "statut": "À jour" },
-          { "occupant": "Collectif Lisière", "model": "Bureau partagé", "contribution": "210 € / mois", "statut": "Avenant en cours" },
-          { "occupant": "La Filature Coop", "model": "Bureau partagé", "contribution": "480 € / mois", "statut": "À jour" },
-          { "occupant": "Studio Kerne", "model": "Bureau partagé", "contribution": "260 € / mois", "statut": "En attente" }
+          { "occupant": "Atelier Nomade", "model": "Bureau partagé", "contribution": "340 €", "statut": "Actif" },
+          { "occupant": "Collectif Lisière", "model": "Bureau partagé", "contribution": "210 €", "statut": "Actif" },
+          { "occupant": "La Filature Coop", "model": "Bureau partagé", "contribution": "480 €", "statut": "Actif" },
+          { "occupant": "Studio Kerne", "model": "Bureau partagé", "contribution": "260 €", "statut": "À venir" }
         ]
       },
       "cooperatives": {
-        "subtitle": "Coopérative Lieux Vivants — 4 coopérateurs actifs",
+        "subtitle": "Coopérative Lieux Vivants — 4 souscriptions",
         "rows": [
-          { "occupant": "Lucas Martin", "model": "Part sociale coopérateur", "contribution": "50 €", "statut": "À jour" },
-          { "occupant": "Sophie Dubois", "model": "Part sociale coopérateur", "contribution": "50 €", "statut": "Avenant en cours" },
-          { "occupant": "Atelier Nomade", "model": "Part sociale coopérateur", "contribution": "150 €", "statut": "À jour" },
-          { "occupant": "Studio Kerne", "model": "Part sociale coopérateur", "contribution": "50 €", "statut": "En attente" }
+          { "occupant": "Lucas Martin", "model": "Part sociale coopérateur", "contribution": "50 €", "statut": "Actif" },
+          { "occupant": "Sophie Dubois", "model": "Part sociale coopérateur", "contribution": "50 €", "statut": "Actif" },
+          { "occupant": "Atelier Nomade", "model": "Part sociale coopérateur", "contribution": "150 €", "statut": "Actif" },
+          { "occupant": "Studio Kerne", "model": "Part sociale coopérateur", "contribution": "50 €", "statut": "À venir" }
         ]
       },
       "ateliers": {
-        "subtitle": "Atelier Les Mains Vertes — 4 membres actifs",
+        "subtitle": "Atelier Les Mains Vertes — 4 souscriptions",
         "rows": [
-          { "occupant": "Marie Petit", "model": "Adhésion atelier", "contribution": "18 € / mois", "statut": "À jour" },
-          { "occupant": "Thomas Roy", "model": "Adhésion atelier", "contribution": "24 € / mois", "statut": "Avenant en cours" },
-          { "occupant": "Léa Fontaine", "model": "Adhésion atelier", "contribution": "30 € / mois", "statut": "À jour" },
-          { "occupant": "Studio Kerne", "model": "Adhésion atelier", "contribution": "18 € / mois", "statut": "En attente" }
+          { "occupant": "Marie Petit", "model": "Adhésion atelier", "contribution": "18 €", "statut": "Actif" },
+          { "occupant": "Thomas Roy", "model": "Adhésion atelier", "contribution": "24 €", "statut": "Actif" },
+          { "occupant": "Léa Fontaine", "model": "Adhésion atelier", "contribution": "30 €", "statut": "Actif" },
+          { "occupant": "Studio Kerne", "model": "Adhésion atelier", "contribution": "18 €", "statut": "À venir" }
         ]
       },
       "federation": {
-        "subtitle": "Fédération Française Multisports — 4 sections actives",
+        "subtitle": "Fédération Française Multisports — 4 souscriptions",
         "rows": [
-          { "occupant": "Section du Rhône", "model": "Cotisation annuelle de section", "contribution": "180 € / an", "statut": "À jour" },
-          { "occupant": "Section de la Loire", "model": "Cotisation annuelle de section", "contribution": "320 € / an", "statut": "À jour" },
-          { "occupant": "Section de l'Isère", "model": "Cotisation annuelle de section", "contribution": "120 € / an", "statut": "Avenant en cours" },
-          { "occupant": "Section du Var", "model": "Cotisation annuelle de section", "contribution": "150 € / an", "statut": "En attente" }
+          { "occupant": "Section du Rhône", "model": "Cotisation annuelle de section", "contribution": "180 €", "statut": "Actif" },
+          { "occupant": "Section de la Loire", "model": "Cotisation annuelle de section", "contribution": "320 €", "statut": "Actif" },
+          { "occupant": "Section de l'Isère", "model": "Cotisation annuelle de section", "contribution": "120 €", "statut": "Actif" },
+          { "occupant": "Section du Var", "model": "Cotisation annuelle de section", "contribution": "150 €", "statut": "À venir" }
         ]
       },
       "creche": {
-        "subtitle": "Crèche « Les petits fripons » — 4 familles actives",
+        "subtitle": "Crèche « Les petits fripons » — 4 souscriptions",
         "rows": [
-          { "occupant": "Famille Rousseau", "model": "Accueil régulier", "contribution": "480 € / mois", "statut": "À jour" },
-          { "occupant": "Famille Haddad", "model": "Accueil régulier", "contribution": "780 € / mois", "statut": "À jour" },
-          { "occupant": "Famille Morel", "model": "Accueil régulier", "contribution": "320 € / mois", "statut": "Avenant en cours" },
-          { "occupant": "Famille Petit", "model": "Accueil régulier", "contribution": "160 € / mois", "statut": "En attente" }
+          { "occupant": "Famille Rousseau", "model": "Accueil régulier", "contribution": "480 €", "statut": "Actif" },
+          { "occupant": "Famille Haddad", "model": "Accueil régulier", "contribution": "780 €", "statut": "Actif" },
+          { "occupant": "Famille Morel", "model": "Accueil régulier", "contribution": "320 €", "statut": "Actif" },
+          { "occupant": "Famille Petit", "model": "Accueil régulier", "contribution": "160 €", "statut": "À venir" }
         ]
       },
       "fanfare": {
-        "subtitle": "Fanfare du Faubourg — 4 musiciens actifs",
+        "subtitle": "Fanfare du Faubourg — 4 souscriptions",
         "rows": [
-          { "occupant": "Nora Benali", "model": "Cotisation musicien", "contribution": "90 € / an", "statut": "À jour" },
-          { "occupant": "Julien Costa", "model": "Cotisation musicien", "contribution": "70 € / an", "statut": "À jour" },
-          { "occupant": "Inès Lambert", "model": "Cotisation musicien", "contribution": "110 € / an", "statut": "Avenant en cours" },
-          { "occupant": "Yanis Roche", "model": "Cotisation musicien", "contribution": "40 € / an", "statut": "En attente" }
+          { "occupant": "Nora Benali", "model": "Cotisation musicien", "contribution": "90 €", "statut": "Actif" },
+          { "occupant": "Julien Costa", "model": "Cotisation musicien", "contribution": "70 €", "statut": "Actif" },
+          { "occupant": "Inès Lambert", "model": "Cotisation musicien", "contribution": "110 €", "statut": "Actif" },
+          { "occupant": "Yanis Roche", "model": "Cotisation musicien", "contribution": "40 €", "statut": "À venir" }
         ]
       }
     },
     "invoicesMockup": {
-      "windowTitle": "Facturation",
-      "headline": "Factures",
-      "newButton": "Nouvelle facture",
+      "windowTitle": "Contributions",
+      "headline": "Contributions facturées",
+      "newButton": "Lancer la facturation",
       "tiers-lieux": {
-        "subtitle": "Occupation temporaire La Grange — 4 en cours",
+        "subtitle": "Occupation temporaire La Grange — 4 factures",
         "rows": [
-          { "label": "Facture #2024-114", "org": "La Filature Coop", "amount": "480 €", "status": "Payée" },
-          { "label": "Facture #2024-113", "org": "Atelier Nomade", "amount": "340 €", "status": "Émise" },
-          { "label": "Facture #2024-112", "org": "Collectif Lisière", "amount": "210 €", "status": "Payée" },
-          { "label": "Facture #2024-110", "org": "Studio Kerne", "amount": "260 €", "status": "En retard" }
+          { "label": "GRA-F-26030014", "org": "La Filature Coop", "amount": "480 €", "status": "Payée" },
+          { "label": "GRA-F-26030013", "org": "Atelier Nomade", "amount": "340 €", "status": "Facturée" },
+          { "label": "GRA-F-26030012", "org": "Collectif Lisière", "amount": "210 €", "status": "Payée" },
+          { "label": "GRA-F-26030010", "org": "Studio Kerne", "amount": "260 €", "status": "Partiellement payée" }
         ]
       },
       "cooperatives": {
-        "subtitle": "Coopérative Lieux Vivants — 4 en cours",
+        "subtitle": "Coopérative Lieux Vivants — 4 factures",
         "rows": [
-          { "label": "Facture #2024-214", "org": "Lucas Martin", "amount": "50 €", "status": "Payée" },
-          { "label": "Facture #2024-213", "org": "Sophie Dubois", "amount": "50 €", "status": "Émise" },
-          { "label": "Facture #2024-212", "org": "Atelier Nomade", "amount": "150 €", "status": "Payée" },
-          { "label": "Facture #2024-210", "org": "Studio Kerne", "amount": "50 €", "status": "En retard" }
+          { "label": "LIE-F-26030014", "org": "Lucas Martin", "amount": "50 €", "status": "Payée" },
+          { "label": "LIE-F-26030013", "org": "Sophie Dubois", "amount": "50 €", "status": "Facturée" },
+          { "label": "LIE-F-26030012", "org": "Atelier Nomade", "amount": "150 €", "status": "Payée" },
+          { "label": "LIE-F-26030010", "org": "Studio Kerne", "amount": "50 €", "status": "Partiellement payée" }
         ]
       },
       "ateliers": {
-        "subtitle": "Atelier Les Mains Vertes — 4 en cours",
+        "subtitle": "Atelier Les Mains Vertes — 4 factures",
         "rows": [
-          { "label": "Facture #2024-314", "org": "Marie Petit", "amount": "18 €", "status": "Payée" },
-          { "label": "Facture #2024-313", "org": "Thomas Roy", "amount": "24 €", "status": "Émise" },
-          { "label": "Facture #2024-312", "org": "Léa Fontaine", "amount": "30 €", "status": "Payée" },
-          { "label": "Facture #2024-310", "org": "Studio Kerne", "amount": "18 €", "status": "En retard" }
+          { "label": "MVE-F-26030014", "org": "Marie Petit", "amount": "18 €", "status": "Payée" },
+          { "label": "MVE-F-26030013", "org": "Thomas Roy", "amount": "24 €", "status": "Facturée" },
+          { "label": "MVE-F-26030012", "org": "Léa Fontaine", "amount": "30 €", "status": "Payée" },
+          { "label": "MVE-F-26030010", "org": "Studio Kerne", "amount": "18 €", "status": "Partiellement payée" }
         ]
       },
       "federation": {
-        "subtitle": "Fédération Française Multisports — 4 en cours",
+        "subtitle": "Fédération Française Multisports — 4 factures",
         "rows": [
-          { "label": "Facture #2024-414", "org": "Section de la Loire", "amount": "320 €", "status": "Payée" },
-          { "label": "Facture #2024-413", "org": "Section du Rhône", "amount": "180 €", "status": "Émise" },
-          { "label": "Facture #2024-412", "org": "Section de l'Isère", "amount": "120 €", "status": "Payée" },
-          { "label": "Facture #2024-410", "org": "Section du Var", "amount": "150 €", "status": "En retard" }
+          { "label": "FFM-F-26030014", "org": "Section de la Loire", "amount": "320 €", "status": "Payée" },
+          { "label": "FFM-F-26030013", "org": "Section du Rhône", "amount": "180 €", "status": "Facturée" },
+          { "label": "FFM-F-26030012", "org": "Section de l'Isère", "amount": "120 €", "status": "Payée" },
+          { "label": "FFM-F-26030010", "org": "Section du Var", "amount": "150 €", "status": "Partiellement payée" }
         ]
       },
       "creche": {
-        "subtitle": "Crèche « Les petits fripons » — 4 en cours",
+        "subtitle": "Crèche « Les petits fripons » — 4 factures",
         "rows": [
-          { "label": "Facture #2024-514", "org": "Famille Haddad", "amount": "780 €", "status": "Payée" },
-          { "label": "Facture #2024-513", "org": "Famille Rousseau", "amount": "480 €", "status": "Émise" },
-          { "label": "Facture #2024-512", "org": "Famille Morel", "amount": "320 €", "status": "Payée" },
-          { "label": "Facture #2024-510", "org": "Famille Petit", "amount": "160 €", "status": "En retard" }
+          { "label": "PFR-F-26030014", "org": "Famille Haddad", "amount": "780 €", "status": "Payée" },
+          { "label": "PFR-F-26030013", "org": "Famille Rousseau", "amount": "480 €", "status": "Facturée" },
+          { "label": "PFR-F-26030012", "org": "Famille Morel", "amount": "320 €", "status": "Payée" },
+          { "label": "PFR-F-26030010", "org": "Famille Petit", "amount": "160 €", "status": "Partiellement payée" }
         ]
       },
       "fanfare": {
-        "subtitle": "Fanfare du Faubourg — 4 en cours",
+        "subtitle": "Fanfare du Faubourg — 4 factures",
         "rows": [
-          { "label": "Facture #2024-614", "org": "Nora Benali", "amount": "90 €", "status": "Payée" },
-          { "label": "Facture #2024-613", "org": "Julien Costa", "amount": "70 €", "status": "Émise" },
-          { "label": "Facture #2024-612", "org": "Inès Lambert", "amount": "110 €", "status": "Payée" },
-          { "label": "Facture #2024-610", "org": "Yanis Roche", "amount": "40 €", "status": "En retard" }
+          { "label": "FAN-F-26030014", "org": "Nora Benali", "amount": "90 €", "status": "Payée" },
+          { "label": "FAN-F-26030013", "org": "Julien Costa", "amount": "70 €", "status": "Facturée" },
+          { "label": "FAN-F-26030012", "org": "Inès Lambert", "amount": "110 €", "status": "Payée" },
+          { "label": "FAN-F-26030010", "org": "Yanis Roche", "amount": "40 €", "status": "Partiellement payée" }
         ]
       }
     },
@@ -458,118 +458,118 @@
       "windowTitle": "Contrat",
       "tiers-lieux": {
         "subtitle": "Bureau partagé — Atelier Nomade",
-        "ref": "#1520455",
+        "ref": "nº GRA-260012",
         "steps": [
           { "label": "Contrat généré depuis le modèle", "state": "done" },
           { "label": "Envoyé pour signature électronique", "state": "done" },
-          { "label": "Signature du contributeur", "state": "current" }
+          { "label": "À signer par le contributeur", "state": "current" }
         ]
       },
       "cooperatives": {
         "subtitle": "Part sociale coopérateur — Lucas Martin",
-        "ref": "#2240",
+        "ref": "nº LIE-260034",
         "steps": [
           { "label": "Contrat généré depuis le modèle", "state": "done" },
           { "label": "Envoyé pour signature électronique", "state": "done" },
-          { "label": "Signature du coopérateur", "state": "current" }
+          { "label": "À signer par le contributeur", "state": "current" }
         ]
       },
       "ateliers": {
         "subtitle": "Adhésion atelier — Marie Petit",
-        "ref": "#3312",
+        "ref": "nº MVE-260027",
         "steps": [
           { "label": "Contrat généré depuis le modèle", "state": "done" },
           { "label": "Envoyé pour signature électronique", "state": "done" },
-          { "label": "Signature du membre", "state": "current" }
+          { "label": "À signer par le contributeur", "state": "current" }
         ]
       },
       "federation": {
         "subtitle": "Cotisation annuelle de section — Section du Rhône",
-        "ref": "#4508",
+        "ref": "nº FFM-260038",
         "steps": [
           { "label": "Contrat généré depuis le modèle", "state": "done" },
           { "label": "Envoyé pour signature électronique", "state": "done" },
-          { "label": "Signature du responsable de section", "state": "current" }
+          { "label": "À signer par le contributeur", "state": "current" }
         ]
       },
       "creche": {
         "subtitle": "Accueil régulier — Famille Haddad",
-        "ref": "#5108",
+        "ref": "nº PFR-260016",
         "steps": [
           { "label": "Contrat généré depuis le modèle", "state": "done" },
           { "label": "Envoyé pour signature électronique", "state": "done" },
-          { "label": "Signature des parents", "state": "current" }
+          { "label": "À signer par le contributeur", "state": "current" }
         ]
       },
       "fanfare": {
         "subtitle": "Cotisation musicien — Inès Lambert",
-        "ref": "#6021",
+        "ref": "nº FAN-260028",
         "steps": [
           { "label": "Contrat généré depuis le modèle", "state": "done" },
           { "label": "Envoyé pour signature électronique", "state": "done" },
-          { "label": "Signature de la musicienne", "state": "current" }
+          { "label": "À signer par le contributeur", "state": "current" }
         ]
       }
     },
     "amendmentsMockup": {
       "windowTitle": "Avenant",
-      "changeLabel": "Changement détecté",
-      "note": "Avenant et contrat mis à jour automatiquement, sans ressaisie.",
-      "tiers-lieux": { "ref": "Avenant #2 — Contrat #1520455", "fieldLabel": "Montant mensuel", "before": "340 €", "after": "374 €" },
-      "cooperatives": { "ref": "Avenant #1 — Contrat #2240", "fieldLabel": "Nombre de parts", "before": "1 part", "after": "2 parts" },
-      "ateliers": { "ref": "Avenant #1 — Contrat #3312", "fieldLabel": "Créneaux établi", "before": "Établi 3", "after": "Établi 3 + 5" },
-      "federation": { "ref": "Avenant #1 — Contrat #4508", "fieldLabel": "Tranche de cotisation", "before": "Moins de 50 licenciés", "after": "50 à 150 licenciés" },
-      "creche": { "ref": "Avenant #1 — Contrat #5108", "fieldLabel": "Jours d'accueil", "before": "3 jours / semaine", "after": "5 jours / semaine" },
-      "fanfare": { "ref": "Avenant #2 — Contrat #6021", "fieldLabel": "Instrument prêté", "before": "Percussions", "after": "Percussions + tuba" }
+      "changeLabel": "Éléments modifiés",
+      "note": "Texte de l'avenant généré depuis le modèle, prêt à envoyer en signature.",
+      "tiers-lieux": { "ref": "Avenant au contrat nº GRA-260012", "fieldLabel": "Montant HT", "before": "340 €", "after": "374 €" },
+      "cooperatives": { "ref": "Avenant au contrat nº LIE-260034", "fieldLabel": "Nombre de parts", "before": "1 part", "after": "2 parts" },
+      "ateliers": { "ref": "Avenant au contrat nº MVE-260027", "fieldLabel": "Créneaux établi", "before": "Établi 3", "after": "Établi 3 + 5" },
+      "federation": { "ref": "Avenant au contrat nº FFM-260038", "fieldLabel": "Tranche de cotisation", "before": "Moins de 50 licenciés", "after": "50 à 150 licenciés" },
+      "creche": { "ref": "Avenant au contrat nº PFR-260016", "fieldLabel": "Jours d'accueil", "before": "3 jours / semaine", "after": "5 jours / semaine" },
+      "fanfare": { "ref": "Avenant au contrat nº FAN-260028", "fieldLabel": "Instrument prêté", "before": "Percussions", "after": "Percussions + tuba" }
     },
     "documentsMockup": {
       "windowTitle": "Documents à valider",
       "tiers-lieux": {
-        "subtitle": "Atelier Nomade — Souscription #482",
+        "subtitle": "Atelier Nomade — Bureau partagé",
         "rows": [
-          { "label": "Pièce d'identité", "status": "Validé", "color": "success" },
-          { "label": "Justificatif de domicile", "status": "À valider", "color": "warning" },
-          { "label": "RIB", "status": "Validé", "color": "success" }
+          { "label": "Pièce d'identité", "status": "Accepté", "color": "success" },
+          { "label": "Justificatif de domicile", "status": "En attente", "color": "warning" },
+          { "label": "RIB", "status": "Accepté", "color": "success" }
         ]
       },
       "cooperatives": {
-        "subtitle": "Lucas Martin — Souscription #212",
+        "subtitle": "Lucas Martin — Part sociale coopérateur",
         "rows": [
-          { "label": "Pièce d'identité", "status": "Validé", "color": "success" },
-          { "label": "Engagement coopératif signé", "status": "À valider", "color": "warning" },
-          { "label": "RIB", "status": "Validé", "color": "success" }
+          { "label": "Pièce d'identité", "status": "Accepté", "color": "success" },
+          { "label": "Engagement coopératif signé", "status": "En attente", "color": "warning" },
+          { "label": "RIB", "status": "Accepté", "color": "success" }
         ]
       },
       "ateliers": {
-        "subtitle": "Marie Petit — Souscription #318",
+        "subtitle": "Marie Petit — Adhésion atelier",
         "rows": [
-          { "label": "Pièce d'identité", "status": "Validé", "color": "success" },
-          { "label": "Charte de l'atelier signée", "status": "À valider", "color": "warning" },
-          { "label": "Assurance responsabilité civile", "status": "Validé", "color": "success" }
+          { "label": "Pièce d'identité", "status": "Accepté", "color": "success" },
+          { "label": "Charte de l'atelier signée", "status": "En attente", "color": "warning" },
+          { "label": "Assurance responsabilité civile", "status": "Accepté", "color": "success" }
         ]
       },
       "federation": {
-        "subtitle": "Section du Rhône — Souscription #450",
+        "subtitle": "Section du Rhône — Cotisation annuelle de section",
         "rows": [
-          { "label": "Procès-verbal de création de section", "status": "Validé", "color": "success" },
-          { "label": "Liste des licenciés de la section", "status": "À valider", "color": "warning" },
-          { "label": "RIB", "status": "Validé", "color": "success" }
+          { "label": "Procès-verbal de création de section", "status": "Accepté", "color": "success" },
+          { "label": "Liste des licenciés de la section", "status": "En attente", "color": "warning" },
+          { "label": "RIB", "status": "Accepté", "color": "success" }
         ]
       },
       "creche": {
-        "subtitle": "Famille Haddad — Souscription #510",
+        "subtitle": "Famille Haddad — Accueil régulier",
         "rows": [
-          { "label": "Carnet de santé à jour", "status": "Validé", "color": "success" },
-          { "label": "Justificatif de domicile", "status": "À valider", "color": "warning" },
-          { "label": "Attestation d'assurance", "status": "Validé", "color": "success" }
+          { "label": "Carnet de santé à jour", "status": "Accepté", "color": "success" },
+          { "label": "Justificatif de domicile", "status": "En attente", "color": "warning" },
+          { "label": "Attestation d'assurance", "status": "Accepté", "color": "success" }
         ]
       },
       "fanfare": {
-        "subtitle": "Inès Lambert — Souscription #602",
+        "subtitle": "Inès Lambert — Cotisation musicien",
         "rows": [
-          { "label": "Pièce d'identité", "status": "Validé", "color": "success" },
-          { "label": "Autorisation d'emprunt d'instrument", "status": "À valider", "color": "warning" },
-          { "label": "RIB", "status": "Validé", "color": "success" }
+          { "label": "Pièce d'identité", "status": "Accepté", "color": "success" },
+          { "label": "Autorisation d'emprunt d'instrument", "status": "En attente", "color": "warning" },
+          { "label": "RIB", "status": "Accepté", "color": "success" }
         ]
       }
     },

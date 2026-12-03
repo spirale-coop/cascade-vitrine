@@ -95,7 +95,7 @@ steps:
     status: available
   - icon: i-lucide-file-signature
     label: Subscription & invitation
-    automation: Guided flow, electronic signature, and bulk invitation via CSV import
+    automation: Guided flow, electronic signature, and bulk invitation via Excel import
     status: available
   - icon: i-lucide-file-check
     label: Contracting
@@ -103,7 +103,7 @@ steps:
     status: available
   - icon: i-lucide-file-diff
     label: Amendments
-    automation: Change detection and automatic contract regeneration
+    automation: Change detection and generation of the amendment to sign
     status: available
   - icon: i-lucide-shield-check
     label: Documents to review
@@ -111,11 +111,11 @@ steps:
     status: available
   - icon: i-lucide-hand-coins
     label: Contributions
-    automation: Automatically generated at each due date, special cases handled by hand
+    automation: Generated automatically in advance for each due date, special cases handled by hand
     status: available
   - icon: i-lucide-receipt-text
     label: Invoicing & accounting export
-    automation: Compliant invoice generated automatically with every payment, accounting export ready for Pennylane
+    automation: Compliant invoice generated automatically before each due date, accounting export ready for Pennylane
     status: available
   - icon: i-lucide-credit-card
     label: Payments
