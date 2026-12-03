@@ -66,7 +66,7 @@ title: "La même mécanique, des usages très différents."
 description: "Ces montants sont ceux utilisés ailleurs sur ce site pour illustrer chaque cas d'usage — la règle change, le mécanisme reste identique."
 examples:
   - icon: i-lucide-map-pin-house
-    context: Tiers-lieu
+    context: Occupation temporaire
     label: Charges communes
     amount: "38 — 62 € / mois selon l'usage des espaces partagés"
   - icon: i-lucide-carrot

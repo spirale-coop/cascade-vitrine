@@ -28,7 +28,7 @@
   },
   "mockups": {
     "scenarios": {
-      "tiers-lieux": "Shared space",
+      "tiers-lieux": "Temporary use",
       "cooperatives": "Cooperative",
       "ateliers": "Shared workshop",
       "federation": "Federation",
@@ -166,7 +166,7 @@
     "contributionsMockup": {
       "windowTitle": "Contributions",
       "tiers-lieux": {
-        "subtitle": "Contributions — La Grange shared space",
+        "subtitle": "Contributions — La Grange temporary use",
         "items": [
           { "subscription": "Atelier Nomade — Monthly rent", "date": "1 March 2026", "paymentMethod": "Bank transfer", "amount": "340 €", "status": "Invoiced", "color": "neutral" },
           { "subscription": "Studio Kerne — Monthly rent", "date": "1 April 2026", "paymentMethod": "SEPA direct debit", "amount": "260 €", "status": "To invoice", "color": "warning" },
@@ -281,7 +281,7 @@
         "status": "Status"
       },
       "tiers-lieux": {
-        "subtitle": "La Grange shared space — 4 active occupants",
+        "subtitle": "La Grange temporary use — 4 active occupants",
         "rows": [
           { "occupant": "Atelier Nomade", "model": "Shared office", "contribution": "340 € / month", "statut": "Up to date" },
           { "occupant": "Collectif Lisière", "model": "Shared office", "contribution": "210 € / month", "statut": "Amendment in progress" },
@@ -340,7 +340,7 @@
       "headline": "Invoices",
       "newButton": "New invoice",
       "tiers-lieux": {
-        "subtitle": "La Grange shared space — 4 in progress",
+        "subtitle": "La Grange temporary use — 4 in progress",
         "rows": [
           { "label": "Invoice #2024-114", "org": "La Filature Coop", "amount": "480 €", "status": "Paid" },
           { "label": "Invoice #2024-113", "org": "Atelier Nomade", "amount": "340 €", "status": "Issued" },
@@ -748,7 +748,7 @@
     "crossEntityMockup": {
       "windowTitle": "Connected cascades",
       "tiers-lieux": {
-        "root": "Shared-space federation",
+        "root": "Temporary use federation",
         "rows": [
           { "label": "Cascade — Atelier Nomade", "amount": "€1,240 / month" },
           { "label": "Cascade — Studio Kerne", "amount": "€860 / month" },

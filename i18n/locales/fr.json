@@ -28,7 +28,7 @@
   },
   "mockups": {
     "scenarios": {
-      "tiers-lieux": "Tiers-lieu",
+      "tiers-lieux": "Occupation temporaire",
       "cooperatives": "Coopérative",
       "ateliers": "Atelier partagé",
       "federation": "Fédération",
@@ -166,7 +166,7 @@
     "contributionsMockup": {
       "windowTitle": "Contributions",
       "tiers-lieux": {
-        "subtitle": "Contributions — Tiers-lieu La Grange",
+        "subtitle": "Contributions — Occupation temporaire La Grange",
         "items": [
           { "subscription": "Atelier Nomade — Loyer mensuel", "date": "01 mars 2026", "paymentMethod": "Virement", "amount": "340 €", "status": "Facturée", "color": "neutral" },
           { "subscription": "Studio Kerne — Loyer mensuel", "date": "01 avril 2026", "paymentMethod": "Prélèvement SEPA", "amount": "260 €", "status": "À facturer", "color": "warning" },
@@ -281,7 +281,7 @@
         "status": "Statut"
       },
       "tiers-lieux": {
-        "subtitle": "Tiers-lieu La Grange — 4 occupants actifs",
+        "subtitle": "Occupation temporaire La Grange — 4 occupants actifs",
         "rows": [
           { "occupant": "Atelier Nomade", "model": "Bureau partagé", "contribution": "340 € / mois", "statut": "À jour" },
           { "occupant": "Collectif Lisière", "model": "Bureau partagé", "contribution": "210 € / mois", "statut": "Avenant en cours" },
@@ -340,7 +340,7 @@
       "headline": "Factures",
       "newButton": "Nouvelle facture",
       "tiers-lieux": {
-        "subtitle": "Tiers-lieu La Grange — 4 en cours",
+        "subtitle": "Occupation temporaire La Grange — 4 en cours",
         "rows": [
           { "label": "Facture #2024-114", "org": "La Filature Coop", "amount": "480 €", "status": "Payée" },
           { "label": "Facture #2024-113", "org": "Atelier Nomade", "amount": "340 €", "status": "Émise" },
@@ -748,7 +748,7 @@
     "crossEntityMockup": {
       "windowTitle": "Cascades connectées",
       "tiers-lieux": {
-        "root": "Fédération Tiers-lieux",
+        "root": "Fédération des occupations temporaires",
         "rows": [
           { "label": "Cascade — Atelier Nomade", "amount": "1 240 € / mois" },
           { "label": "Cascade — Studio Kerne", "amount": "860 € / mois" },
