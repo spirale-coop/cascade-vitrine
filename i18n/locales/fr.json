@@ -993,29 +993,26 @@
     "ia": {
       "button": "Demander à une IA",
       "title": "Posez vos questions à une IA",
-      "description": "Donnez toute l'aide Cascade à votre assistant (ChatGPT, Le Chat, Claude…) : il vous guide pas à pas dans l'application.",
+      "description": "Votre assistant (ChatGPT, Le Chat, Claude…) peut lire l'aide Cascade en ligne et vous guider pas à pas dans l'application.",
       "steps": {
         "1": {
-          "title": "Téléchargez le fichier d'aide",
-          "text": "Un seul fichier avec toutes les fiches et le glossaire, en texte. Téléchargez-le de nouveau de temps en temps : l'aide évolue avec Cascade."
+          "title": "Copiez ce message",
+          "text": "Il indique à l'assistant où lire l'aide et comment vous répondre."
         },
         "2": {
-          "title": "Ajoutez-le à votre assistant",
-          "text": "Glissez le fichier dans une nouvelle conversation de ChatGPT, Le Chat, Claude ou l'assistant de votre choix (bouton « + » ou trombone)."
+          "title": "Collez-le dans votre assistant",
+          "text": "Ouvrez une nouvelle conversation dans ChatGPT, Le Chat, Claude ou l'assistant de votre choix, et collez le message. L'assistant doit pouvoir consulter le web."
         },
         "3": {
           "title": "Posez votre question",
-          "text": "Commencez par ce message, puis écrivez votre question à la suite."
+          "text": "Écrivez-la à la suite du message, puis envoyez. L'assistant lit l'aide à jour sur cascade.coop avant de répondre."
         }
       },
-      "download": "Télécharger le fichier",
-      "version": "Version du {date}",
-      "prompt": "Voici le fichier d'aide de Cascade. Répondez-moi en me vouvoyant, uniquement à partir de ce fichier, en citant la fiche utilisée, et indiquez-moi sa date de version. Si la réponse n'y est pas, dites-le et orientez-moi vers bonjour{'@'}cascade.coop. Si je colle des données personnelles par erreur, prévenez-moi et ne les reprenez pas. Ma question :",
+      "prompt": "Lisez l'aide de Cascade sur https://www.cascade.coop/aide.md. Répondez-moi uniquement à partir de l'aide de ce site, en citant la page utilisée. Si la réponse n'y est pas, dites-le et orientez-moi vers bonjour{'@'}cascade.coop. Ma question :",
       "copy": "Copier le message",
       "copied": "Message copié",
       "privacyTitle": "Pas de données personnelles",
-      "privacy": "L'assistant n'est pas géré par Cascade. N'y collez jamais les données de vos contributeurs : noms, e-mails, adresses, IBAN, montants.",
-      "disclaimer": "Les réponses de l'assistant sont une aide, pas une réponse officielle de Cascade. Une question sans réponse, un doute ou un bug : écrivez-nous à"
+      "privacy": "L'assistant n'est pas géré par Cascade. N'y collez jamais les données de vos contributeurs : noms, e-mails, adresses, IBAN, montants."
     },
     "seoSuffix": "Aide Cascade",
     "breadcrumbRoot": "Aide",

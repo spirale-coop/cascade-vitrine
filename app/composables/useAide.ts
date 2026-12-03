@@ -73,3 +73,8 @@ export async function useAideNav() {
 
   return { articles, modules }
 }
+
+/** Open state of the "Ask an AI" dialog, shared by its button and the help sidebar entry. */
+export function useAskAiOpen() {
+  return useState('aide-ask-ai-open', () => false)
+}
