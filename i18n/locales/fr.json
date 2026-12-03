@@ -818,6 +818,33 @@
     }
   },
   "aide": {
+    "ia": {
+      "button": "Demander à une IA",
+      "title": "Posez vos questions à une IA",
+      "description": "Donnez toute l'aide Cascade à votre assistant (ChatGPT, Le Chat, Claude…) : il vous guide pas à pas dans l'application.",
+      "steps": {
+        "1": {
+          "title": "Téléchargez le fichier d'aide",
+          "text": "Un seul fichier avec toutes les fiches et le glossaire, en texte. Téléchargez-le de nouveau de temps en temps : l'aide évolue avec Cascade."
+        },
+        "2": {
+          "title": "Ajoutez-le à votre assistant",
+          "text": "Glissez le fichier dans une nouvelle conversation de ChatGPT, Le Chat, Claude ou l'assistant de votre choix (bouton « + » ou trombone)."
+        },
+        "3": {
+          "title": "Posez votre question",
+          "text": "Commencez par ce message, puis écrivez votre question à la suite."
+        }
+      },
+      "download": "Télécharger le fichier",
+      "version": "Version du {date}",
+      "prompt": "Voici le fichier d'aide de Cascade. Répondez-moi en me vouvoyant, uniquement à partir de ce fichier, en citant la fiche utilisée, et indiquez-moi sa date de version. Si la réponse n'y est pas, dites-le et orientez-moi vers bonjour{'@'}cascade.coop. Si je colle des données personnelles par erreur, prévenez-moi et ne les reprenez pas. Ma question :",
+      "copy": "Copier le message",
+      "copied": "Message copié",
+      "privacyTitle": "Pas de données personnelles",
+      "privacy": "L'assistant n'est pas géré par Cascade. N'y collez jamais les données de vos contributeurs : noms, e-mails, adresses, IBAN, montants.",
+      "disclaimer": "Les réponses de l'assistant sont une aide, pas une réponse officielle de Cascade. Une question sans réponse, un doute ou un bug : écrivez-nous à"
+    },
     "seoSuffix": "Aide Cascade",
     "breadcrumbRoot": "Aide",
     "nav": {
