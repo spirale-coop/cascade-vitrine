@@ -57,19 +57,19 @@ async function copyPrompt() {
               {{ t(`aide.ia.steps.${n}.text`) }}
             </p>
 
-            <UButton
-              v-if="n === 1"
-              :to="file"
-              external
-              :download="fileName"
-              :label="t('aide.ia.download')"
-              icon="i-lucide-download"
-              class="mt-3"
-              data-umami-event="aide-ia-telecharger"
-            />
-            <p v-if="n === 1" class="mt-2 text-xs text-muted">
-              {{ t('aide.ia.version', { date: versionLabel }) }}
-            </p>
+            <div v-if="n === 1" class="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
+              <UButton
+                :to="file"
+                external
+                :download="fileName"
+                :label="t('aide.ia.download')"
+                icon="i-lucide-download"
+                data-umami-event="aide-ia-telecharger"
+              />
+              <span class="text-xs text-muted">
+                {{ t('aide.ia.version', { date: versionLabel }) }}
+              </span>
+            </div>
 
             <template v-if="n === 3">
               <blockquote class="mt-3 rounded-md border border-default bg-elevated/50 p-3 text-xs text-muted">
