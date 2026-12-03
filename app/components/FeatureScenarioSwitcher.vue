@@ -29,7 +29,7 @@ const items = computed(() => FEATURE_SCENARIOS
     color="neutral"
     size="sm"
     class="w-fit max-w-full"
-    :ui="{ list: 'flex-nowrap overflow-x-auto [scrollbar-width:none]' }"
+    :ui="{ list: 'flex-nowrap overflow-x-auto [scrollbar-width:none]', trigger: 'shrink-0' }"
   />
   <div v-else class="sticky top-[var(--ui-header-height)] z-10 w-full border-b border-default bg-default/85 backdrop-blur">
     <div class="mx-auto flex w-full max-w-(--ui-container) flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
@@ -44,8 +44,8 @@ const items = computed(() => FEATURE_SCENARIOS
         variant="pill"
         color="neutral"
         size="sm"
-        class="w-fit shrink-0"
-        :ui="{ list: 'flex-nowrap' }"
+        class="w-fit max-w-full min-w-0 sm:shrink-0"
+        :ui="{ list: 'flex-nowrap overflow-x-auto [scrollbar-width:none]', trigger: 'shrink-0' }"
       />
     </div>
   </div>
