@@ -1,5 +1,8 @@
 ErrorDocument 404 /404.html
 
+# Markdown version of the help center (/aide.md): UTF-8 so agents read the accents correctly
+AddType "text/markdown; charset=utf-8" .md
+
 # Same behavior as on Vercel: /en and /en/ both answer 200 (no 301 to the slash form)
 DirectorySlash Off
 
