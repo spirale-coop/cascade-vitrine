@@ -23,9 +23,10 @@ lots:
     mockup: subscription-model
     features:
       - 'Recurrence: one-off or recurring (weekly, monthly, quarterly, annual)'
-      - Amount type (fixed, flexible, pay-what-you-want, etc.)
+      - Amount set by the manager for each subscription, or in the model (price excl. VAT, or free)
       - Billing by invoice or by email notification
-      - Contract or simple membership, with a contract and amendment template
+      - Membership by contract, by agreeing to terms or simple, with a contract and amendment template
+      - Simple receipt or tax receipt once the contribution is paid
     automation: A single model, applied automatically to every new subscription. Define as many different models as you need.
   - icon: i-lucide-file-signature
     title: Subscription & invitation
@@ -43,6 +44,7 @@ lots:
     mockup: contracts
     features:
       - Contract generated from the subscription details, filled in by you or by the subscriber
+      - 'Membership by agreeing to terms: the contributor signs your terms, with no countersignature on your side'
       - 'Status tracking: to sign, signed, rejected'
       - Electronic signature
       - Archiving and export of the signed contract
@@ -85,6 +87,7 @@ lots:
       - Credit note management
       - Legal numbering and full content (VAT, mandatory notices, IBAN…)
       - 'Statuses: issued, paid, overdue'
+      - E-invoices sent through SuperPDP, an approved platform, with status tracking
       - Accounting export ready for Pennylane (customer, revenue and VAT accounts, analytic codes)
     automation: Invoices issued and sent automatically at each due date, with no manual intervention.
   - icon: i-lucide-line-chart
@@ -102,21 +105,24 @@ lots:
     mockup: payments
     status: in-progress
     features:
+      - Automatic SEPA direct debit on the due date, into your Stripe account (available)
+      - SEPA mandate signed online by the contributor, with no account needed (available)
       - 'Tracking by payment method (direct debit, bank transfer, card…)'
-      - Invoice / payment reconciliation
-      - Reminders in case of non-payment
+      - Invoice / payment reconciliation (coming soon)
+      - Reminders in case of non-payment (coming soon)
     automation: Automatic payment reconciliation and scheduled reminders in case of late payment.
   - icon: i-lucide-box
     title: Resource booking
-    description: Model shared assets — spaces, equipment, time slots — and track their occupancy in real time.
+    description: Describe your rooms, desks and equipment, then let your occupants book them by the day or by the hour.
     mockup: resources
-    status: upcoming
+    status: in-progress
     features:
-      - Resource split into identifiable sub-units (spots, lockers, workstations…)
-      - Assignment of one or more sub-units to a subscription
-      - Amount calculated automatically from the resource basket
-      - Real-time tracking of occupancy and vacancy
-    automation: The subscription amount is automatically recalculated each time a resource is added to or removed from the basket.
+      - Resource types and their characteristics (floor, area, equipment…) (available)
+      - Unlimited, exclusive or capacity-based availability (available)
+      - Hourly time slots on one-off models (available)
+      - Booking link for your occupants, open to authorized people only (coming soon)
+      - No overlapping bookings on the same resource (coming soon)
+    automation: Each booking becomes a subscription, with its resource and time slot, with no re-entry.
   - icon: i-lucide-plug
     title: API connections
     description: Sync accounting, payments, and e-invoicing with your existing tools.
@@ -124,8 +130,8 @@ lots:
     status: upcoming
     features:
       - Direct sync with accounting software (the Pennylane export is already available)
-      - Payments synced with existing providers (Stripe…)
-      - E-invoicing compliant with regulatory requirements
+      - Payments synced with existing providers (direct debit through Stripe is already available)
+      - E-invoicing compliant with regulatory requirements (sending through SuperPDP is already available)
     automation: Entries sync automatically with your existing tools, with no re-entry.
   - icon: i-lucide-heart-handshake
     title: Nonprofit mode
@@ -133,10 +139,10 @@ lots:
     mockup: nonprofit-mode
     status: in-progress
     features:
-      - Automatic tax receipt generation (in progress)
+      - Automatic tax receipt generation (available)
       - Customizable public donation page (coming soon)
       - Donation and donor tracking (coming soon)
-    automation: The tax receipt is generated and sent automatically with every donation received.
+    automation: The numbered tax receipt is emailed automatically as soon as a contribution is fully paid.
   - icon: i-lucide-scale
     title: Regularization
     description: Provision costs whose real amount is only known after the fact, and regularize them automatically once the actual invoice arrives.
@@ -148,15 +154,16 @@ lots:
       - History of every provision and its regularization
     automation: As soon as a real invoice is entered, every provisioned contribution is automatically recalculated and regularized.
   - icon: i-lucide-network
-    title: Cross-entity management
-    description: Connect multiple cascades together to automate shared management processes across entities.
+    title: Federations and networks
+    description: Connect the structures of a network (federation, committees, clubs), each with its own cascade, so that a single subscription feeds every membership fee.
     mockup: cross-entity
     status: upcoming
     features:
-      - A federation oversees several local cascades
-      - Contribution flows shared across connected entities
-      - Consolidated view for the umbrella structure
-    automation: Shared processes between connected cascades are automated with no double entry.
+      - Network structures attached to the federation, each keeping its own cascade
+      - 'Linked subscriptions: a license also creates the regional, departmental and club fees'
+      - A single payment for the contributor, split between the structures
+      - Each structure finds its share in its own contributions
+    automation: A single subscription triggers the fees of the whole network, with no double entry.
   - icon: i-lucide-target
     title: Adaptive contribution
     description: Automatically adjust amounts charged to reach a collectively defined target, rather than a fixed rate set in advance.
