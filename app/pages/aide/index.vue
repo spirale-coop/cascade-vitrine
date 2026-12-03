@@ -78,6 +78,9 @@ const keyNotions = ['modele-de-souscription', 'souscription', 'contribution', 'p
         <p class="mx-auto mt-5 max-w-2xl text-lg text-pretty text-inverted/80">
           {{ t('aide.hub.description') }}
         </p>
+        <div class="mt-8">
+          <AideAskAi />
+        </div>
       </div>
     </section>
 
