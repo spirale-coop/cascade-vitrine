@@ -48,7 +48,7 @@ const localePath = useLocalePath()
           </UBadge>
         </div>
         <AppMockupContributionsMockup />
-        <AppMockupPilotageMockup />
+        <AppMockupDocumentsMockup />
       </div>
     </UPageHero>
   </div>

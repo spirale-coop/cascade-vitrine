@@ -66,7 +66,7 @@ title: "The same mechanism, very different uses."
 description: "These amounts are the ones used elsewhere on this site to illustrate each use case — the rule changes, the mechanism stays the same."
 examples:
   - icon: i-lucide-map-pin-house
-    context: Community space
+    context: Temporary use
     label: Shared expenses
     amount: "38 — 62 € / month depending on how shared spaces are used"
   - icon: i-lucide-carrot

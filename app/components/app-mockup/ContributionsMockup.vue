@@ -1,5 +1,5 @@
 <script setup lang="ts">
-type Item = { subscription: string, date: string, paymentMethod: string, amount: string, status: string, color: 'neutral' | 'warning' }
+type Item = { subscription: string, date: string, paymentMethod: string, amount: string, status: string, color: 'primary' | 'warning' | 'success' }
 
 const { t, tm, rt } = useI18n()
 const scenario = useFeatureScenario()
