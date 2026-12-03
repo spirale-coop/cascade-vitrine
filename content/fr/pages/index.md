@@ -119,16 +119,16 @@ steps:
     status: available
   - icon: i-lucide-credit-card
     label: Paiements
-    automation: Suivi multi-méthodes des encaissements et du reste à payer
+    automation: Prélèvement SEPA automatique via Stripe, suivi multi-méthodes des encaissements et du reste à payer
     status: in-progress
   - icon: i-lucide-heart-handshake
     label: Reçus fiscaux
     automation: Reçus fiscaux générés automatiquement pour vos donateurs, adaptés aux structures associatives
-    status: in-progress
+    status: available
   - icon: i-lucide-box
     label: Réservation des ressources
-    automation: Modélisation des ressources physiques et pilotage de l'occupation en temps réel
-    status: upcoming
+    automation: Décrivez vos salles et équipements, puis faites-les réserver à la journée ou à l'heure
+    status: in-progress
   - icon: i-lucide-plug
     label: Connexions API
     automation: Synchronisez comptabilité, paiements et facturation électronique avec vos outils existants
@@ -138,8 +138,8 @@ steps:
     automation: Régularisez un montant provisionné dès que le réel est connu, à la hausse comme à la baisse, sans perdre le lien avec la souscription d'origine
     status: upcoming
   - icon: i-lucide-network
-    label: Gestion inter-entité
-    automation: Connectez plusieurs cascades entre elles pour automatiser des processus de gestion partagés entre structures
+    label: Fédérations et réseaux
+    automation: Une seule souscription et un seul paiement alimentent les cotisations de toutes les structures du réseau
     status: upcoming
   - icon: i-lucide-target
     label: Contribution adaptative

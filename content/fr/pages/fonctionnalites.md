@@ -23,9 +23,10 @@ lots:
     mockup: subscription-model
     features:
       - 'Récurrence : ponctuelle ou récurrente (hebdomadaire, mensuelle, trimestrielle, annuelle)'
-      - Type de montant (fixe, flexible, libre, etc.)
+      - 'Montant fixé par le gérant à chaque souscription, ou dans le modèle (prix HT ou gratuit)'
       - Facturation par facture ou par notification mail
-      - Contrat ou adhésion simple, avec modèle de contrat et d'avenant
+      - 'Adhésion par contrat, sous conditions ou simple, avec modèle de contrat et d''avenant'
+      - Reçu simple ou reçu fiscal une fois la contribution payée
     automation: Un seul modèle, appliqué automatiquement à chaque nouvelle souscription. Définissez autant de modèles différents que vous souhaitez.
   - icon: i-lucide-file-signature
     title: Souscription & invitation
@@ -42,7 +43,8 @@ lots:
     description: Générer le contrat qui découle d'une souscription et suivre son statut jusqu'à la signature.
     mockup: contracts
     features:
-      - Contrat généré à partir des information de souscription rempli par vous ou par le souscripteur
+      - Contrat généré à partir des informations de souscription remplies par vous ou par le souscripteur
+      - Adhésion sous conditions : le contributeur signe vos conditions, sans contre-signature de votre part
       - 'Suivi des statuts : à signer, signé, refusé'
       - Signature électronique
       - Archivage et export du contrat signé
@@ -85,6 +87,7 @@ lots:
       - Gestion des avoirs
       - Numérotation légale et contenu complet (TVA, mentions, IBAN…)
       - 'Statuts : émise, payée, en retard'
+      - Facture électronique transmise via SuperPDP, plateforme agréée, avec suivi de son statut
       - Export comptable prêt pour Pennylane (comptes clients, produits et TVA, codes analytiques)
     automation: Facturation émise et envoyée automatiquement à chaque échéance, sans intervention manuelle.
   - icon: i-lucide-line-chart
@@ -102,21 +105,24 @@ lots:
     mockup: payments
     status: in-progress
     features:
+      - Prélèvement SEPA automatique à l'échéance, sur votre compte Stripe (disponible)
+      - Mandat SEPA signé en ligne par le contributeur, sans créer de compte (disponible)
       - 'Suivi par moyen de paiement (prélèvement, virement, carte…)'
-      - Rapprochement facture / paiement
-      - Relances en cas d'impayé
+      - Rapprochement facture / paiement (à venir)
+      - Relances en cas d'impayé (à venir)
     automation: Rapprochement automatique des paiements et relances programmées en cas de retard.
   - icon: i-lucide-box
     title: Réservation des ressources
-    description: Modéliser les actifs mutualisés — espaces, équipements, créneaux — et suivre leur occupation en temps réel.
+    description: Décrire vos salles, postes et équipements, puis les faire réserver par vos occupants, à la journée ou à l'heure.
     mockup: resources
-    status: upcoming
+    status: in-progress
     features:
-      - Ressource découpée en sous-unités identifiables (places, casiers, postes…)
-      - Attribution d'une ou plusieurs sous-unités à une souscription
-      - Montant calculé automatiquement à partir du panier de ressources
-      - Suivi de l'occupation et de la vacance en temps réel
-    automation: Le montant de la souscription se recalcule automatiquement à chaque ressource ajoutée ou retirée du panier.
+      - Types de ressources et caractéristiques (étage, surface, équipements…) (disponible)
+      - Disponibilité illimitée, exclusive ou avec une capacité (disponible)
+      - Créneaux à l'heure sur les modèles ponctuels (disponible)
+      - Lien de réservation pour vos occupants, ouvert aux seules personnes autorisées (à venir)
+      - Réservations sans chevauchement sur une même ressource (à venir)
+    automation: Chaque réservation devient une souscription, avec sa ressource et son créneau, sans ressaisie.
   - icon: i-lucide-plug
     title: Connexions API
     description: Synchroniser comptabilité, paiements et facturation électronique avec vos outils existants.
@@ -124,8 +130,8 @@ lots:
     status: upcoming
     features:
       - Synchronisation directe avec les logiciels comptables (l'export Pennylane est déjà disponible)
-      - Paiements synchronisés avec les prestataires existants (Stripe…)
-      - Facturation électronique conforme aux obligations réglementaires
+      - Paiements synchronisés avec les prestataires existants (le prélèvement via Stripe est déjà disponible)
+      - Facturation électronique conforme aux obligations réglementaires (l'envoi via SuperPDP est déjà disponible)
     automation: Les écritures se synchronisent automatiquement avec vos outils existants, sans ressaisie.
   - icon: i-lucide-heart-handshake
     title: Mode association
@@ -133,10 +139,10 @@ lots:
     mockup: nonprofit-mode
     status: in-progress
     features:
-      - Génération automatique des reçus fiscaux (en cours)
+      - Génération automatique des reçus fiscaux (disponible)
       - Page de don publique personnalisable (à venir)
       - Suivi des dons et des donateurs (à venir)
-    automation: Le reçu fiscal est généré et envoyé automatiquement à chaque don reçu.
+    automation: Le reçu fiscal numéroté part automatiquement par e-mail dès qu'une contribution est entièrement payée.
   - icon: i-lucide-scale
     title: Régulation
     description: Provisionner les frais dont le montant réel n'est connu qu'après coup, et les régulariser automatiquement à réception de la facture.
@@ -148,15 +154,16 @@ lots:
       - Historique de chaque provision et de sa régularisation
     automation: Dès qu'une facture réelle est renseignée, chaque contribution provisionnée est recalculée et régularisée automatiquement.
   - icon: i-lucide-network
-    title: Gestion inter-entité
-    description: Connecter plusieurs cascades entre elles pour automatiser des processus de gestion partagés entre structures.
+    title: Fédérations et réseaux
+    description: Relier les structures d'un réseau (fédération, comités, clubs), chacune avec sa cascade, pour qu'une seule souscription alimente toutes les cotisations.
     mockup: cross-entity
     status: upcoming
     features:
-      - Une fédération pilote plusieurs cascades locales
-      - Flux de contribution partagés entre structures connectées
-      - Vue consolidée pour la structure faîtière
-    automation: Les processus partagés entre cascades connectées s'automatisent sans double saisie.
+      - Structures du réseau rattachées à la fédération, chacune gardant sa propre cascade
+      - 'Souscriptions liées : une licence crée aussi les cotisations régionale, départementale et du club'
+      - Un seul paiement pour le contributeur, réparti entre les structures
+      - Chaque structure retrouve sa part dans ses propres contributions
+    automation: Une seule souscription déclenche les cotisations de tout le réseau, sans double saisie.
   - icon: i-lucide-target
     title: Contribution adaptative
     description: Ajuster automatiquement les montants prélevés pour atteindre un objectif défini collectivement, plutôt qu'un tarif figé décidé d'avance.
