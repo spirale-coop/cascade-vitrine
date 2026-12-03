@@ -7,7 +7,8 @@ const { t, locale } = useI18n()
 const version = useRuntimeConfig().public.aideIaVersion as string
 
 const file = computed(() => locale.value === 'en' ? '/en/aide/cascade-help-ai.md' : '/aide/cascade-aide-ia.md')
-const fileName = computed(() => file.value.split('/').pop())
+// The URL stays stable; the saved file carries its version, e.g. cascade-aide-ia-2026-12-03.md.
+const fileName = computed(() => file.value.split('/').pop()!.replace(/\.md$/, `-${version}.md`))
 const versionLabel = computed(() =>
   new Date(`${version}T12:00:00Z`).toLocaleDateString(locale.value === 'en' ? 'en-GB' : 'fr-FR', {
     day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'
