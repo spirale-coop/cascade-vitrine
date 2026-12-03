@@ -40,11 +40,11 @@ lots:
     automation: Bulk import to onboard large volumes of subscribers at once.
   - icon: i-lucide-file-check
     title: Contracting
-    description: Generate the contract arising from a subscription and track its status through to signature.
+    description: Generate the contract or terms and conditions arising from a subscription, and track their status through to signature.
     mockup: contracts
     features:
       - Contract generated from the subscription details, filled in by you or by the subscriber
-      - 'Membership by agreeing to terms: the contributor signs your terms, with no countersignature on your side'
+      - 'Terms and conditions signed online instead of a contract: the contributor signs them alone, with no countersignature on your side'
       - 'Status tracking: invitation sent, to be signed by the contributor, documents to review, to countersign, signed'
       - Electronic signature
       - Signed contract archived and downloadable as PDF

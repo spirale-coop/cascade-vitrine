@@ -40,11 +40,11 @@ lots:
     automation: Import en masse pour intégrer de gros volumes de souscripteurs d'un coup.
   - icon: i-lucide-file-check
     title: Contractualisation
-    description: Générer le contrat qui découle d'une souscription et suivre son statut jusqu'à la signature.
+    description: Générer le contrat ou les conditions générales qui découlent d'une souscription, et suivre leur statut jusqu'à la signature.
     mockup: contracts
     features:
       - Contrat généré à partir des informations de souscription remplies par vous ou par le souscripteur
-      - Adhésion sous conditions : le contributeur signe vos conditions, sans contre-signature de votre part
+      - 'Conditions générales à signer en ligne, à la place du contrat : le contributeur les signe seul, sans contre-signature de votre part'
       - 'Suivi des statuts : invitation envoyée, à signer par le contributeur, documents à valider, à contre-signer, signé'
       - Signature électronique
       - Contrat signé archivé et téléchargeable en PDF
