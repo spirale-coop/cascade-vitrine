@@ -104,7 +104,7 @@
       "windowTitle": "cascade.coop — Subscription models",
       "tiers-lieux": {
         "title": "Shared office",
-        "subtitle": "VAT rate: 0%",
+        "subtitle": "Designation: Occupancy fee",
         "rules": [
           { "label": "Recurrence", "value": "Recurring — monthly" },
           { "label": "Contribution amount", "value": "Set by the manager" },
@@ -114,7 +114,7 @@
       },
       "cooperatives": {
         "title": "Cooperative member share",
-        "subtitle": "VAT rate: 0%",
+        "subtitle": "Designation: Member share subscription",
         "rules": [
           { "label": "Recurrence", "value": "Permanent (no end date)" },
           { "label": "Contribution amount", "value": "Set by the manager" },
@@ -124,7 +124,7 @@
       },
       "ateliers": {
         "title": "Workshop membership",
-        "subtitle": "VAT rate: 0%",
+        "subtitle": "Designation: Membership and workshop access",
         "rules": [
           { "label": "Recurrence", "value": "Recurring — monthly" },
           { "label": "Contribution amount", "value": "Set by the manager" },
@@ -134,7 +134,7 @@
       },
       "federation": {
         "title": "Annual section dues",
-        "subtitle": "VAT rate: 0%",
+        "subtitle": "Designation: Section dues",
         "rules": [
           { "label": "Recurrence", "value": "One-time" },
           { "label": "Contribution amount", "value": "Set by the manager" },
@@ -144,7 +144,7 @@
       },
       "creche": {
         "title": "Regular childcare",
-        "subtitle": "VAT rate: 0%",
+        "subtitle": "Designation: Family contribution",
         "rules": [
           { "label": "Recurrence", "value": "Recurring — monthly" },
           { "label": "Contribution amount", "value": "Set by the manager" },
@@ -154,7 +154,7 @@
       },
       "fanfare": {
         "title": "Musician's dues",
-        "subtitle": "VAT rate: 0%",
+        "subtitle": "Designation: Musician's dues",
         "rules": [
           { "label": "Recurrence", "value": "One-time" },
           { "label": "Contribution amount", "value": "Set by the manager" },

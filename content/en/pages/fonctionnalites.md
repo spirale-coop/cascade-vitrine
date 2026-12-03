@@ -94,7 +94,7 @@ lots:
     title: Oversight
     description: Understand the collective's resources, contributions, and flows at a glance.
     mockup: pilotage
-    status: upcoming
+    status: in-progress
     features:
       - Dashboards by resource or occupant
       - Overview of contributions and payments

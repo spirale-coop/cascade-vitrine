@@ -104,7 +104,7 @@
       "windowTitle": "cascade.coop — Modèles de souscription",
       "tiers-lieux": {
         "title": "Bureau partagé",
-        "subtitle": "Taux de TVA : 0 %",
+        "subtitle": "Désignation : Redevance d'occupation",
         "rules": [
           { "label": "Récurrence", "value": "Récurrent — mensuel" },
           { "label": "Montant de contribution", "value": "Fixé par le gérant" },
@@ -114,7 +114,7 @@
       },
       "cooperatives": {
         "title": "Part sociale coopérateur",
-        "subtitle": "Taux de TVA : 0 %",
+        "subtitle": "Désignation : Souscription de parts sociales",
         "rules": [
           { "label": "Récurrence", "value": "Permanent (sans échéance)" },
           { "label": "Montant de contribution", "value": "Fixé par le gérant" },
@@ -124,7 +124,7 @@
       },
       "ateliers": {
         "title": "Adhésion atelier",
-        "subtitle": "Taux de TVA : 0 %",
+        "subtitle": "Désignation : Adhésion et accès à l'atelier",
         "rules": [
           { "label": "Récurrence", "value": "Récurrent — mensuel" },
           { "label": "Montant de contribution", "value": "Fixé par le gérant" },
@@ -134,7 +134,7 @@
       },
       "federation": {
         "title": "Cotisation annuelle de section",
-        "subtitle": "Taux de TVA : 0 %",
+        "subtitle": "Désignation : Cotisation de section",
         "rules": [
           { "label": "Récurrence", "value": "Ponctuel" },
           { "label": "Montant de contribution", "value": "Fixé par le gérant" },
@@ -144,7 +144,7 @@
       },
       "creche": {
         "title": "Accueil régulier",
-        "subtitle": "Taux de TVA : 0 %",
+        "subtitle": "Désignation : Participation familiale",
         "rules": [
           { "label": "Récurrence", "value": "Récurrent — mensuel" },
           { "label": "Montant de contribution", "value": "Fixé par le gérant" },
@@ -154,7 +154,7 @@
       },
       "fanfare": {
         "title": "Cotisation musicien",
-        "subtitle": "Taux de TVA : 0 %",
+        "subtitle": "Désignation : Cotisation de musicien",
         "rules": [
           { "label": "Récurrence", "value": "Ponctuel" },
           { "label": "Montant de contribution", "value": "Fixé par le gérant" },

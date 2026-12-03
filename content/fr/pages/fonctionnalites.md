@@ -94,7 +94,7 @@ lots:
     title: Pilotage
     description: Comprendre en un coup d'œil les ressources, les contributions et les flux du collectif.
     mockup: pilotage
-    status: upcoming
+    status: in-progress
     features:
       - Tableaux de bord par ressource ou occupant
       - Vue d'ensemble des contributions et paiements
