@@ -1008,7 +1008,7 @@
           "text": "Écrivez-la à la suite du message, puis envoyez. L'assistant lit l'aide à jour sur cascade.coop avant de répondre."
         }
       },
-      "prompt": "Lisez l'aide de Cascade sur https://www.cascade.coop/aide.md et les pages vers lesquelles elle renvoie. Répondez-moi en me vouvoyant, uniquement à partir de cette aide, en citant la page utilisée. Si la réponse n'y est pas, dites-le et orientez-moi vers bonjour{'@'}cascade.coop. Si je colle des données personnelles par erreur, prévenez-moi et ne les reprenez pas. Ma question :",
+      "prompt": "Lisez l'aide de Cascade sur https://www.cascade.coop/aide.md. Répondez-moi uniquement à partir de l'aide de ce site, en citant la page utilisée. Si la réponse n'y est pas, dites-le et orientez-moi vers bonjour{'@'}cascade.coop. Ma question :",
       "copy": "Copier le message",
       "copied": "Message copié",
       "privacyTitle": "Pas de données personnelles",

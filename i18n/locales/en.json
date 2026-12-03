@@ -1008,7 +1008,7 @@
           "text": "Write it after the message, then send. The assistant reads the up-to-date help on cascade.coop before answering."
         }
       },
-      "prompt": "Read the Cascade help center at https://www.cascade.coop/en/aide.md and the pages it links to. Answer only from this help, citing the page you used. If the answer is not in it, say so and point me to bonjour{'@'}cascade.coop. If I paste personal data by mistake, warn me and do not repeat it. My question:",
+      "prompt": "Read the Cascade help at https://www.cascade.coop/en/aide.md. Answer only from this site's help, citing the page you used. If the answer is not in it, say so and point me to bonjour{'@'}cascade.coop. My question:",
       "copy": "Copy the message",
       "copied": "Message copied",
       "privacyTitle": "No personal data",
