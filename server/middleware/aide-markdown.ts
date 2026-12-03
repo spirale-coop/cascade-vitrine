@@ -108,7 +108,7 @@ export default defineEventHandler(async (event) => {
     ].join('\n\n')
   }
   else if (first && !second) {
-    // Not a theme: leave it to the other routes (e.g. /aide/cascade-aide-ia.md, the single file for AI assistants).
+    // Not a theme: leave it to the other routes.
     if (!AIDE_MODULES.some(m => m.slug === first)) return
     canonical = `/aide/${first}`
     markdown =`# ${moduleTitle(first)}\n\n${(t.modules as Record<string, { description: string }>)[first]!.description}\n\n${articles.filter(a => a.moduleSlug === first).map(articleItem).join('\n')}\n\n${link(lang, '/aide', l.home)}`

@@ -1,19 +1,10 @@
 <script setup lang="ts">
 /**
- * "Ask an AI" button of the help hub: explains how to give the whole help
- * center (one Markdown file, built with the site) to any AI assistant.
+ * "Ask an AI" button of the help hub: a short how-to for asking any AI
+ * assistant, which reads the help center in Markdown (/aide.md, see
+ * server/middleware/aide-markdown.ts) from the starter message.
  */
-const { t, locale } = useI18n()
-const version = useRuntimeConfig().public.aideIaVersion as string
-
-const file = computed(() => locale.value === 'en' ? '/en/aide/cascade-help-ai.md' : '/aide/cascade-aide-ia.md')
-// The URL stays stable; the saved file carries its version, e.g. cascade-aide-ia-2026-12-03.md.
-const fileName = computed(() => file.value.split('/').pop()!.replace(/\.md$/, `-${version}.md`))
-const versionLabel = computed(() =>
-  new Date(`${version}T12:00:00Z`).toLocaleDateString(locale.value === 'en' ? 'en-GB' : 'fr-FR', {
-    day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'
-  })
-)
+const { t } = useI18n()
 
 const open = ref(false)
 const copied = ref(false)
@@ -58,31 +49,14 @@ async function copyPrompt() {
               {{ t(`aide.ia.steps.${n}.text`) }}
             </p>
 
-            <div v-if="n === 1" class="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
-              <UButton
-                :to="file"
-                external
-                :download="fileName"
-                :label="t('aide.ia.download')"
-                icon="i-lucide-download"
-                data-umami-event="aide-ia-telecharger"
-              />
-              <span class="text-xs text-muted">
-                {{ t('aide.ia.version', { date: versionLabel }) }}
-              </span>
-            </div>
-
-            <template v-if="n === 3">
+            <template v-if="n === 1">
               <blockquote class="mt-3 rounded-md border border-default bg-elevated/50 p-3 text-xs text-muted">
                 {{ t('aide.ia.prompt') }}
               </blockquote>
               <UButton
                 :label="copied ? t('aide.ia.copied') : t('aide.ia.copy')"
                 :icon="copied ? 'i-lucide-check' : 'i-lucide-copy'"
-                color="neutral"
-                variant="outline"
-                size="sm"
-                class="mt-2"
+                class="mt-3"
                 data-umami-event="aide-ia-copier-question"
                 @click="copyPrompt"
               />
