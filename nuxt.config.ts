@@ -1,5 +1,23 @@
+import { execSync } from 'node:child_process'
 import { readdirSync, readFileSync } from 'node:fs'
 import { AIDE_MODULES } from './app/utils/aide'
+
+/**
+ * Date (YYYY-MM-DD) of the last commit touching the help center content or the
+ * AI file's instructions: the "version" of the file given to AI assistants.
+ * Falls back to today outside a git checkout.
+ */
+function aideIaVersion(): string {
+  const today = new Date().toISOString().slice(0, 10)
+  try {
+    return execSync(
+      'git log -1 --format=%cs -- content/fr/aide content/en/aide app/data/aide-glossaire.json app/data/aide-glossaire.en.json server/utils/aideIa.ts',
+      { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }
+    ).trim() || today
+  } catch {
+    return today
+  }
+}
 
 /** The .md twin of every readable help page, to prerender (server/middleware/aide-markdown.ts). Nothing links to them, so the crawler would never find them. */
 function aideMarkdownRoutes() {
@@ -31,14 +49,21 @@ export default defineNuxtConfig({
   },
   runtimeConfig: {
     public: {
-      // The help center (/aide) is published but not linked from the header yet:
-      // flip to true when it is ready for visitors.
-      helpCenterLink: false
+      // Shows the help center (/aide) button in the header and mobile menu.
+      helpCenterLink: true,
+      // Version date of the help file for AI assistants (/aide, "Ask an AI").
+      aideIaVersion: aideIaVersion(),
+      // Self-hosted Umami (cookieless audience measurement). Empty either value
+      // to stop loading the script.
+      umami: {
+        scriptUrl: 'https://umami.cascade.coop/script.js',
+        websiteId: 'b812c714-f47a-4fd0-a869-cb63133bde3c'
+      }
     }
   },
   nitro: {
-    // Not linked from any page, so the crawler would never find them.
-    prerender: { routes: ['/sitemap.xml', ...aideMarkdownRoutes()] }
+    // Not linked from any page (or only as downloads), so the crawler would never find them.
+    prerender: { routes: ['/sitemap.xml', '/aide/cascade-aide-ia.md', '/en/aide/cascade-help-ai.md', ...aideMarkdownRoutes()] }
   },
   i18n: {
     locales: [

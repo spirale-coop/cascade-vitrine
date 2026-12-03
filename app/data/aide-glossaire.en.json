@@ -9,7 +9,10 @@
     "values": null,
     "parent": "section-mode-d-adhesion",
     "articles": [
-      "creer-une-souscription"
+      "creer-une-souscription",
+      "generer-automatiquement-les-contributions-recurrentes",
+      "modifier-une-souscription",
+      "consulter-la-liste-des-modeles"
     ]
   },
   {
@@ -67,7 +70,11 @@
       "contresigner-un-contrat",
       "envoyer-un-contrat-en-signature",
       "modifier-un-modele-de-souscription",
-      "ajouter-un-contrat-sans-signature"
+      "ajouter-un-contrat-sans-signature",
+      "consulter-et-filtrer-les-souscriptions",
+      "annuler-une-souscription",
+      "relancer-l-invitation-a-signer",
+      "modifier-une-souscription"
     ]
   },
   {
@@ -87,7 +94,11 @@
       "marquer-une-contribution-comme-payee",
       "ce-que-cascade-fait-chaque-jour",
       "facturer-automatiquement",
-      "configurer-la-facturation-automatique"
+      "configurer-la-facturation-automatique",
+      "envoyer-la-facture-par-e-mail",
+      "consulter-et-filtrer-les-contributions",
+      "suivre-le-statut-d-une-facture-electronique",
+      "exporter-les-ventes-vers-la-comptabilite"
     ]
   },
   {
@@ -106,6 +117,74 @@
       "creer-une-cascade",
       "modifier-les-reglages-de-la-cascade",
       "se-connecter"
+    ]
+  },
+  {
+    "slug": "categorie-analytique",
+    "term": "Analytical category",
+    "nature": null,
+    "definition": [
+      "An entry in the reference list (name + code) that has a role: project code or budget code."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "exporter-les-ventes-vers-la-comptabilite"
+    ]
+  },
+  {
+    "slug": "code-budget",
+    "term": "Budget code",
+    "nature": null,
+    "definition": [
+      "The analytical category that designates the nature of a service.",
+      "Held by the subscription model, can be overridden per contribution."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "exporter-les-ventes-vers-la-comptabilite"
+    ]
+  },
+  {
+    "slug": "code-projet",
+    "term": "Project code",
+    "nature": null,
+    "definition": [
+      "The analytical category that designates a building.",
+      "Chosen per owning Cascade, among the project-role categories of its Organization."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "exporter-les-ventes-vers-la-comptabilite"
+    ]
+  },
+  {
+    "slug": "compte-client",
+    "term": "Customer account",
+    "nature": null,
+    "definition": [
+      "A contributor's 411xxx account, derived from the name of their Organization."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "exporter-les-ventes-vers-la-comptabilite"
+    ]
+  },
+  {
+    "slug": "compte-comptable",
+    "term": "Accounting account",
+    "nature": null,
+    "definition": [
+      "A number and a label from the reference list, of the revenue type (708xxx) or VAT type (4457xx, specific to a rate).",
+      "Independent of the budget code."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "exporter-les-ventes-vers-la-comptabilite"
     ]
   },
   {
@@ -165,7 +244,14 @@
       "deposer-des-documents-justificatifs",
       "creer-une-souscription",
       "valider-ou-rejeter-des-documents-justificatifs",
-      "modifier-un-modele-de-souscription"
+      "modifier-un-modele-de-souscription",
+      "consulter-et-filtrer-les-souscriptions",
+      "consulter-l-historique-des-versions",
+      "generer-automatiquement-les-contributions-recurrentes",
+      "annuler-une-souscription",
+      "modifier-une-souscription",
+      "inviter-plusieurs-contributeurs-en-masse",
+      "consulter-la-liste-des-modeles"
     ]
   },
   {
@@ -192,7 +278,12 @@
       "configurer-la-facturation-automatique",
       "valider-ou-rejeter-des-documents-justificatifs",
       "ajouter-un-contrat-sans-signature",
-      "rediger-le-modele-de-contrat"
+      "rediger-le-modele-de-contrat",
+      "consulter-et-filtrer-les-souscriptions",
+      "annuler-une-souscription",
+      "modifier-une-souscription",
+      "facturer-des-contributions",
+      "consulter-et-filtrer-les-contributions"
     ]
   },
   {
@@ -219,7 +310,11 @@
       "configurer-la-facturation-automatique",
       "choisir-le-moyen-de-paiement-par-defaut",
       "modifier-un-modele-de-souscription",
-      "ajouter-un-contrat-sans-signature"
+      "ajouter-un-contrat-sans-signature",
+      "envoyer-la-facture-par-e-mail",
+      "consulter-et-filtrer-les-souscriptions",
+      "modifier-une-souscription",
+      "suivre-le-statut-d-une-facture-electronique"
     ]
   },
   {
@@ -250,7 +345,12 @@
       "faire-un-avenant",
       "ce-que-cascade-fait-chaque-jour",
       "configurer-le-modele-d-avenant",
-      "rediger-le-modele-de-contrat"
+      "rediger-le-modele-de-contrat",
+      "consulter-et-filtrer-les-souscriptions",
+      "consulter-l-historique-des-versions",
+      "generer-automatiquement-les-contributions-recurrentes",
+      "modifier-une-souscription",
+      "inviter-plusieurs-contributeurs-en-masse"
     ]
   },
   {
@@ -281,7 +381,12 @@
       "creer-une-souscription",
       "faire-un-avenant",
       "ajouter-un-contrat-sans-signature",
-      "rediger-le-modele-de-contrat"
+      "rediger-le-modele-de-contrat",
+      "consulter-et-filtrer-les-souscriptions",
+      "consulter-l-historique-des-versions",
+      "generer-automatiquement-les-contributions-recurrentes",
+      "modifier-une-souscription",
+      "inviter-plusieurs-contributeurs-en-masse"
     ]
   },
   {
@@ -299,7 +404,8 @@
       "facturer-automatiquement",
       "ce-que-cascade-fait-chaque-jour",
       "choisir-le-moyen-de-paiement-par-defaut",
-      "modifier-un-modele-de-souscription"
+      "modifier-un-modele-de-souscription",
+      "facturer-des-contributions"
     ]
   },
   {
@@ -313,7 +419,9 @@
     "parent": "facture",
     "articles": [
       "facturer-automatiquement",
-      "configurer-la-facturation-automatique"
+      "configurer-la-facturation-automatique",
+      "envoyer-la-facture-par-e-mail",
+      "facturer-des-contributions"
     ]
   },
   {
@@ -333,7 +441,9 @@
       "facturer-automatiquement",
       "configurer-la-facturation-automatique",
       "modifier-un-modele-de-souscription",
-      "rediger-le-modele-de-contrat"
+      "rediger-le-modele-de-contrat",
+      "generer-automatiquement-les-contributions-recurrentes",
+      "modifier-une-souscription"
     ]
   },
   {
@@ -373,6 +483,20 @@
     ]
   },
   {
+    "slug": "export-comptable",
+    "term": "Accounting export",
+    "nature": null,
+    "definition": [
+      "The file of a period's invoices for a provider (accounting software, e.g. Pennylane), imported as is.",
+      "Each download is recorded; an invoice is said to be exported to a provider as soon as it appears in one of its exports."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "exporter-les-ventes-vers-la-comptabilite"
+    ]
+  },
+  {
     "slug": "facture",
     "term": "Invoice",
     "nature": "option",
@@ -390,7 +514,12 @@
       "envoyer-la-facture-par-e-mail",
       "ce-que-cascade-fait-chaque-jour",
       "choisir-le-moyen-de-paiement-par-defaut",
-      "modifier-un-modele-de-souscription"
+      "modifier-un-modele-de-souscription",
+      "modifier-une-souscription",
+      "consulter-et-filtrer-les-contributions",
+      "consulter-la-liste-des-modeles",
+      "suivre-le-statut-d-une-facture-electronique",
+      "exporter-les-ventes-vers-la-comptabilite"
     ]
   },
   {
@@ -408,6 +537,21 @@
       "definir-les-documents-justificatifs-demandes",
       "modifier-son-compte",
       "se-connecter"
+    ]
+  },
+  {
+    "slug": "historique",
+    "term": "History",
+    "nature": "concept",
+    "definition": [
+      "Block on a subscription's page that shows its successive versions, including amendments.",
+      "Lets you view a specific version and, when the cancellation conditions are met, cancel it."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "annuler-une-souscription",
+      "consulter-l-historique-des-versions"
     ]
   },
   {
@@ -435,7 +579,8 @@
     "articles": [
       "creer-une-souscription",
       "inviter-plusieurs-contributeurs-en-masse",
-      "envoyer-un-contrat-en-signature"
+      "envoyer-un-contrat-en-signature",
+      "relancer-l-invitation-a-signer"
     ]
   },
   {
@@ -464,7 +609,9 @@
       "creer-un-modele-de-souscription",
       "facturer-automatiquement",
       "configurer-la-facturation-automatique",
-      "choisir-le-moyen-de-paiement-par-defaut"
+      "choisir-le-moyen-de-paiement-par-defaut",
+      "envoyer-la-facture-par-e-mail",
+      "facturer-des-contributions"
     ]
   },
   {
@@ -481,7 +628,8 @@
       "configurer-le-modele-d-avenant",
       "faire-un-avenant",
       "modifier-un-modele-de-souscription",
-      "rediger-le-modele-de-contrat"
+      "rediger-le-modele-de-contrat",
+      "consulter-l-historique-des-versions"
     ]
   },
   {
@@ -524,7 +672,14 @@
       "choisir-le-moyen-de-paiement-par-defaut",
       "ajouter-un-contrat-sans-signature",
       "configurer-le-modele-d-avenant",
-      "rediger-le-modele-de-contrat"
+      "rediger-le-modele-de-contrat",
+      "envoyer-la-facture-par-e-mail",
+      "consulter-et-filtrer-les-souscriptions",
+      "modifier-une-souscription",
+      "facturer-des-contributions",
+      "inviter-plusieurs-contributeurs-en-masse",
+      "consulter-la-liste-des-modeles",
+      "exporter-les-ventes-vers-la-comptabilite"
     ]
   },
   {
@@ -549,7 +704,11 @@
     ],
     "values": null,
     "parent": "section-montant-de-contribution",
-    "articles": []
+    "articles": [
+      "generer-automatiquement-les-contributions-recurrentes",
+      "inviter-plusieurs-contributeurs-en-masse",
+      "consulter-la-liste-des-modeles"
+    ]
   },
   {
     "slug": "montant-ht",
@@ -566,7 +725,12 @@
       "creer-une-contribution-ou-un-avoir",
       "faire-un-avenant",
       "configurer-le-modele-d-avenant",
-      "rediger-le-modele-de-contrat"
+      "rediger-le-modele-de-contrat",
+      "consulter-l-historique-des-versions",
+      "generer-automatiquement-les-contributions-recurrentes",
+      "modifier-une-souscription",
+      "inviter-plusieurs-contributeurs-en-masse",
+      "consulter-et-filtrer-les-contributions"
     ]
   },
   {
@@ -595,7 +759,8 @@
     "articles": [
       "choisir-le-moyen-de-paiement-par-defaut",
       "configurer-la-facturation-automatique",
-      "modifier-un-modele-de-souscription"
+      "modifier-un-modele-de-souscription",
+      "inviter-plusieurs-contributeurs-en-masse"
     ]
   },
   {
@@ -628,7 +793,8 @@
       "creer-une-cascade",
       "modifier-les-reglages-de-la-cascade",
       "connecter-le-compte-stripe",
-      "changer-de-cascade-courante"
+      "changer-de-cascade-courante",
+      "suivre-le-statut-d-une-facture-electronique"
     ]
   },
   {
@@ -643,7 +809,8 @@
     "parent": null,
     "articles": [
       "marquer-une-contribution-comme-payee",
-      "choisir-le-moyen-de-paiement-par-defaut"
+      "choisir-le-moyen-de-paiement-par-defaut",
+      "consulter-et-filtrer-les-contributions"
     ]
   },
   {
@@ -655,7 +822,10 @@
     ],
     "values": null,
     "parent": "section-recurrence",
-    "articles": []
+    "articles": [
+      "generer-automatiquement-les-contributions-recurrentes",
+      "consulter-la-liste-des-modeles"
+    ]
   },
   {
     "slug": "ponctuel",
@@ -668,7 +838,11 @@
     ],
     "values": null,
     "parent": "section-recurrence",
-    "articles": []
+    "articles": [
+      "generer-automatiquement-les-contributions-recurrentes",
+      "inviter-plusieurs-contributeurs-en-masse",
+      "consulter-la-liste-des-modeles"
+    ]
   },
   {
     "slug": "prefixe",
@@ -725,7 +899,22 @@
     "parent": "section-recurrence",
     "articles": [
       "generer-automatiquement-les-contributions-recurrentes",
-      "ce-que-cascade-fait-chaque-jour"
+      "ce-que-cascade-fait-chaque-jour",
+      "consulter-la-liste-des-modeles"
+    ]
+  },
+  {
+    "slug": "referentiel-comptable",
+    "term": "Accounting reference list",
+    "nature": null,
+    "definition": [
+      "The list, entered once by the Organization, of the accounting accounts and analytical categories that its Cascades can choose from.",
+      "You always pick from a list; you never retype a number or a label."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "exporter-les-ventes-vers-la-comptabilite"
     ]
   },
   {
@@ -746,7 +935,9 @@
       "creer-une-souscription",
       "envoyer-un-contrat-en-signature",
       "valider-ou-rejeter-des-documents-justificatifs",
-      "ajouter-un-contrat-sans-signature"
+      "ajouter-un-contrat-sans-signature",
+      "consulter-et-filtrer-les-souscriptions",
+      "modifier-une-souscription"
     ]
   },
   {
@@ -776,7 +967,12 @@
       "modifier-un-modele-de-souscription",
       "ajouter-un-contrat-sans-signature",
       "configurer-le-modele-d-avenant",
-      "rediger-le-modele-de-contrat"
+      "rediger-le-modele-de-contrat",
+      "envoyer-la-facture-par-e-mail",
+      "generer-automatiquement-les-contributions-recurrentes",
+      "relancer-l-invitation-a-signer",
+      "consulter-et-filtrer-les-contributions",
+      "consulter-la-liste-des-modeles"
     ]
   },
   {
@@ -823,7 +1019,9 @@
       "consulter-l-historique-des-versions",
       "modifier-une-souscription",
       "faire-un-avenant",
-      "configurer-le-modele-d-avenant"
+      "configurer-le-modele-d-avenant",
+      "consulter-et-filtrer-les-souscriptions",
+      "annuler-une-souscription"
     ]
   }
 ]

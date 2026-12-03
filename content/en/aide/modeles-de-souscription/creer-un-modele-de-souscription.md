@@ -2,12 +2,12 @@
 title: "Create a subscription model"
 module: "Subscription models"
 moduleSlug: modeles-de-souscription
-order: 4
+order: 5
 actors: ["Manager"]
-enBref: "A subscription model groups the settings shared by several subscriptions: recurrence, sending method, payment method, receipt and, if needed, contract and amendments. The form takes one step with Simple membership, three with a contract."
+enBref: "A subscription model groups the settings shared by several subscriptions: recurrence, sending method, payment method, receipt and, if needed, contract and amendments or conditions to accept. The form takes one step with Simple membership, two with Membership with conditions, three with a contract."
 where: "Subscription models › Create a model"
 status: review
-needs: []
+needs: ["consulter-la-liste-des-modeles"]
 glossary: ["modele-de-souscription", "section-informations-generales", "section-mode-d-adhesion", "section-mode-d-envoi", "section-montant-de-contribution", "section-moyen-de-paiement", "section-recu-de-contribution", "section-recurrence"]
 video: ""
 videoStatus: none
@@ -16,7 +16,7 @@ videoStatus: none
 ## Before you start
 
 - If you want to offer payment by **Prélèvement SEPA** (SEPA direct debit), the organization's online payment account must be connected and operational (see [Connect the organization's Stripe account](/en/aide/paiements/connecter-le-compte-stripe)). Otherwise a warning is displayed in the form.
-- If you want contributors to sign a contract, prepare the contract text: you write it in the form, with data that fills in by itself.
+- If you want contributors to sign a contract or conditions, prepare the text: you write it in the form, with data that fills in by itself.
 - Nothing is saved until you click the create button at the last step. You can go back with **Précédent** (Previous) without losing anything.
 
 ## Steps
@@ -37,7 +37,7 @@ Give the model a **Nom** (Name), the one you will find in the lists and when cre
 
 In the recurrence section, three choices:
 
-- **Récurrent** (Recurring): the contribution comes back at regular intervals. Then choose the cycle (**Mois** (Month) for now, the other cycles are not available yet) and, if you wish, a default end date for subscriptions.
+- **Récurrent** (Recurring): the contribution comes back at regular intervals. Then choose the cycle (**Mois** (Month) for now, the other cycles are not available yet) and, if you wish, a default end date for subscriptions. Leave checked or uncheck the **Prorata** (Pro rata) box: checked by default, it prorates the first and last periods by the number of days; unchecked, any period started is due in full.
 - **Ponctuel** (One-time): a single contribution, on the subscription's start date.
 - **Permanent**: a single contribution on the start date, with no planned end.
 
@@ -57,6 +57,8 @@ For now, only one option exists: the amount is **fixed by the manager**, meaning
 
 With **Facture** (Invoice), you fill in a **Désignation** (Invoice description) (the label that will appear on the invoice), the **Type d'opération** (Operation type), the **Délai de paiement** (Payment terms) and the number of days before the contribution date from which the invoice is created automatically. The **Email** option is announced as "coming soon" and cannot be chosen.
 
+In the collapsible **Comptabilité** (Accounting) section, fill in the **Compte comptable de produit** (Revenue accounting account) and the **Code budget** (Budget code) when they are offered. The account is required as soon as the organization has at least one revenue-type account; the budget code is required as soon as it has at least one budget-role category. Otherwise, the corresponding fields are hidden and a link leads to the Cascade settings. A model without invoice sending has neither a revenue accounting account nor a budget code.
+
 ![The settings of the Facture (Invoice) sending method](/aide/creer-un-modele-de-souscription/creer-modele-souscription-05-mode-envoi.png)
 
 ### 6. Choose the default payment method
@@ -74,7 +76,8 @@ Only one type is available for now: the simple receipt.
 ### 8. Choose the membership method
 
 - **Adhésion simple** (Simple membership): the contributor has nothing to sign. The form is complete, you can create the model.
-- **Contrat** (Contract): the contributor signs a contract. Two steps are added: **Contrat** and **Avenants** (Amendments). Click **Suivant** (Next).
+- **Adhésion sous conditions** (Membership with conditions): the contributor accepts conditions by signing them online, without countersignature. A single step is added: **Conditions**, where you write the text. Click **Suivant** (Next).
+- **Contrat** (Contract): the contributor signs a contract that your Cascade's signer countersigns. Two steps are added: **Contrat** and **Avenants** (Amendments). Click **Suivant** (Next).
 
 ![The Adhésion simple (Simple membership) method](/aide/creer-un-modele-de-souscription/creer-modele-souscription-08a-adhesion-simple.png)
 
@@ -82,19 +85,21 @@ Only one type is available for now: the simple receipt.
 
 ### 9. Prepare the contract documents
 
-At the **Contrat** (Contract) step, you can ask the contributor for supporting documents: the setting is detailed in [Define the supporting documents required](/en/aide/modeles-de-souscription/definir-les-documents-justificatifs-demandes). You can also attach annexes in PDF format, which will be added to the contract.
+This step only concerns the **Contrat** (Contract) method. At the **Contrat** step, you can ask the contributor for supporting documents: the setting is detailed in [Define the supporting documents required](/en/aide/modeles-de-souscription/definir-les-documents-justificatifs-demandes). You can also attach annexes in PDF format, which will be added to the contract. With **Adhésion sous conditions** (Membership with conditions), there are no supporting documents or annexes to set up.
 
 ![The list of supporting documents](/aide/creer-un-modele-de-souscription/creer-modele-souscription-09-documents.png)
 
 ### 10. Add the signers
 
-In **Contact(s) signataire(s)** (Signer contact(s)), fill in the name and email address of each person who will sign for your organization.
+With the **Contrat** (Contract) method, in **Contact(s) signataire(s)** (Signer contact(s)), fill in the name and email address of each person who will sign for your organization. This setting does not exist with **Adhésion sous conditions** (Membership with conditions): there is no countersignature.
 
 ![The signer contacts](/aide/creer-un-modele-de-souscription/creer-modele-souscription-10-signataires.png)
 
-### 11. Write the contract template
+### 11. Write the contract or the conditions
 
-Write the contract text in the editor. Type `[` (opening bracket) or click the **Données de publipostage** (Mail merge data) button to insert a piece of data that will be replaced when each contract is created (contributor's name, amount, dates…). The details are in [Write the contract template (variables in square brackets)](/en/aide/modeles-de-souscription/rediger-le-modele-de-contrat).
+With the **Contrat** (Contract) method, write the contract text in the editor. With **Adhésion sous conditions** (Membership with conditions), the **Conditions** step only contains **Conditions à accepter** (Conditions to accept), where you write the text, and **Champs remplis par le contributeur** (Fields filled in by the contributor).
+
+In both cases, type `[` (opening bracket) or click the **Données de publipostage** (Mail merge data) button to insert a piece of data that will be replaced for each subscription (contributor's name, amount, dates…). The details are in [Write the contract template (variables in square brackets)](/en/aide/modeles-de-souscription/rediger-le-modele-de-contrat).
 
 ![The menu of data to insert between square brackets](/aide/creer-un-modele-de-souscription/creer-modele-souscription-11a-crochet.png)
 
@@ -110,13 +115,13 @@ A field can also be filled in by the contributor themselves at the time of signi
 
 ### 12. Set up the amendment template
 
-Click **Suivant** (Next) to reach the **Avenants** (Amendments) step. The amendment template consists of a header, paragraphs that only appear if a specific change is made, and a footer. By default, it contains one empty paragraph. The details are in [Set up the amendment template (conditional paragraphs)](/en/aide/modeles-de-souscription/configurer-le-modele-d-avenant).
+This step only concerns the **Contrat** (Contract) method; there is no Avenants (Amendments) step with **Adhésion sous conditions** (Membership with conditions). Click **Suivant** (Next) to reach the **Avenants** step. The amendment template consists of a header, paragraphs that only appear if a specific change is made, and a footer. By default, it contains one empty paragraph. The details are in [Set up the amendment template (conditional paragraphs)](/en/aide/modeles-de-souscription/configurer-le-modele-d-avenant).
 
 ![The Avenants (Amendments) step](/aide/creer-un-modele-de-souscription/creer-modele-souscription-12-avenants.png)
 
 ### 13. Create the model
 
-Check your settings, then click **Créer le modèle de souscription** (Create the subscription model) (at the bottom of the **Configuration générale** (General configuration) step with Simple membership, of the **Avenants** (Amendments) step with Contract). If a field is incomplete, a message tells you which one to fix before continuing.
+Check your settings, then click **Créer le modèle de souscription** (Create the subscription model): at the bottom of the **Configuration générale** (General configuration) step with Simple membership, of the **Conditions** step with Membership with conditions, or of the **Avenants** (Amendments) step with Contract. If a field is incomplete, a message tells you which one to fix before continuing.
 
 ![The model creation button](/aide/creer-un-modele-de-souscription/creer-modele-souscription-13-creer.png)
 
@@ -127,7 +132,7 @@ Check your settings, then click **Créer le modèle de souscription** (Create th
 ![A model already present in the list](/aide/creer-un-modele-de-souscription/creer-modele-souscription-14-liste.png)
 
 - You can now use it to create subscriptions: see [Create a subscription (invite a contributor)](/en/aide/souscriptions/creer-une-souscription).
-- A subscription's contributions are created as soon as it is created (simple membership) or as soon as the contract is signed by both parties: a single one on the start date for **Ponctuel** (One-time) and **Permanent**, the upcoming periods for **Récurrent** (Recurring), extended every morning when there is no end date. Times and rules: see [What Cascade does every day](/en/aide/general/ce-que-cascade-fait-chaque-jour). See [Generate recurring contributions automatically](/en/aide/contributions/generer-automatiquement-les-contributions-recurrentes).
+- A subscription's contributions are created as soon as it is created with **Adhésion simple** (Simple membership), as soon as the contributor alone signs with **Adhésion sous conditions** (Membership with conditions), or as soon as the contract is signed by both parties with the **Contrat** (Contract) method: a single one on the start date for **Ponctuel** (One-time) and **Permanent**, the upcoming periods for **Récurrent** (Recurring), extended every morning when there is no end date. Times and rules: see [What Cascade does every day](/en/aide/general/ce-que-cascade-fait-chaque-jour). See [Generate recurring contributions automatically](/en/aide/contributions/generer-automatiquement-les-contributions-recurrentes).
 - If automatic invoicing is active, each contribution is invoiced and sent to the contributor the chosen number of days before its date; credit notes never are. See [What Cascade does every day](/en/aide/general/ce-que-cascade-fait-chaque-jour). See [Invoice automatically](/en/aide/facturation/facturer-automatiquement).
 - If the contract changes later, see [Make an amendment](/en/aide/souscriptions/faire-un-avenant).
 
@@ -142,10 +147,10 @@ Check your settings, then click **Créer le modèle de souscription** (Create th
 
 ::accordion
 :::accordion-item{label="Why don't I see the Contrat and Avenants steps?"}
-They only appear if the membership method is **Contrat** (Contract). With **Adhésion simple** (Simple membership), the form has only one step.
+They only appear if the membership method is **Contrat** (Contract). With **Adhésion simple** (Simple membership), the form has only one step. With **Adhésion sous conditions** (Membership with conditions), only the **Conditions** step is added, without Amendments.
 :::
 :::accordion-item{label="Why has my model generated no contributions?"}
-A model alone generates nothing: you need to create subscriptions. If the membership method is **Contrat** (Contract), a subscription's contributions are only created when its contract is signed by both parties.
+A model alone generates nothing: you need to create subscriptions. With **Adhésion sous conditions** (Membership with conditions), contributions are created when the contributor signs; with the **Contrat** (Contract) method, they are only created when the contract is signed by both parties.
 :::
 :::accordion-item{label="Can I change the amount in the model?"}
 No, for now the amount is entered when creating each subscription.

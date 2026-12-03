@@ -22,41 +22,43 @@ lots:
     description: Définir une fois les règles qui s'appliqueront à toutes les souscriptions qui en découlent.
     mockup: subscription-model
     features:
-      - 'Récurrence : ponctuelle ou récurrente (hebdomadaire, mensuelle, trimestrielle, annuelle)'
-      - Type de montant (fixe, flexible, libre, etc.)
-      - Facturation par facture ou par notification mail
-      - Contrat ou adhésion simple, avec modèle de contrat et d'avenant
+      - 'Récurrence : ponctuelle (à la journée ou à l''heure), mensuelle ou permanente sans échéance (cycles hebdomadaire, trimestriel et annuel à venir)'
+      - 'Montant fixé par le gérant à chaque souscription, ou dans le modèle (prix HT ou gratuit)'
+      - Facture envoyée par e-mail (simple notification par e-mail à venir)
+      - 'Adhésion par contrat, sous conditions ou simple, avec modèle de contrat et d''avenant'
+      - Reçu fiscal envoyé automatiquement une fois le don payé
     automation: Un seul modèle, appliqué automatiquement à chaque nouvelle souscription. Définissez autant de modèles différents que vous souhaitez.
   - icon: i-lucide-file-signature
     title: Souscription & invitation
-    description: Invitez vos souscripteurs à partir d'un de vos modèle selon les règles que vous avez paramètré.
+    description: Invitez vos souscripteurs à partir d'un de vos modèles, selon les règles que vous avez paramétrées.
     mockup: subscriptions
     features:
       - Souscription à partir d'un modèle de souscription
-      - Invitation en masse par import CSV
-      - Signature électronique et pièces justificatives collectées à la création
-      - Historique complet des versions et alertes avant échéance
+      - Invitation en masse par import d'un fichier Excel
+      - Signature électronique et pièces justificatives collectées à la signature
+      - Historique complet des versions
     automation: Import en masse pour intégrer de gros volumes de souscripteurs d'un coup.
   - icon: i-lucide-file-check
     title: Contractualisation
-    description: Générer le contrat qui découle d'une souscription et suivre son statut jusqu'à la signature.
+    description: Générer le contrat ou les conditions générales qui découlent d'une souscription, et suivre leur statut jusqu'à la signature.
     mockup: contracts
     features:
-      - Contrat généré à partir des information de souscription rempli par vous ou par le souscripteur
-      - 'Suivi des statuts : à signer, signé, refusé'
+      - Contrat généré à partir des informations de souscription remplies par vous ou par le souscripteur
+      - 'Conditions générales à signer en ligne, à la place du contrat : le contributeur les signe seul, sans contre-signature de votre part'
+      - 'Suivi des statuts : invitation envoyée, à signer par le contributeur, documents à valider, à contre-signer, signé'
       - Signature électronique
-      - Archivage et export du contrat signé
-    automation: Le contrat se génère lors de la souscription.
+      - Contrat signé archivé et téléchargeable en PDF
+    automation: "Le contrat est prérempli depuis le modèle dès la souscription : il ne reste qu'à le relire et l'envoyer."
   - icon: i-lucide-file-diff
     title: Avenants
-    description: Détecter les modification sur une souscription ou sur un modèle et générer un avenant sur les contrats concernés.
+    description: Détecter les modifications sur une souscription et générer l'avenant au contrat concerné.
     mockup: amendments
     features:
-      - Détection automatique des modifications (montant, ressources, durée…)
+      - Détection automatique des modifications (montant, dates, adresse de facturation…)
       - Génération de l'avenant
       - Historique de toutes les versions
       - Notification au contributeur pour signature
-    automation: "Chaque changement crée un avenant. À venir : une modification depuis un modèle de souscription générera les avenants en masse."
+    automation: "Chaque modification d'une souscription sous contrat prépare l'avenant, à relire puis envoyer en signature. À venir : une modification depuis un modèle de souscription générera les avenants en masse."
   - icon: i-lucide-shield-check
     title: Documents à valider
     description: Collecter les pièces justificatives à la signature et suivre leur validation par le gestionnaire.
@@ -65,17 +67,18 @@ lots:
       - Pièces demandées configurables par modèle de souscription
       - Collecte des pièces à la signature de la souscription
       - Validation ou rejet motivé par le gestionnaire
-    automation: Le statut de la souscription reste bloqué jusqu'à validation de toutes les pièces requises.
+    automation: Le contrat attend la validation de toutes les pièces requises avant de passer à votre contre-signature.
   - icon: i-lucide-hand-coins
     title: Contributions
     description: Gérer les contributions ponctuelles ou récurrentes.
     mockup: contributions
     features:
-      - Contribution réccurentes générées pour chaque souscription avec les bons montants proratisés
-      - Déclenchement des paiement aux échéances
+      - Contributions récurrentes générées pour chaque souscription, avec les bons montants proratisés
+      - Prélèvement SEPA déclenché automatiquement à l'échéance
       - Ajout manuel d’une contribution pour gérer tous les cas particuliers en conservant le contexte de la souscription.
       - Lancement manuel de la facturation à l’unité ou en masse
-    automation: Offre un cockpit opérationnel pour gérer l’activité financière de l’activité.
+      - Repérage et régularisation des écarts de montant après un avenant
+    automation: Un cockpit opérationnel pour gérer l'activité financière du collectif.
   - icon: i-lucide-receipt-text
     title: Facturation
     description: Générer les factures et avoirs qui découlent des souscriptions et contributions, et suivre leur statut.
@@ -84,13 +87,14 @@ lots:
       - Génération de factures depuis les contributions
       - Gestion des avoirs
       - Numérotation légale et contenu complet (TVA, mentions, IBAN…)
-      - 'Statuts : émise, payée, en retard'
+      - 'Statuts : à facturer, facturée, partiellement payée, payée'
       - Export comptable prêt pour Pennylane (comptes clients, produits et TVA, codes analytiques)
-    automation: Facturation émise et envoyée automatiquement à chaque échéance, sans intervention manuelle.
+    automation: Facture émise et envoyée automatiquement avant chaque échéance, selon le délai choisi dans le modèle.
   - icon: i-lucide-line-chart
     title: Pilotage
     description: Comprendre en un coup d'œil les ressources, les contributions et les flux du collectif.
     mockup: pilotage
+    status: in-progress
     features:
       - Tableaux de bord par ressource ou occupant
       - Vue d'ensemble des contributions et paiements
@@ -102,21 +106,24 @@ lots:
     mockup: payments
     status: in-progress
     features:
+      - Prélèvement SEPA automatique à l'échéance, sur votre compte Stripe (disponible)
+      - Mandat SEPA signé en ligne par le contributeur, sans créer de compte (disponible)
       - 'Suivi par moyen de paiement (prélèvement, virement, carte…)'
-      - Rapprochement facture / paiement
-      - Relances en cas d'impayé
+      - Rapprochement facture / paiement (à venir)
+      - Relances en cas d'impayé (à venir)
     automation: Rapprochement automatique des paiements et relances programmées en cas de retard.
   - icon: i-lucide-box
     title: Réservation des ressources
-    description: Modéliser les actifs mutualisés — espaces, équipements, créneaux — et suivre leur occupation en temps réel.
+    description: Décrire vos salles, postes et équipements, puis les faire réserver par vos occupants, à la journée ou à l'heure.
     mockup: resources
-    status: upcoming
+    status: in-progress
     features:
-      - Ressource découpée en sous-unités identifiables (places, casiers, postes…)
-      - Attribution d'une ou plusieurs sous-unités à une souscription
-      - Montant calculé automatiquement à partir du panier de ressources
-      - Suivi de l'occupation et de la vacance en temps réel
-    automation: Le montant de la souscription se recalcule automatiquement à chaque ressource ajoutée ou retirée du panier.
+      - Types de ressources et caractéristiques (étage, surface, équipements…) (disponible)
+      - Disponibilité illimitée, exclusive ou avec une capacité (disponible)
+      - Créneaux à l'heure sur les modèles ponctuels (disponible)
+      - Lien de réservation pour vos occupants, ouvert aux seules personnes autorisées (à venir)
+      - Réservations sans chevauchement sur une même ressource (à venir)
+    automation: Chaque réservation devient une souscription, avec sa ressource et son créneau, sans ressaisie.
   - icon: i-lucide-plug
     title: Connexions API
     description: Synchroniser comptabilité, paiements et facturation électronique avec vos outils existants.
@@ -124,8 +131,8 @@ lots:
     status: upcoming
     features:
       - Synchronisation directe avec les logiciels comptables (l'export Pennylane est déjà disponible)
-      - Paiements synchronisés avec les prestataires existants (Stripe…)
-      - Facturation électronique conforme aux obligations réglementaires
+      - Paiements synchronisés avec les prestataires existants (le prélèvement via Stripe est déjà disponible)
+      - Facturation électronique conforme aux obligations réglementaires, via la plateforme agréée SuperPDP (en cours d'activation)
     automation: Les écritures se synchronisent automatiquement avec vos outils existants, sans ressaisie.
   - icon: i-lucide-heart-handshake
     title: Mode association
@@ -133,10 +140,10 @@ lots:
     mockup: nonprofit-mode
     status: in-progress
     features:
-      - Génération automatique des reçus fiscaux (en cours)
+      - Génération automatique des reçus fiscaux (disponible)
       - Page de don publique personnalisable (à venir)
       - Suivi des dons et des donateurs (à venir)
-    automation: Le reçu fiscal est généré et envoyé automatiquement à chaque don reçu.
+    automation: Le reçu fiscal numéroté part automatiquement par e-mail dès qu'une contribution est entièrement payée.
   - icon: i-lucide-scale
     title: Régulation
     description: Provisionner les frais dont le montant réel n'est connu qu'après coup, et les régulariser automatiquement à réception de la facture.
@@ -148,15 +155,16 @@ lots:
       - Historique de chaque provision et de sa régularisation
     automation: Dès qu'une facture réelle est renseignée, chaque contribution provisionnée est recalculée et régularisée automatiquement.
   - icon: i-lucide-network
-    title: Gestion inter-entité
-    description: Connecter plusieurs cascades entre elles pour automatiser des processus de gestion partagés entre structures.
+    title: Fédérations et réseaux
+    description: Relier les structures d'un réseau (fédération, comités, clubs), chacune avec sa cascade, pour qu'une seule souscription alimente toutes les cotisations.
     mockup: cross-entity
     status: upcoming
     features:
-      - Une fédération pilote plusieurs cascades locales
-      - Flux de contribution partagés entre structures connectées
-      - Vue consolidée pour la structure faîtière
-    automation: Les processus partagés entre cascades connectées s'automatisent sans double saisie.
+      - Structures du réseau rattachées à la fédération, chacune gardant sa propre cascade
+      - 'Souscriptions liées : une licence crée aussi les cotisations régionale, départementale et du club'
+      - Un seul paiement pour le contributeur, réparti entre les structures
+      - Chaque structure retrouve sa part dans ses propres contributions
+    automation: Une seule souscription déclenche les cotisations de tout le réseau, sans double saisie.
   - icon: i-lucide-target
     title: Contribution adaptative
     description: Ajuster automatiquement les montants prélevés pour atteindre un objectif défini collectivement, plutôt qu'un tarif figé décidé d'avance.

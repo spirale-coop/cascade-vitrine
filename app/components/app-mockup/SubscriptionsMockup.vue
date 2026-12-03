@@ -4,12 +4,12 @@ type Row = { occupant: string, model: string, contribution: string, statut: stri
 // Row colors are purely visual and stay out of i18n — text content lives in
 // i18n/locales/{fr,en}.json under mockups.subscriptionsMockup.<scenario>.
 const ROW_COLORS: Record<FeatureScenarioKey, Row['color'][]> = {
-  'tiers-lieux': ['success', 'warning', 'success', 'neutral'],
-  cooperatives: ['success', 'warning', 'success', 'neutral'],
-  ateliers: ['success', 'warning', 'success', 'neutral'],
-  federation: ['success', 'success', 'warning', 'neutral'],
-  creche: ['success', 'success', 'warning', 'neutral'],
-  fanfare: ['success', 'success', 'warning', 'neutral']
+  'tiers-lieux': ['success', 'success', 'success', 'neutral'],
+  cooperatives: ['success', 'success', 'success', 'neutral'],
+  'immobilier-solidaire': ['success', 'success', 'success', 'neutral'],
+  federation: ['success', 'success', 'success', 'neutral'],
+  creche: ['success', 'success', 'success', 'neutral'],
+  fanfare: ['success', 'success', 'success', 'neutral']
 }
 
 const { t, tm, rt } = useI18n()

@@ -95,7 +95,7 @@ steps:
     status: available
   - icon: i-lucide-file-signature
     label: Subscription & invitation
-    automation: Guided flow, electronic signature, and bulk invitation via CSV import
+    automation: Guided flow, electronic signature, and bulk invitation via Excel import
     status: available
   - icon: i-lucide-file-check
     label: Contracting
@@ -103,7 +103,7 @@ steps:
     status: available
   - icon: i-lucide-file-diff
     label: Amendments
-    automation: Change detection and automatic contract regeneration
+    automation: Change detection and generation of the amendment to sign
     status: available
   - icon: i-lucide-shield-check
     label: Documents to review
@@ -111,24 +111,24 @@ steps:
     status: available
   - icon: i-lucide-hand-coins
     label: Contributions
-    automation: Automatically generated at each due date, special cases handled by hand
+    automation: Generated automatically in advance for each due date, special cases handled by hand
     status: available
   - icon: i-lucide-receipt-text
     label: Invoicing & accounting export
-    automation: Compliant invoice generated automatically with every payment, accounting export ready for Pennylane
+    automation: Compliant invoice generated automatically before each due date, accounting export ready for Pennylane
     status: available
   - icon: i-lucide-credit-card
     label: Payments
-    automation: Multi-method tracking of collections and outstanding balances
+    automation: Automatic SEPA direct debit through Stripe, multi-method tracking of collections and outstanding balances
     status: in-progress
   - icon: i-lucide-heart-handshake
     label: Tax receipts
     automation: Tax receipts generated automatically for your donors, tailored to nonprofit structures
-    status: in-progress
+    status: available
   - icon: i-lucide-box
     label: Resource booking
-    automation: Physical resource modeling and real-time occupancy tracking
-    status: upcoming
+    automation: Describe your rooms and equipment, then let people book them by the day or by the hour
+    status: in-progress
   - icon: i-lucide-plug
     label: API connections
     automation: Sync accounting, payments, and e-invoicing with your existing tools
@@ -138,8 +138,8 @@ steps:
     automation: True up a provisioned amount as soon as the actual cost is known, up or down, without losing the link to the original subscription
     status: upcoming
   - icon: i-lucide-network
-    label: Cross-entity management
-    automation: Connect multiple cascades together to automate shared management processes across entities
+    label: Federations and networks
+    automation: A single subscription and a single payment feed the fees of every structure in the network
     status: upcoming
   - icon: i-lucide-target
     label: Adaptive contribution

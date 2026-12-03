@@ -13,6 +13,134 @@ description: Ce document retrace les évolutions et corrections apportées à l'
 ::
 
 ::page-prose
+## 29 novembre 2026
+
+### Plusieurs réservations d'un même contributeur sur un modèle ponctuel :changelog-tag{type="feature"}
+
+Un même contributeur peut désormais avoir plusieurs souscriptions à un modèle ponctuel : deux événements dans le mois, deux réservations de salle à des dates différentes. Créez-les une à une ou par invitation en masse, où la même adresse peut figurer sur plusieurs lignes. Sur un modèle récurrent ou permanent, un contributeur déjà souscrit reste refusé, comme avant.
+
+## 28 novembre 2026
+
+### Facturation automatique : pas de factures du passé à l'activation :changelog-tag{type="fix"}
+
+Activer « Facturer automatiquement … jours avant » sur un modèle existant ne facture plus d'un coup toutes ses anciennes contributions : seules celles datées à partir du jour de l'activation sont facturées automatiquement. Les plus anciennes restent à facturer à la main, comme avant.
+
+## 27 novembre 2026
+
+### Reçus fiscaux pour les dons :changelog-tag{type="feature"}
+
+Cascade émet désormais les reçus fiscaux de vos donateurs. Indiquez dans les réglages de la cascade que votre organisation peut en délivrer et saisissez son objet statutaire, puis choisissez « Reçu fiscal » sur vos modèles de souscription à 0 % de TVA. Dès qu'une contribution est entièrement payée, le reçu numéroté part par e-mail au donateur avec son PDF, et vous le retrouvez dans la liste des contributions. Réservé aux organisations établies en France.
+
+### Ressources : décrivez vos salles et vos équipements :changelog-tag{type="feature"}
+
+Premier pas vers la réservation de salles : la nouvelle entrée « Ressources » du menu vous permet de décrire vos types de ressources (salles de réunion, postes de coworking…) et leurs caractéristiques (étage, surface, équipements…). Pour chaque type, choisissez sa disponibilité : illimitée, exclusive ou avec une capacité (une salle de 12 places, une autre de 40). Types et ressources s'archivent et se restaurent à tout moment.
+
+### Créneaux à l'heure sur les modèles ponctuels :changelog-tag{type="feature"}
+
+Un modèle ponctuel peut désormais se réserver « À l'heure » plutôt qu'à la journée : vous saisissez une date et une heure de début et de fin, sur un ou plusieurs jours. Le créneau apparaît avec ses heures dans la liste des souscriptions, sur le contrat et sur la facture.
+
+### Montant fixé dans le modèle de souscription :changelog-tag{type="feature"}
+
+Un modèle de souscription peut maintenant porter son propre prix : choisissez « Fixé dans le modèle » et indiquez un prix HT, ou activez « Gratuit ». Chaque nouvelle souscription reçoit ce prix, qu'elle soit créée par vous, par le contributeur ou par invitation en masse. Changer le prix du modèle ne vaut que pour les nouvelles souscriptions.
+
+### Forme juridique, capital et registre sur vos factures :changelog-tag{type="feature"}
+
+Vos factures portent désormais les mentions légales liées à votre forme juridique : la forme (SAS, association, ASBL…), le capital social, la ville du greffe (RCS) ou le tribunal de l'entreprise (RPM), et « En liquidation » le cas échéant. Renseignez-les dans la nouvelle section « Identité légale » des réglages de la cascade : Cascade ne demande que les mentions qui concernent votre pays et votre forme. Si votre organisation est déjà inscrite, elles vous seront demandées à la prochaine modification de vos réglages.
+
+### Montant de TVA et communication structurée belge sur les factures :changelog-tag{type="feature"}
+
+Chaque facture et chaque avoir indique désormais le montant de la TVA en euros, à côté de son taux, et un avoir rappelle la date de la facture qu'il corrige. Pour les organisations belges, une facture payable par virement demande une communication structurée (+++123/4567/89002+++), pour rapprocher plus facilement les paiements reçus.
+
+### Confirmation du mandat SEPA par e-mail :changelog-tag{type="feature"}
+
+Dès qu'un contributeur a signé son mandat de prélèvement SEPA, il reçoit un e-mail de confirmation avec le nom de votre organisation, votre identifiant créancier, la référence du mandat, les 4 derniers chiffres de son IBAN et la date de signature. Il garde ainsi une trace écrite de son mandat avant le premier prélèvement.
+
+### Le contrat présenté comme sur le PDF pendant sa rédaction :changelog-tag{type="improvement"}
+
+Quand vous rédigez un contrat, un avenant ou un modèle de contrat, votre texte est maintenant posé sur une feuille, avec au-dessus le bloc des parties (logo, représentant, SIRET, adresse) et en dessous les signatures, comme sur le PDF. Vous voyez ce que Cascade ajoute de lui-même et ce qu'il est inutile de répéter.
+
+### Une souscription reste active jusqu'au soir de son dernier jour :changelog-tag{type="fix"}
+
+Une souscription passait « Terminée » dès le matin de son dernier jour, alors que ce jour est compris. Elle reste désormais active jusqu'au soir, et modifiable ce jour-là.
+
+## 25 novembre 2026
+
+### Date du prélèvement annoncée dans l'e-mail de facture :changelog-tag{type="improvement"}
+
+Pour une facture réglée par prélèvement SEPA, l'e-mail qui l'accompagne annonce désormais la date du prélèvement et la référence du mandat : le contributeur sait quand son compte sera débité sans avoir à ouvrir le PDF.
+
+## 24 novembre 2026
+
+### Une page claire quand le contrat à signer a été annulé :changelog-tag{type="improvement"}
+
+Si une souscription est annulée après l'envoi du contrat ou de l'avenant, le lien de signature n'affiche plus une erreur « introuvable » : le contributeur voit que le document a été annulé et qu'il n'a rien à faire.
+
+## 20 novembre 2026
+
+### Prélèvement calé sur l'échéance de la facture :changelog-tag{type="feature"}
+
+Le délai de prélèvement se règle maintenant par rapport à l'échéance de la facture : « Prélever … jours après l'échéance de la facture », un nombre négatif prélevant avant. Avec des conditions « 30 jours fin de mois », vos contributeurs ne sont plus prélevés avant la date annoncée sur leur facture. Le prélèvement fonctionne aussi avec la facturation manuelle, et un exemple de dates s'affiche sous le champ.
+
+### Factures en prélèvement : mention du prélèvement et repli sur le virement :changelog-tag{type="feature"}
+
+Une facture réglée par prélèvement indique désormais le montant et la date du prélèvement, les 4 derniers chiffres du compte, la référence du mandat et votre identifiant créancier, comme l'exige la réglementation. Si le contributeur n'a pas encore de mandat au moment de la facturation, la contribution passe en virement plutôt que de n'être jamais prélevée, et un avertissement le signale dans la liste des contributions.
+
+## 19 novembre 2026
+
+### Export comptable des ventes vers Pennylane :changelog-tag{type="feature"}
+
+Plus besoin de ressaisir vos ventes dans Pennylane chaque mois : Cascade génère le fichier d'import à partir de vos factures. Renseignez une fois vos comptes comptables et vos codes analytiques dans les réglages, choisissez un compte et un code budget sur vos modèles de souscription, puis téléchargez l'export depuis le nouvel écran « Exports ». Avant le téléchargement, Cascade signale les informations manquantes avec un lien pour les corriger : vous importez toujours un fichier complet.
+
+### Prélèvement SEPA : le contributeur donne son IBAN en ligne :changelog-tag{type="feature"}
+
+Pour une souscription réglée par prélèvement, l'e-mail de signature du contrat contient désormais un bouton « Renseigner mon IBAN ». Le contributeur enregistre son mandat SEPA sur une page sécurisée, sans créer de compte, et un seul mandat sert pour toutes ses souscriptions auprès de votre organisation.
+
+### Prélèvement automatique des contributions :changelog-tag{type="feature"}
+
+Plus besoin de courir après les virements : chaque matin, Cascade prélève les contributions arrivées à échéance sur le compte du contributeur, au profit de votre compte Stripe. Le paiement passe tout seul à « Payé » ou « Échoué », et un prélèvement n'est jamais débité deux fois. En cas d'échec, rien n'est reprélevé automatiquement : vous gardez la main.
+
+### Adhésion sous conditions :changelog-tag{type="feature"}
+
+Un nouveau mode d'adhésion, entre le contrat et l'adhésion simple : le contributeur lit et signe vos conditions, et son adhésion est effective aussitôt, sans contre-signature de votre côté. Vous rédigez les conditions comme un contrat, avec les mêmes variables entre crochets.
+
+### Facture électronique : envoi et suivi :changelog-tag{type="feature"}
+
+Une fois votre organisation connectée à SuperPDP, chaque nouvelle facture lui est transmise automatiquement, en plus de l'e-mail avec le PDF. Une pastille à côté du numéro de facture indique où elle en est (émise, reçue, mise à disposition…), et une facture restée non transmise peut être renvoyée en un clic.
+
+### Contributions : la période de prestation à la place de la date :changelog-tag{type="improvement"}
+
+La colonne « Date » de la liste des contributions devient « Période de prestation » : vous voyez d'un coup d'œil la période facturée (« Octobre 2026 », « Semaine du 16 novembre 2026 »), avec les dates exactes quand elle n'est pas complète.
+
+### Annuler une souscription en adhésion simple :changelog-tag{type="fix"}
+
+Vous pouvez désormais annuler une souscription en adhésion simple même si ses contributions sont déjà créées : celles encore en attente sont supprimées avec elle. Une contribution déjà facturée ou payée empêche l'annulation, pour préserver votre historique comptable.
+
+### Facturation en masse : les informations manquantes sont signalées :changelog-tag{type="fix"}
+
+Plus de factures qui ne partent jamais : une contribution à laquelle il manque une information pour être facturée ne peut plus être cochée, et une icône vous indique quoi compléter.
+
+## 16 novembre 2026
+
+### Facture électronique : connexion à SuperPDP :changelog-tag{type="feature"}
+
+Votre organisation peut autoriser Cascade à émettre ses factures en son nom auprès de SuperPDP, la plateforme agréée retenue. Cascade prend en charge l'abonnement : vous n'avez rien à souscrire. Un bloc « Facture électronique » dans les réglages de la Cascade lance la connexion et indique où elle en est. La connexion vaut pour toutes les Cascades de l'organisation. Une fois l'entreprise vérifiée par SuperPDP, Cascade contrôle qu'il s'agit bien de la vôtre (même SIREN ou numéro BCE), puis suit l'état de la connexion toutes les heures.
+
+## 8 novembre 2026
+
+### Contributions : rechercher par contributeur ou par modèle :changelog-tag{type="fix"}
+
+Dans la liste des contributions, vous pouvez désormais chercher tout ou partie du nom d'un contributeur ou d'un modèle de souscription. Quand une recherche ou un filtre ne donne rien, toutes les listes de l'application affichent maintenant « Aucun résultat » au lieu du bouton de création.
+
+## 4 novembre 2026
+
+### Modèles de souscription : désactiver le prorata :changelog-tag{type="feature"}
+
+Une souscription qui commence ou se termine en cours de période voit sa première et sa dernière contribution calculées au prorata des jours. Certaines coopératives veulent au contraire que toute période entamée soit due en entier. Une case « Prorata » apparaît donc dans l'étape « Récurrence » des modèles récurrents. Décochée, elle rend chaque période due au montant plein, y compris celles d'un avenant. Elle est cochée par défaut : les modèles existants gardent le prorata, et changer l'option ne modifie aucune contribution déjà créée.
+
+### E-mail d'avoir :changelog-tag{type="fix"}
+
+Un avoir était envoyé avec l'e-mail d'une facture, qui contenait une phrase de règlement incomplète (« attend votre règlement pour le . »). Le contributeur reçoit désormais un e-mail « Nouvel avoir », qui joint l'avoir et précise qu'aucun règlement n'est attendu. L'e-mail des factures ne change pas.
+
 ## 24 octobre 2026
 
 ### Connexion du compte Stripe :changelog-tag{type="feature"}

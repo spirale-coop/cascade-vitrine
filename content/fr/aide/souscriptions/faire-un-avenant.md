@@ -85,7 +85,7 @@ Retourne dans **Souscriptions** et ouvre le contributeur : l'avenant est une nou
 
 - Un avenant est créé uniquement si le contributeur a déjà signé. Dès qu'il a signé, une modification crée une nouvelle version, même si le signataire n'a pas encore contresigné.
 - Les contributions déjà facturées ne sont jamais modifiées ni supprimées : seules les contributions automatiques non facturées sont remplacées. Les contributions créées à la main sont conservées.
-- Le lien reçu par le contributeur expire 10 jours après la prise d'effet de l'avenant. Choisis donc une date d'effet récente : avec une date plus ancienne, le lien peut être périmé dès l'envoi. Le lien du signataire n'expire pas.
+- Le lien reçu par le contributeur est valable 10 jours à partir de l'envoi quand la prise d'effet de l'avenant est déjà passée, et jusqu'à 10 jours après la prise d'effet quand elle est à venir : un avenant à effet rétroactif laisse donc toujours 10 jours pour signer. Le lien du signataire n'expire pas.
 - Les informations du contributeur (nom, e-mail, raison sociale, adresse…) sont enregistrées directement : elles ne sont pas versionnées et n'apparaissent pas dans les éléments modifiés.
 - Une fois l'avenant envoyé, son texte est figé : modifier ensuite la souscription ne le réécrit pas. Pour repartir de zéro tant qu'il n'est pas signé des deux côtés, clique sur **Annuler** (sur la ligne de l'avenant dans l'**Historique**, ou en haut de la page) : l'avenant est supprimé. Une fois signé, il ne peut plus être annulé. Voir [Annuler une souscription](/aide/souscriptions/annuler-une-souscription).
 - Si tu quittes la page de l'avenant sans l'envoyer, la nouvelle version existe déjà : ouvre le contributeur et clique sur **Créer l'avenant** dans l'**Historique**.

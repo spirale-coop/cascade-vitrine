@@ -2,7 +2,7 @@
 title: "Facturer automatiquement"
 module: "Facturation"
 moduleSlug: facturation
-order: 2
+order: 3
 actors: ["Gérant"]
 enBref: "Quand le modèle a un délai de facturation, Cascade émet et envoie la facture de chaque contribution toute seule, le matin de son jour de facturation. Tu la retrouves dans la liste des contributions, au statut Facturée."
 where: "Contributions › (la contribution) › N° facture"
@@ -17,7 +17,7 @@ videoStatus: none
 
 - Le modèle de souscription doit avoir le mode d'envoi **Facture** et un nombre de jours dans **Facturer automatiquement … jours avant la date de contribution**. Le réglage lui-même s'explique dans [Configurer la facturation automatique](/aide/modeles-de-souscription/configurer-la-facturation-automatique) ; cette fiche décrit ce qui se passe ensuite.
 - Les informations de facturation de ton organisation doivent être complètes (adresse, SIRET, IBAN). Voir [Modifier les réglages de la cascade (identité juridique, IBAN, TVA, adresse, logo, préfixe)](/aide/cascade-et-organisation/modifier-les-reglages-de-la-cascade).
-- Le contributeur doit avoir une adresse de facturation et une adresse e-mail de contact. Voir [Créer une souscription (inviter un contributeur)](/aide/souscriptions/creer-une-souscription).
+- Le contributeur doit avoir une adresse de facturation, une adresse e-mail de contact et, sauf s'il est un particulier ou une structure sans numéro d'entreprise, un SIRET (ou N° BCE). Voir [Créer une souscription (inviter un contributeur)](/aide/souscriptions/creer-une-souscription).
 
 ## Étapes
 
@@ -57,7 +57,7 @@ Dans **Contributions**, la contribution passe de **À facturer** à **Facturée*
 - Si tu actives la facturation automatique sur un modèle qui a déjà des contributions **À facturer** dont le jour de facturation est passé, toutes sont facturées et envoyées au passage suivant, même les plus anciennes.
 - Les avoirs ne sont jamais facturés automatiquement : facture-les depuis la liste (voir [Facturer des contributions (une ou plusieurs à la fois)](/aide/facturation/facturer-des-contributions)).
 - Une contribution déjà payée avant sa facturation est quand même facturée.
-- Une contribution n'est pas facturée s'il manque l'adresse de facturation ou le SIRET de ton organisation, l'adresse de facturation du contributeur ou le type d'opération du modèle. Elle reste **À facturer**, sans message : elle partira au premier passage qui suit la correction.
+- Une contribution n'est pas facturée s'il manque l'adresse de facturation ou le SIRET de ton organisation, l'adresse de facturation du contributeur, son SIRET (ou N° BCE) ou le type d'opération du modèle. Le SIRET du contributeur n'est pas exigé s'il est déclaré comme **Un particulier, ou une structure sans numéro d'entreprise** (voir **Qui est facturé ?** dans la fiche Créer une souscription). Un contributeur qui n'a pas encore répondu à cette question est considéré comme non déclaré : il n'est pas facturé automatiquement. Elle reste **À facturer**, sans message : elle partira au premier passage qui suit la correction.
 - Une facture émise n'est jamais modifiée. Il n'y a pas de bouton pour lancer le passage à la main.
 
 ## Questions fréquentes

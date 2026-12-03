@@ -13,6 +13,134 @@ description: This document tracks the improvements and fixes made to the applica
 ::
 
 ::page-prose
+## 29 November 2026
+
+### Several bookings by the same contributor on a one-off model :changelog-tag{type="feature"}
+
+The same contributor can now have several subscriptions to a one-off model: two events in the month, two room bookings on different dates. Create them one by one or through bulk invitation, where the same address can appear on several rows. On a recurring or permanent model, a contributor who is already subscribed is still refused, as before.
+
+## 28 November 2026
+
+### Automatic invoicing: no past invoices on activation :changelog-tag{type="fix"}
+
+Turning on "Invoice automatically … days before" on an existing model no longer invoices all its past contributions at once: only those dated from the day of activation onwards are invoiced automatically. Older ones are still invoiced by hand, as before.
+
+## 27 November 2026
+
+### Tax receipts for donations :changelog-tag{type="feature"}
+
+Cascade now issues tax receipts to your donors. State in the cascade settings that your organization can issue them and enter its statutory purpose, then choose "Tax receipt" on your subscription models at 0% VAT. As soon as a contribution is fully paid, the numbered receipt is e-mailed to the donor with its PDF, and you find it in the contributions list. Available to organizations based in France.
+
+### Resources: describe your rooms and equipment :changelog-tag{type="feature"}
+
+A first step towards room booking: the new "Resources" menu entry lets you describe your resource types (meeting rooms, coworking desks…) and their characteristics (floor, surface area, equipment…). For each type, choose its availability: unlimited, exclusive or with a capacity (one room for 12 people, another for 40). Types and resources can be archived and restored at any time.
+
+### Hourly slots on one-off models :changelog-tag{type="feature"}
+
+A one-off model can now be booked "By the hour" instead of by the day: you enter a start and end date and time, over one or several days. The slot shows with its times in the subscriptions list, on the contract and on the invoice.
+
+### Price set in the subscription model :changelog-tag{type="feature"}
+
+A subscription model can now carry its own price: choose "Set in the model" and enter a price excluding VAT, or turn on "Free". Every new subscription gets this price, whether it is created by you, by the contributor or through bulk invitation. Changing the model's price only applies to new subscriptions.
+
+### Legal form, share capital and register on your invoices :changelog-tag{type="feature"}
+
+Your invoices now carry the legal mentions tied to your legal form: the form (SAS, association, ASBL…), the share capital, the registry city (RCS) or the enterprise court (RPM), and "In liquidation" where relevant. Fill them in from the new "Legal identity" section of the cascade settings: Cascade only asks for the mentions that apply to your country and form. If your organization is already registered, you will be asked for them the next time you edit your settings.
+
+### VAT amount and Belgian structured communication on invoices :changelog-tag{type="feature"}
+
+Every invoice and credit note now shows the VAT amount in euros next to its rate, and a credit note recalls the date of the invoice it corrects. For Belgian organizations, an invoice paid by bank transfer asks for a structured communication (+++123/4567/89002+++), making incoming payments easier to match.
+
+### SEPA mandate confirmation by e-mail :changelog-tag{type="feature"}
+
+As soon as a contributor has signed their SEPA direct debit mandate, they receive a confirmation e-mail with your organization's name, your creditor identifier, the mandate reference, the last 4 digits of their IBAN and the signature date. They keep a written record of their mandate before the first debit.
+
+### The contract shown as on the PDF while you write it :changelog-tag{type="improvement"}
+
+When you write a contract, an amendment or a contract template, your text now sits on a sheet, with the parties block above it (logo, representative, SIRET, address) and the signatures below, as on the PDF. You see what Cascade adds by itself and what there is no need to repeat.
+
+### A subscription stays active until the end of its last day :changelog-tag{type="fix"}
+
+A subscription switched to "Ended" on the morning of its last day, although that day is included. It now stays active until the evening, and can still be edited that day.
+
+## 25 November 2026
+
+### Debit date announced in the invoice e-mail :changelog-tag{type="improvement"}
+
+For an invoice paid by SEPA direct debit, the accompanying e-mail now announces the debit date and the mandate reference: the contributor knows when their account will be debited without opening the PDF.
+
+## 24 November 2026
+
+### A clear page when the contract to sign was cancelled :changelog-tag{type="improvement"}
+
+If a subscription is cancelled after the contract or amendment was sent, the signature link no longer shows a "not found" error: the contributor sees that the document was cancelled and that there is nothing for them to do.
+
+## 20 November 2026
+
+### Direct debit aligned with the invoice due date :changelog-tag{type="feature"}
+
+The direct debit delay is now set relative to the invoice due date: "Debit … days after the invoice due date", a negative number debiting before it. With "30 days end of month" terms, your contributors are no longer debited before the date stated on their invoice. Direct debit also works with manual invoicing, and an example of the dates shows under the field.
+
+### Direct debit invoices: debit notice and fallback to bank transfer :changelog-tag{type="feature"}
+
+An invoice paid by direct debit now states the debit amount and date, the last 4 digits of the account, the mandate reference and your creditor identifier, as regulations require. If the contributor has no mandate yet at invoicing time, the contribution switches to bank transfer rather than never being debited, and a warning flags it in the contributions list.
+
+## 19 November 2026
+
+### Sales accounting export to Pennylane :changelog-tag{type="feature"}
+
+No more re-entering your sales in Pennylane every month: Cascade generates the import file from your invoices. Fill in your accounting accounts and analytic codes once in the settings, choose an account and a budget code on your subscription models, then download the export from the new "Exports" screen. Before the download, Cascade flags any missing information with a link to fix it: you always import a complete file.
+
+### SEPA direct debit: contributors give their IBAN online :changelog-tag{type="feature"}
+
+For a subscription paid by direct debit, the contract signature e-mail now includes an "Enter my IBAN" button. The contributor records their SEPA mandate on a secure page, without creating an account, and a single mandate covers all their subscriptions with your organization.
+
+### Automatic direct debit of contributions :changelog-tag{type="feature"}
+
+No more chasing bank transfers: every morning, Cascade debits the contributions that are due from the contributor's account, into your Stripe account. The payment switches to "Paid" or "Failed" by itself, and a debit is never taken twice. If a debit fails, nothing is retried automatically: you stay in control.
+
+### Membership with terms :changelog-tag{type="feature"}
+
+A new membership mode, between the contract and simple membership: the contributor reads and signs your terms, and their membership takes effect straight away, with no countersignature on your side. You write the terms like a contract, with the same bracketed variables.
+
+### E-invoicing: sending and tracking :changelog-tag{type="feature"}
+
+Once your organization is connected to SuperPDP, each new invoice is sent to it automatically, on top of the e-mail with the PDF. A badge next to the invoice number shows where it stands (issued, received, made available…), and an invoice that was not transmitted can be resent in one click.
+
+### Contributions: the service period instead of the date :changelog-tag{type="improvement"}
+
+The "Date" column of the contributions list becomes "Service period": you see at a glance the period invoiced ("October 2026", "Week of 16 November 2026"), with the exact dates when it is not complete.
+
+### Cancelling a simple-membership subscription :changelog-tag{type="fix"}
+
+You can now cancel a simple-membership subscription even if its contributions have already been created: those still pending are deleted with it. A contribution that has already been invoiced or paid prevents cancellation, to preserve your accounting history.
+
+### Bulk invoicing: missing information is flagged :changelog-tag{type="fix"}
+
+No more invoices that never go out: a contribution missing information needed for invoicing can no longer be ticked, and an icon tells you what to complete.
+
+## 16 November 2026
+
+### E-invoicing: connecting to SuperPDP :changelog-tag{type="feature"}
+
+Your organization can authorize Cascade to issue its invoices on its behalf through SuperPDP, the approved platform we chose. Cascade covers the subscription: you have nothing to sign up for. An "E-invoicing" block in the Cascade settings starts the connection and shows where it stands. The connection applies to all of the organization's Cascades. Once SuperPDP has verified the company, Cascade checks that it is indeed yours (same SIREN or BCE number), then checks the connection status every hour.
+
+## 8 November 2026
+
+### Contributions: search by contributor or by model :changelog-tag{type="fix"}
+
+In the contributions list, you can now search for all or part of a contributor's or subscription model's name. When a search or filter returns nothing, every list in the application now shows "No results" instead of the create button.
+
+## 4 November 2026
+
+### Subscription models: turning off proration :changelog-tag{type="feature"}
+
+When a subscription starts or ends mid-period, its first and last contributions are prorated by the day. Some cooperatives want any started period to be due in full instead. A "Prorata" checkbox is therefore added to the "Recurrence" step of recurring models. Unticked, it makes each period due at the full amount, including those of an amendment. It is ticked by default: existing models keep proration, and changing the option does not alter any contribution already created.
+
+### Credit note e-mail :changelog-tag{type="fix"}
+
+A credit note was sent with an invoice e-mail, which contained an incomplete payment sentence ("awaits your payment by ."). The contributor now receives a "New credit note" e-mail, which attaches the credit note and states that no payment is expected. The invoice e-mail is unchanged.
+
 ## 24 October 2026
 
 ### Connecting your Stripe account :changelog-tag{type="feature"}

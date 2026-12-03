@@ -37,6 +37,10 @@ These two fields are specific to your Cascade: they do not affect the organizati
 
 ![The Nom (Name) and Préfixe (Prefix) fields of the Votre cascade (Your Cascade) section](/aide/modifier-les-reglages-de-la-cascade/reglages-cascade-02-nom-et-prefixe.png)
 
+#### Cascade accounting
+
+The collapsible section **Comptabilité de la cascade** (Cascade accounting), under the name and prefix, lets you choose a project code among the analytical categories with the **Projet** (Project) role already saved. This choice is offered after a first save.
+
 ### 3. Update the organization
 
 In the **Organisation** (Organization) section:
@@ -71,6 +75,18 @@ If a value is refused, a message is displayed under the field (for example **Le 
 
 ![A refused IBAN: the message under the field and the Corrigez les erreurs du formulaire avant de continuer (Fix the form errors before continuing) notification](/aide/modifier-les-reglages-de-la-cascade/reglages-cascade-06-iban-refuse.png)
 
+#### Organization accounting
+
+Under the billing information, the collapsible section **Comptabilité de l'organisation** (Organization accounting) groups the settings shared by all the Cascades:
+
+- the **Code journal des ventes** (Sales journal code), with **VT** by default;
+- the accounting accounts: product or VAT type, number, label and, for a VAT account, rate;
+- the analytical categories: **Projet** (Project) or **Budget** role, name and code.
+
+Two accounts cannot have the same number, nor two VAT accounts the same rate. Two categories with the same role cannot have the same code. An item used in a model, a contribution or as a project code cannot be deleted; an account in use cannot change type.
+
+**Watch out:** the lists are saved as they are displayed. If a colleague adds an account while you are editing the form, your save may delete their addition without warning. Coordinate your changes.
+
 ### 6. Save
 
 Click **Enregistrer** (Save), at the bottom of the form. You land on the **Tableau de bord** (Dashboard), where a **Modifié(e)** (Modified) notification confirms the save: you do not stay on the form.
@@ -85,7 +101,8 @@ Click **Enregistrer** (Save), at the bottom of the form. You land on the **Table
 - **Invoices**: an invoice that has already been issued keeps the original company name, address, SIRET (or N°BCE), VAT number and IBAN. Invoices created afterwards use the new values, including for an older contribution that had not been invoiced yet. See [Invoice contributions (one or several at a time)](/en/aide/facturation/facturer-des-contributions) and [Invoice automatically](/en/aide/facturation/facturer-automatiquement).
 - **Numbers**: changing the prefix renumbers nothing. Contracts and invoices that are already numbered keep their number; only the next ones take the new prefix.
 - **Stripe account**: it is found below the form, in the **Compte Stripe** (Stripe account) block, with its status (for example **Non connecté** (Not connected)) and the **Connecter Stripe** (Connect Stripe) button. It is tied to the organization, so shared by all its Cascades. Stripe needs the country of the billing address: save the address before connecting it. See [Connect the organization's Stripe account](/en/aide/paiements/connecter-le-compte-stripe).
-- No email is sent and nothing is triggered automatically.
+- **E-invoicing**: under the Stripe account block, the Facture électronique (E-invoice) block shows the status of the organization's connection to SuperPDP: missing information, not connected, under verification, rejected, operational or disconnected. This connection is shared by all the organization's Cascades. In production, the block is hidden as long as the organization is not connected. To connect SuperPDP, the billing address and the SIRET (or N°BCE) must be saved first. **Connecter SuperPDP** (Connect SuperPDP) takes you to this third party to identify yourself and give your consent; when you come back, a message confirms the connection once the company is verified. If the organization changes to the **Déconnecté** (Disconnected) status, you can use **Reconnecter** (Reconnect).
+- No email is sent when saving.
 
 ![The Compte Stripe (Stripe account) block below the form](/aide/modifier-les-reglages-de-la-cascade/reglages-cascade-09-stripe.png)
 
@@ -95,6 +112,7 @@ Click **Enregistrer** (Save), at the bottom of the form. You land on the **Table
 - The name and the prefix must be unique within the organization. Otherwise: « Le nom doit être unique pour cette organisation. » (The name must be unique for this organization.) or « Le préfixe doit être unique pour cette organisation. » (The prefix must be unique for this organization.). Two different organizations can have the same name or the same prefix.
 - The SIRET (or N°BCE) is saved without spaces or dots, the IBAN without spaces and in capitals: the screen redisplays them grouped for readability.
 - The VAT number is optional and is not checked when saving.
+- Changing the organization's SIRET (or N°BCE) disconnects it from SuperPDP: you then need to reconnect it.
 - From this screen, you can neither delete a Cascade nor link it to another organization. The country choice only offers France and Belgium for now.
 - Here, the SIRET (or N°BCE), the IBAN and the address are required and verified; the administration panel is less strict.
 
