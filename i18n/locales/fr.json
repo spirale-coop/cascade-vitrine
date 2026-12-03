@@ -121,6 +121,7 @@
           { "label": "Récurrence", "value": "Récurrent — mensuel" },
           { "label": "Montant de contribution", "value": "Fixé par le gérant" },
           { "label": "Mode d'envoi", "value": "Facture — automatique, 5 jours avant" },
+          { "label": "Moyen de paiement", "value": "Prélèvement SEPA" },
           { "label": "Mode d'adhésion", "value": "Contrat" }
         ]
       },
@@ -131,6 +132,7 @@
           { "label": "Récurrence", "value": "Permanent (sans échéance)" },
           { "label": "Montant de contribution", "value": "Fixé dans le modèle — 50 €" },
           { "label": "Mode d'envoi", "value": "Facture — émise à la main" },
+          { "label": "Moyen de paiement", "value": "Virement SEPA" },
           { "label": "Mode d'adhésion", "value": "Adhésion sous conditions" }
         ]
       },
@@ -151,6 +153,10 @@
             "value": "Facture — automatique, 10 jours avant"
           },
           {
+            "label": "Moyen de paiement",
+            "value": "Prélèvement SEPA"
+          },
+          {
             "label": "Mode d'adhésion",
             "value": "Contrat"
           }
@@ -163,6 +169,7 @@
           { "label": "Récurrence", "value": "Ponctuel" },
           { "label": "Montant de contribution", "value": "Fixé par le gérant" },
           { "label": "Mode d'envoi", "value": "Facture — émise à la main" },
+          { "label": "Moyen de paiement", "value": "Virement SEPA" },
           { "label": "Mode d'adhésion", "value": "Contrat" }
         ]
       },
@@ -173,6 +180,7 @@
           { "label": "Récurrence", "value": "Récurrent — mensuel" },
           { "label": "Montant de contribution", "value": "Fixé par le gérant" },
           { "label": "Mode d'envoi", "value": "Facture — automatique, 7 jours avant" },
+          { "label": "Moyen de paiement", "value": "Prélèvement SEPA" },
           { "label": "Mode d'adhésion", "value": "Contrat" }
         ]
       },
@@ -183,6 +191,7 @@
           { "label": "Récurrence", "value": "Ponctuel" },
           { "label": "Montant de contribution", "value": "Fixé dans le modèle — 90 €" },
           { "label": "Mode d'envoi", "value": "Facture — automatique, 15 jours avant" },
+          { "label": "Moyen de paiement", "value": "Chèque" },
           { "label": "Mode d'adhésion", "value": "Adhésion simple" }
         ]
       }

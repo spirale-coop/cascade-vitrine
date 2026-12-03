@@ -121,6 +121,7 @@
           { "label": "Recurrence", "value": "Recurring — monthly" },
           { "label": "Contribution amount", "value": "Set by the manager" },
           { "label": "Sending method", "value": "Invoice — automatic, 5 days before" },
+          { "label": "Payment method", "value": "SEPA direct debit" },
           { "label": "Membership mode", "value": "Contract" }
         ]
       },
@@ -131,6 +132,7 @@
           { "label": "Recurrence", "value": "Permanent (no end date)" },
           { "label": "Contribution amount", "value": "Set in the model — €50" },
           { "label": "Sending method", "value": "Invoice — issued by hand" },
+          { "label": "Payment method", "value": "SEPA bank transfer" },
           { "label": "Membership mode", "value": "Membership by agreeing to terms" }
         ]
       },
@@ -151,6 +153,10 @@
             "value": "Invoice — automatic, 10 days before"
           },
           {
+            "label": "Payment method",
+            "value": "SEPA direct debit"
+          },
+          {
             "label": "Membership mode",
             "value": "Contract"
           }
@@ -163,6 +169,7 @@
           { "label": "Recurrence", "value": "One-time" },
           { "label": "Contribution amount", "value": "Set by the manager" },
           { "label": "Sending method", "value": "Invoice — issued by hand" },
+          { "label": "Payment method", "value": "SEPA bank transfer" },
           { "label": "Membership mode", "value": "Contract" }
         ]
       },
@@ -173,6 +180,7 @@
           { "label": "Recurrence", "value": "Recurring — monthly" },
           { "label": "Contribution amount", "value": "Set by the manager" },
           { "label": "Sending method", "value": "Invoice — automatic, 7 days before" },
+          { "label": "Payment method", "value": "SEPA direct debit" },
           { "label": "Membership mode", "value": "Contract" }
         ]
       },
@@ -183,6 +191,7 @@
           { "label": "Recurrence", "value": "One-time" },
           { "label": "Contribution amount", "value": "Set in the model — €90" },
           { "label": "Sending method", "value": "Invoice — automatic, 15 days before" },
+          { "label": "Payment method", "value": "Cheque" },
           { "label": "Membership mode", "value": "Simple membership" }
         ]
       }
