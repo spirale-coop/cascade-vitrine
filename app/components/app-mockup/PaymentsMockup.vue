@@ -14,10 +14,10 @@ const ROW_VISUALS: Record<FeatureScenarioKey, Pick<Row, 'color' | 'icon'>[]> = {
     { color: 'success', icon: 'i-lucide-landmark' },
     { color: 'warning', icon: 'i-lucide-banknote' }
   ],
-  ateliers: [
-    { color: 'success', icon: 'i-lucide-credit-card' },
+  'immobilier-solidaire': [
+    { color: 'success', icon: 'i-lucide-arrow-left-right' },
     { color: 'success', icon: 'i-lucide-landmark' },
-    { color: 'warning', icon: 'i-lucide-banknote' }
+    { color: 'warning', icon: 'i-lucide-arrow-left-right' }
   ],
   federation: [
     { color: 'success', icon: 'i-lucide-arrow-left-right' },

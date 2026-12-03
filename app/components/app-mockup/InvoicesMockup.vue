@@ -6,7 +6,7 @@ type Row = { label: string, org: string, amount: string, status: string, color: 
 const ROW_COLORS: Record<FeatureScenarioKey, Row['color'][]> = {
   'tiers-lieux': ['success', 'primary', 'success', 'info'],
   cooperatives: ['success', 'primary', 'success', 'info'],
-  ateliers: ['success', 'primary', 'success', 'info'],
+  'immobilier-solidaire': ['success', 'primary', 'success', 'info'],
   federation: ['success', 'primary', 'success', 'info'],
   creche: ['success', 'primary', 'success', 'info'],
   fanfare: ['success', 'primary', 'success', 'info']

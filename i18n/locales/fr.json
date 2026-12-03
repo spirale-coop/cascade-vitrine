@@ -30,7 +30,7 @@
     "scenarios": {
       "tiers-lieux": "Occupation temporaire",
       "cooperatives": "Coopérative",
-      "ateliers": "Atelier partagé",
+      "immobilier-solidaire": "Immobilier solidaire",
       "federation": "Fédération",
       "creche": "Crèche parentale",
       "fanfare": "Fanfare"
@@ -67,12 +67,24 @@
           { "label": "Factures en attente", "value": "3" }
         ]
       },
-      "ateliers": {
+      "immobilier-solidaire": {
         "stats": [
-          { "label": "Membres actifs", "value": "27" },
-          { "label": "Taux d’usage des établis", "value": "81 %" },
-          { "label": "Contributions / mois", "value": "860 €" },
-          { "label": "Factures en attente", "value": "1" }
+          {
+            "label": "Logements en BRS",
+            "value": "42"
+          },
+          {
+            "label": "Ménages à jour",
+            "value": "95 %"
+          },
+          {
+            "label": "Redevances / mois",
+            "value": "7 560 €"
+          },
+          {
+            "label": "Factures à émettre",
+            "value": "3"
+          }
         ]
       },
       "federation": {
@@ -108,7 +120,7 @@
         "rules": [
           { "label": "Récurrence", "value": "Récurrent — mensuel" },
           { "label": "Montant de contribution", "value": "Fixé par le gérant" },
-          { "label": "Mode d'envoi", "value": "Facture" },
+          { "label": "Mode d'envoi", "value": "Facture — automatique, 5 jours avant" },
           { "label": "Mode d'adhésion", "value": "Contrat" }
         ]
       },
@@ -117,19 +129,31 @@
         "subtitle": "Désignation : Souscription de parts sociales",
         "rules": [
           { "label": "Récurrence", "value": "Permanent (sans échéance)" },
-          { "label": "Montant de contribution", "value": "Fixé par le gérant" },
-          { "label": "Mode d'envoi", "value": "Facture" },
-          { "label": "Mode d'adhésion", "value": "Contrat" }
+          { "label": "Montant de contribution", "value": "Fixé dans le modèle — 50 €" },
+          { "label": "Mode d'envoi", "value": "Facture — émise à la main" },
+          { "label": "Mode d'adhésion", "value": "Adhésion sous conditions" }
         ]
       },
-      "ateliers": {
-        "title": "Adhésion atelier",
-        "subtitle": "Désignation : Adhésion et accès à l'atelier",
+      "immobilier-solidaire": {
+        "title": "Redevance BRS",
+        "subtitle": "Désignation : Redevance foncière mensuelle",
         "rules": [
-          { "label": "Récurrence", "value": "Récurrent — mensuel" },
-          { "label": "Montant de contribution", "value": "Fixé par le gérant" },
-          { "label": "Mode d'envoi", "value": "Facture" },
-          { "label": "Mode d'adhésion", "value": "Contrat" }
+          {
+            "label": "Récurrence",
+            "value": "Récurrent — mensuel"
+          },
+          {
+            "label": "Montant de contribution",
+            "value": "Fixé par le gérant"
+          },
+          {
+            "label": "Mode d'envoi",
+            "value": "Facture — automatique, 10 jours avant"
+          },
+          {
+            "label": "Mode d'adhésion",
+            "value": "Contrat"
+          }
         ]
       },
       "federation": {
@@ -138,7 +162,7 @@
         "rules": [
           { "label": "Récurrence", "value": "Ponctuel" },
           { "label": "Montant de contribution", "value": "Fixé par le gérant" },
-          { "label": "Mode d'envoi", "value": "Facture" },
+          { "label": "Mode d'envoi", "value": "Facture — émise à la main" },
           { "label": "Mode d'adhésion", "value": "Contrat" }
         ]
       },
@@ -148,7 +172,7 @@
         "rules": [
           { "label": "Récurrence", "value": "Récurrent — mensuel" },
           { "label": "Montant de contribution", "value": "Fixé par le gérant" },
-          { "label": "Mode d'envoi", "value": "Facture" },
+          { "label": "Mode d'envoi", "value": "Facture — automatique, 7 jours avant" },
           { "label": "Mode d'adhésion", "value": "Contrat" }
         ]
       },
@@ -157,9 +181,9 @@
         "subtitle": "Désignation : Cotisation de musicien",
         "rules": [
           { "label": "Récurrence", "value": "Ponctuel" },
-          { "label": "Montant de contribution", "value": "Fixé par le gérant" },
-          { "label": "Mode d'envoi", "value": "Facture" },
-          { "label": "Mode d'adhésion", "value": "Contrat" }
+          { "label": "Montant de contribution", "value": "Fixé dans le modèle — 90 €" },
+          { "label": "Mode d'envoi", "value": "Facture — automatique, 15 jours avant" },
+          { "label": "Mode d'adhésion", "value": "Adhésion simple" }
         ]
       }
     },
@@ -178,15 +202,36 @@
         "items": [
           { "subscription": "Lucas Martin — Part sociale", "date": "01 janvier 2026", "paymentMethod": "Virement SEPA", "amount": "50 €", "status": "Facturée", "color": "primary" },
           { "subscription": "Sophie Dubois — Part sociale", "date": "03 mars 2026", "paymentMethod": "Prélèvement SEPA", "amount": "50 €", "status": "À facturer", "color": "warning" },
-          { "subscription": "Atelier Nomade — Part sociale ×3", "date": "01 janvier 2026", "paymentMethod": "Virement SEPA", "amount": "150 €", "status": "Facturée", "color": "primary" }
+          { "subscription": "Atelier Nomade — Part sociale", "date": "01 janvier 2026", "paymentMethod": "Virement SEPA", "amount": "50 €", "status": "Facturée", "color": "primary" }
         ]
       },
-      "ateliers": {
-        "subtitle": "Contributions — Atelier Les Mains Vertes",
+      "immobilier-solidaire": {
+        "subtitle": "Contributions — Foncière Terres Communes",
         "items": [
-          { "subscription": "Marie Petit — Adhésion atelier", "date": "Mars 2026", "paymentMethod": "Carte bancaire", "amount": "18 €", "status": "Facturée", "color": "primary" },
-          { "subscription": "Thomas Roy — Machine à bois", "date": "Avril 2026", "paymentMethod": "Prélèvement SEPA", "amount": "24 €", "status": "À facturer", "color": "warning" },
-          { "subscription": "Léa Fontaine — Adhésion + casier", "date": "Mars 2026 (à partir du 5)", "paymentMethod": "Espèces", "amount": "30 €", "status": "Facturée", "color": "primary" }
+          {
+            "subscription": "Ménage Durand — Redevance BRS",
+            "date": "Mars 2026",
+            "paymentMethod": "Virement SEPA",
+            "amount": "180 €",
+            "status": "Payée",
+            "color": "success"
+          },
+          {
+            "subscription": "Ménage Lopez — Redevance BRS",
+            "date": "Avril 2026",
+            "paymentMethod": "Prélèvement SEPA",
+            "amount": "165 €",
+            "status": "À facturer",
+            "color": "warning"
+          },
+          {
+            "subscription": "Ménage Traoré — Redevance BRS",
+            "date": "Mars 2026",
+            "paymentMethod": "Virement SEPA",
+            "amount": "210 €",
+            "status": "Facturée",
+            "color": "primary"
+          }
         ]
       },
       "federation": {
@@ -209,7 +254,7 @@
         "subtitle": "Contributions — Fanfare du Faubourg",
         "items": [
           { "subscription": "Nora Benali — Cotisation annuelle", "date": "2026", "paymentMethod": "Virement SEPA", "amount": "90 €", "status": "Facturée", "color": "primary" },
-          { "subscription": "Julien Costa — Cotisation annuelle", "date": "2027", "paymentMethod": "Espèces", "amount": "70 €", "status": "À facturer", "color": "warning" },
+          { "subscription": "Julien Costa — Cotisation annuelle", "date": "2027", "paymentMethod": "Espèces", "amount": "90 €", "status": "À facturer", "color": "warning" },
           { "subscription": "Inès Lambert — Location tuba", "date": "05 mars 2026", "paymentMethod": "Prélèvement SEPA", "amount": "20 €", "status": "Facturée", "color": "primary" }
         ]
       }
@@ -237,12 +282,30 @@
           { "name": "Matériel partagé", "unit": "Kit", "qty": "12", "price": "8 € / session", "occupation": "77 %" }
         ]
       },
-      "ateliers": {
-        "subtitle": "Atelier Les Mains Vertes — 3 types actifs",
+      "immobilier-solidaire": {
+        "subtitle": "Résidence Les Tilleuls — 3 types actifs",
         "rows": [
-          { "name": "Établis", "unit": "Établi", "qty": "10", "price": "18 € / mois", "occupation": "90 %" },
-          { "name": "Machines à bois", "unit": "Machine", "qty": "4", "price": "6 € / heure", "occupation": "68 %" },
-          { "name": "Casiers à outils", "unit": "Casier", "qty": "20", "price": "5 € / mois", "occupation": "81 %" }
+          {
+            "name": "Logements T2",
+            "unit": "Logement",
+            "qty": "12",
+            "price": "150 € / mois",
+            "occupation": "100 %"
+          },
+          {
+            "name": "Logements T3",
+            "unit": "Logement",
+            "qty": "20",
+            "price": "180 € / mois",
+            "occupation": "95 %"
+          },
+          {
+            "name": "Logements T4",
+            "unit": "Logement",
+            "qty": "10",
+            "price": "210 € / mois",
+            "occupation": "90 %"
+          }
         ]
       },
       "federation": {
@@ -294,17 +357,37 @@
         "rows": [
           { "occupant": "Lucas Martin", "model": "Part sociale coopérateur", "contribution": "50 €", "statut": "Actif" },
           { "occupant": "Sophie Dubois", "model": "Part sociale coopérateur", "contribution": "50 €", "statut": "Actif" },
-          { "occupant": "Atelier Nomade", "model": "Part sociale coopérateur", "contribution": "150 €", "statut": "Actif" },
+          { "occupant": "Atelier Nomade", "model": "Part sociale coopérateur", "contribution": "50 €", "statut": "Actif" },
           { "occupant": "Studio Kerne", "model": "Part sociale coopérateur", "contribution": "50 €", "statut": "À venir" }
         ]
       },
-      "ateliers": {
-        "subtitle": "Atelier Les Mains Vertes — 4 souscriptions",
+      "immobilier-solidaire": {
+        "subtitle": "Foncière Terres Communes — 4 souscriptions",
         "rows": [
-          { "occupant": "Marie Petit", "model": "Adhésion atelier", "contribution": "18 €", "statut": "Actif" },
-          { "occupant": "Thomas Roy", "model": "Adhésion atelier", "contribution": "24 €", "statut": "Actif" },
-          { "occupant": "Léa Fontaine", "model": "Adhésion atelier", "contribution": "30 €", "statut": "Actif" },
-          { "occupant": "Studio Kerne", "model": "Adhésion atelier", "contribution": "18 €", "statut": "À venir" }
+          {
+            "occupant": "Ménage Durand",
+            "model": "Redevance BRS",
+            "contribution": "180 €",
+            "statut": "Actif"
+          },
+          {
+            "occupant": "Ménage Lopez",
+            "model": "Redevance BRS",
+            "contribution": "165 €",
+            "statut": "Actif"
+          },
+          {
+            "occupant": "Ménage Traoré",
+            "model": "Redevance BRS",
+            "contribution": "210 €",
+            "statut": "Actif"
+          },
+          {
+            "occupant": "Ménage Garnier",
+            "model": "Redevance BRS",
+            "contribution": "195 €",
+            "statut": "À venir"
+          }
         ]
       },
       "federation": {
@@ -329,9 +412,9 @@
         "subtitle": "Fanfare du Faubourg — 4 souscriptions",
         "rows": [
           { "occupant": "Nora Benali", "model": "Cotisation musicien", "contribution": "90 €", "statut": "Actif" },
-          { "occupant": "Julien Costa", "model": "Cotisation musicien", "contribution": "70 €", "statut": "Actif" },
-          { "occupant": "Inès Lambert", "model": "Cotisation musicien", "contribution": "110 €", "statut": "Actif" },
-          { "occupant": "Yanis Roche", "model": "Cotisation musicien", "contribution": "40 €", "statut": "À venir" }
+          { "occupant": "Julien Costa", "model": "Cotisation musicien", "contribution": "90 €", "statut": "Actif" },
+          { "occupant": "Inès Lambert", "model": "Prêt d'instrument", "contribution": "20 €", "statut": "Actif" },
+          { "occupant": "Yanis Roche", "model": "Cotisation musicien", "contribution": "90 €", "statut": "À venir" }
         ]
       }
     },
@@ -353,17 +436,37 @@
         "rows": [
           { "label": "LIE-F-26030014", "org": "Lucas Martin", "amount": "50 €", "status": "Payée" },
           { "label": "LIE-F-26030013", "org": "Sophie Dubois", "amount": "50 €", "status": "Facturée" },
-          { "label": "LIE-F-26030012", "org": "Atelier Nomade", "amount": "150 €", "status": "Payée" },
+          { "label": "LIE-F-26030012", "org": "Atelier Nomade", "amount": "50 €", "status": "Payée" },
           { "label": "LIE-F-26030010", "org": "Studio Kerne", "amount": "50 €", "status": "Partiellement payée" }
         ]
       },
-      "ateliers": {
-        "subtitle": "Atelier Les Mains Vertes — 4 factures",
+      "immobilier-solidaire": {
+        "subtitle": "Foncière Terres Communes — 4 factures",
         "rows": [
-          { "label": "MVE-F-26030014", "org": "Marie Petit", "amount": "18 €", "status": "Payée" },
-          { "label": "MVE-F-26030013", "org": "Thomas Roy", "amount": "24 €", "status": "Facturée" },
-          { "label": "MVE-F-26030012", "org": "Léa Fontaine", "amount": "30 €", "status": "Payée" },
-          { "label": "MVE-F-26030010", "org": "Studio Kerne", "amount": "18 €", "status": "Partiellement payée" }
+          {
+            "label": "TER-F-26030014",
+            "org": "Ménage Durand",
+            "amount": "180 €",
+            "status": "Payée"
+          },
+          {
+            "label": "TER-F-26030013",
+            "org": "Ménage Lopez",
+            "amount": "165 €",
+            "status": "Facturée"
+          },
+          {
+            "label": "TER-F-26030012",
+            "org": "Ménage Traoré",
+            "amount": "210 €",
+            "status": "Payée"
+          },
+          {
+            "label": "TER-F-26030010",
+            "org": "Ménage Garnier",
+            "amount": "195 €",
+            "status": "Partiellement payée"
+          }
         ]
       },
       "federation": {
@@ -388,9 +491,9 @@
         "subtitle": "Fanfare du Faubourg — 4 factures",
         "rows": [
           { "label": "FAN-F-26030014", "org": "Nora Benali", "amount": "90 €", "status": "Payée" },
-          { "label": "FAN-F-26030013", "org": "Julien Costa", "amount": "70 €", "status": "Facturée" },
-          { "label": "FAN-F-26030012", "org": "Inès Lambert", "amount": "110 €", "status": "Payée" },
-          { "label": "FAN-F-26030010", "org": "Yanis Roche", "amount": "40 €", "status": "Partiellement payée" }
+          { "label": "FAN-F-26030013", "org": "Julien Costa", "amount": "90 €", "status": "Facturée" },
+          { "label": "FAN-F-26030012", "org": "Inès Lambert", "amount": "20 €", "status": "Payée" },
+          { "label": "FAN-F-26030010", "org": "Yanis Roche", "amount": "90 €", "status": "Partiellement payée" }
         ]
       }
     },
@@ -404,13 +507,28 @@
       ],
       "cooperatives": [
         { "label": "Virement", "org": "Lucas Martin — 50 €", "date": "05 mars", "status": "Rapproché" },
-        { "label": "Prélèvement SEPA", "org": "Atelier Nomade — 150 €", "date": "03 mars", "status": "Rapproché" },
+        { "label": "Prélèvement SEPA", "org": "Atelier Nomade — 50 €", "date": "03 mars", "status": "Rapproché" },
         { "label": "Espèces", "org": "Sophie Dubois — 50 €", "date": "En attente", "status": "À rapprocher" }
       ],
-      "ateliers": [
-        { "label": "Carte bancaire", "org": "Marie Petit — 18 €", "date": "05 mars", "status": "Rapproché" },
-        { "label": "Prélèvement SEPA", "org": "Thomas Roy — 24 €", "date": "03 mars", "status": "Rapproché" },
-        { "label": "Espèces", "org": "Léa Fontaine — 30 €", "date": "En attente", "status": "À rapprocher" }
+      "immobilier-solidaire": [
+        {
+          "label": "Virement",
+          "org": "Ménage Durand — 180 €",
+          "date": "01 mars",
+          "status": "Rapproché"
+        },
+        {
+          "label": "Prélèvement SEPA",
+          "org": "Ménage Lopez — 165 €",
+          "date": "03 mars",
+          "status": "Rapproché"
+        },
+        {
+          "label": "Virement",
+          "org": "Ménage Traoré — 210 €",
+          "date": "En attente",
+          "status": "À rapprocher"
+        }
       ],
       "federation": [
         { "label": "Virement", "org": "Section de la Loire — 320 €", "date": "05 mars", "status": "Rapproché" },
@@ -424,8 +542,8 @@
       ],
       "fanfare": [
         { "label": "Virement", "org": "Nora Benali — 90 €", "date": "05 mars", "status": "Rapproché" },
-        { "label": "Espèces", "org": "Julien Costa — 70 €", "date": "03 mars", "status": "Rapproché" },
-        { "label": "Prélèvement SEPA", "org": "Inès Lambert — 110 €", "date": "En attente", "status": "À rapprocher" }
+        { "label": "Espèces", "org": "Julien Costa — 90 €", "date": "03 mars", "status": "Rapproché" },
+        { "label": "Prélèvement SEPA", "org": "Inès Lambert — 20 €", "date": "En attente", "status": "À rapprocher" }
       ]
     },
     "adaptiveContributionDiagram": {
@@ -466,7 +584,7 @@
         ]
       },
       "cooperatives": {
-        "subtitle": "Part sociale coopérateur — Lucas Martin",
+        "subtitle": "Convention d'occupation — Atelier Nomade",
         "ref": "nº LIE-260034",
         "steps": [
           { "label": "Contrat généré depuis le modèle", "state": "done" },
@@ -474,13 +592,22 @@
           { "label": "À signer par le contributeur", "state": "current" }
         ]
       },
-      "ateliers": {
-        "subtitle": "Adhésion atelier — Marie Petit",
-        "ref": "nº MVE-260027",
+      "immobilier-solidaire": {
+        "subtitle": "Redevance BRS — Ménage Durand",
+        "ref": "nº TER-260042",
         "steps": [
-          { "label": "Contrat généré depuis le modèle", "state": "done" },
-          { "label": "Envoyé pour signature électronique", "state": "done" },
-          { "label": "À signer par le contributeur", "state": "current" }
+          {
+            "label": "Bail réel solidaire signé chez le notaire",
+            "state": "done"
+          },
+          {
+            "label": "Contrat ajouté sans signature électronique",
+            "state": "done"
+          },
+          {
+            "label": "Signé",
+            "state": "done"
+          }
         ]
       },
       "federation": {
@@ -502,7 +629,7 @@
         ]
       },
       "fanfare": {
-        "subtitle": "Cotisation musicien — Inès Lambert",
+        "subtitle": "Prêt d'instrument — Inès Lambert",
         "ref": "nº FAN-260028",
         "steps": [
           { "label": "Contrat généré depuis le modèle", "state": "done" },
@@ -516,8 +643,8 @@
       "changeLabel": "Éléments modifiés",
       "note": "Texte de l'avenant généré depuis le modèle, prêt à envoyer en signature.",
       "tiers-lieux": { "ref": "Avenant au contrat nº GRA-260012", "fieldLabel": "Montant HT", "before": "340 €", "after": "374 €" },
-      "cooperatives": { "ref": "Avenant au contrat nº LIE-260034", "fieldLabel": "Nombre de parts", "before": "1 part", "after": "2 parts" },
-      "ateliers": { "ref": "Avenant au contrat nº MVE-260027", "fieldLabel": "Créneaux établi", "before": "Établi 3", "after": "Établi 3 + 5" },
+      "cooperatives": { "ref": "Avenant au contrat nº LIE-260034", "fieldLabel": "Surface occupée", "before": "40 m²", "after": "55 m²" },
+      "immobilier-solidaire": { "ref": "Avenant au contrat nº TER-260042", "fieldLabel": "Montant HT", "before": "180 €", "after": "184 €" },
       "federation": { "ref": "Avenant au contrat nº FFM-260038", "fieldLabel": "Tranche de cotisation", "before": "Moins de 50 licenciés", "after": "50 à 150 licenciés" },
       "creche": { "ref": "Avenant au contrat nº PFR-260016", "fieldLabel": "Jours d'accueil", "before": "3 jours / semaine", "after": "5 jours / semaine" },
       "fanfare": { "ref": "Avenant au contrat nº FAN-260028", "fieldLabel": "Instrument prêté", "before": "Percussions", "after": "Percussions + tuba" }
@@ -533,19 +660,31 @@
         ]
       },
       "cooperatives": {
-        "subtitle": "Lucas Martin — Part sociale coopérateur",
+        "subtitle": "Atelier Nomade — Convention d'occupation",
         "rows": [
           { "label": "Pièce d'identité", "status": "Accepté", "color": "success" },
-          { "label": "Engagement coopératif signé", "status": "En attente", "color": "warning" },
+          { "label": "Attestation d'assurance", "status": "En attente", "color": "warning" },
           { "label": "RIB", "status": "Accepté", "color": "success" }
         ]
       },
-      "ateliers": {
-        "subtitle": "Marie Petit — Adhésion atelier",
+      "immobilier-solidaire": {
+        "subtitle": "Ménage Durand — Redevance BRS",
         "rows": [
-          { "label": "Pièce d'identité", "status": "Accepté", "color": "success" },
-          { "label": "Charte de l'atelier signée", "status": "En attente", "color": "warning" },
-          { "label": "Assurance responsabilité civile", "status": "Accepté", "color": "success" }
+          {
+            "label": "Avis d'imposition",
+            "status": "Accepté",
+            "color": "success"
+          },
+          {
+            "label": "Justificatif de plafond de ressources",
+            "status": "En attente",
+            "color": "warning"
+          },
+          {
+            "label": "Attestation d'assurance habitation",
+            "status": "Accepté",
+            "color": "success"
+          }
         ]
       },
       "federation": {
@@ -565,7 +704,7 @@
         ]
       },
       "fanfare": {
-        "subtitle": "Inès Lambert — Cotisation musicien",
+        "subtitle": "Inès Lambert — Prêt d'instrument",
         "rows": [
           { "label": "Pièce d'identité", "status": "Accepté", "color": "success" },
           { "label": "Autorisation d'emprunt d'instrument", "status": "En attente", "color": "warning" },
@@ -589,11 +728,26 @@
           { "label": "Facturation électronique", "sub": "Chorus Pro", "status": "Bientôt", "color": "neutral" }
         ]
       },
-      "ateliers": {
+      "immobilier-solidaire": {
         "rows": [
-          { "label": "Pennylane", "sub": "Comptabilité", "status": "Connecté", "color": "success" },
-          { "label": "Stripe", "sub": "Paiements en ligne", "status": "Connecté", "color": "success" },
-          { "label": "HelloAsso", "sub": "Adhésions", "status": "Bientôt", "color": "neutral" }
+          {
+            "label": "Pennylane",
+            "sub": "Comptabilité",
+            "status": "Connecté",
+            "color": "success"
+          },
+          {
+            "label": "Stripe",
+            "sub": "Prélèvement SEPA",
+            "status": "Connecté",
+            "color": "success"
+          },
+          {
+            "label": "SuperPDP",
+            "sub": "Facture électronique",
+            "status": "Bientôt",
+            "color": "neutral"
+          }
         ]
       },
       "federation": {
@@ -625,7 +779,7 @@
       "status": "Envoyé",
       "tiers-lieux": { "receiptLabel": "Reçu fiscal", "receipt": "CERFA #2024-118", "donor": "Julie Marchand", "amount": "80 €" },
       "cooperatives": { "receiptLabel": "Reçu de don", "receipt": "#2024-118", "donor": "Camille Roussel", "amount": "150 €" },
-      "ateliers": { "receiptLabel": "Reçu fiscal", "receipt": "CERFA #2024-118", "donor": "Hugo Lefèvre", "amount": "50 €" },
+      "immobilier-solidaire": { "receiptLabel": "Reçu fiscal", "receipt": "CERFA #2026-042", "donor": "Camille Roux", "amount": "100 €" },
       "federation": { "receiptLabel": "Reçu fiscal", "receipt": "CERFA #2024-118", "donor": "Sami Benyahia", "amount": "70 €" },
       "creche": { "receiptLabel": "Reçu fiscal", "receipt": "CERFA #2024-118", "donor": "Karim Haddad", "amount": "100 €" },
       "fanfare": { "receiptLabel": "Reçu fiscal", "receipt": "CERFA #2024-118", "donor": "Pauline Girard", "amount": "60 €" }
@@ -651,13 +805,13 @@
         "rowBefore": "60 € / trimestre",
         "rowAfter": "48 € (dernier trimestre)"
       },
-      "ateliers": {
-        "subtitle": "Consommables (bois, colle, vernis) — Atelier Les Mains Vertes",
-        "provisioned": "300 € / mois",
-        "regularized": "260 € / mois",
-        "rowLabel": "Marie Petit — usage moyen",
-        "rowBefore": "15 € / mois",
-        "rowAfter": "11 € (dernier mois)"
+      "immobilier-solidaire": {
+        "subtitle": "Charges de copropriété — Résidence Les Tilleuls",
+        "provisioned": "1 800 € / mois",
+        "regularized": "1 650 € / mois",
+        "rowLabel": "Ménage Durand — T3",
+        "rowBefore": "45 € / mois",
+        "rowAfter": "41 € (dernier mois)"
       },
       "federation": {
         "subtitle": "Assurance responsabilité civile fédérale — Fédération Française Multisports",
@@ -708,14 +862,14 @@
         "rowBefore": "60 € / an",
         "rowAfter": "61,40 € / an"
       },
-      "ateliers": {
-        "subtitle": "Abonnements — Atelier Les Mains Vertes",
-        "index": "Indice INSEE des prix (+2,4 %)",
-        "before": "2 100 € / mois",
-        "after": "2 150 € / mois",
-        "rowLabel": "Marie Petit — abonnement",
-        "rowBefore": "35 € / mois",
-        "rowAfter": "35,84 € / mois"
+      "immobilier-solidaire": {
+        "subtitle": "Redevances BRS — Foncière Terres Communes",
+        "index": "Indice de référence des loyers (+2,2 %)",
+        "before": "7 560 € / mois",
+        "after": "7 726 € / mois",
+        "rowLabel": "Ménage Durand — redevance",
+        "rowBefore": "180 € / mois",
+        "rowAfter": "184 € / mois"
       },
       "federation": {
         "subtitle": "Cotisations fédérales — Fédération Française Multisports",
@@ -763,12 +917,21 @@
           { "label": "Cascade — Coopérative Bord de Seine", "amount": "1 450 € / mois" }
         ]
       },
-      "ateliers": {
-        "root": "Réseau des ateliers partagés",
+      "immobilier-solidaire": {
+        "root": "Réseau des organismes de foncier solidaire",
         "rows": [
-          { "label": "Cascade — Atelier Les Mains Vertes", "amount": "860 € / mois" },
-          { "label": "Cascade — Atelier du Canal", "amount": "540 € / mois" },
-          { "label": "Cascade — Atelier Belleville", "amount": "410 € / mois" }
+          {
+            "label": "Cascade — Foncière Terres Communes",
+            "amount": "7 560 € / mois"
+          },
+          {
+            "label": "Cascade — OFS Val de Loire",
+            "amount": "4 200 € / mois"
+          },
+          {
+            "label": "Cascade — OFS Côte Atlantique",
+            "amount": "3 150 € / mois"
+          }
         ]
       },
       "federation": {
@@ -804,7 +967,7 @@
       "autoAdjusted": "Ajusté automatiquement",
       "tiers-lieux": { "purpose": "Charges communes du mois", "objective": "1 200 €", "contributors": "12", "perPerson": "100 €" },
       "cooperatives": { "purpose": "Fonds de mutualisation annuel", "objective": "3 400 €", "contributors": "34", "perPerson": "100 €" },
-      "ateliers": { "purpose": "Consommables du mois", "objective": "540 €", "contributors": "27", "perPerson": "20 €" },
+      "immobilier-solidaire": { "purpose": "Fonds de travaux de la résidence", "objective": "2 400 €", "contributors": "42", "perPerson": "57 €" },
       "federation": { "purpose": "Financement mutualisé d'un éducateur sportif partagé", "objective": "24 000 €", "contributors": "38", "perPerson": "632 €" },
       "creche": { "purpose": "Poste mutualisé du mois", "objective": "1 600 €", "contributors": "16", "perPerson": "100 €" },
       "fanfare": { "purpose": "Location de local du trimestre", "objective": "560 €", "contributors": "28", "perPerson": "20 €" }

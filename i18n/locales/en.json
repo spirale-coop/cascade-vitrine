@@ -30,7 +30,7 @@
     "scenarios": {
       "tiers-lieux": "Temporary use",
       "cooperatives": "Cooperative",
-      "ateliers": "Shared workshop",
+      "immobilier-solidaire": "Community land trust",
       "federation": "Federation",
       "creche": "Parent-run daycare",
       "fanfare": "Marching band"
@@ -67,12 +67,24 @@
           { "label": "Pending invoices", "value": "3" }
         ]
       },
-      "ateliers": {
+      "immobilier-solidaire": {
         "stats": [
-          { "label": "Active members", "value": "27" },
-          { "label": "Workbench usage rate", "value": "81%" },
-          { "label": "Contributions / month", "value": "€860" },
-          { "label": "Pending invoices", "value": "1" }
+          {
+            "label": "Homes under BRS lease",
+            "value": "42"
+          },
+          {
+            "label": "Households up to date",
+            "value": "95%"
+          },
+          {
+            "label": "Fees / month",
+            "value": "€7,560"
+          },
+          {
+            "label": "Invoices to issue",
+            "value": "3"
+          }
         ]
       },
       "federation": {
@@ -108,7 +120,7 @@
         "rules": [
           { "label": "Recurrence", "value": "Recurring — monthly" },
           { "label": "Contribution amount", "value": "Set by the manager" },
-          { "label": "Sending method", "value": "Invoice" },
+          { "label": "Sending method", "value": "Invoice — automatic, 5 days before" },
           { "label": "Membership mode", "value": "Contract" }
         ]
       },
@@ -117,19 +129,31 @@
         "subtitle": "Designation: Member share subscription",
         "rules": [
           { "label": "Recurrence", "value": "Permanent (no end date)" },
-          { "label": "Contribution amount", "value": "Set by the manager" },
-          { "label": "Sending method", "value": "Invoice" },
-          { "label": "Membership mode", "value": "Contract" }
+          { "label": "Contribution amount", "value": "Set in the model — €50" },
+          { "label": "Sending method", "value": "Invoice — issued by hand" },
+          { "label": "Membership mode", "value": "Membership by agreeing to terms" }
         ]
       },
-      "ateliers": {
-        "title": "Workshop membership",
-        "subtitle": "Designation: Membership and workshop access",
+      "immobilier-solidaire": {
+        "title": "BRS land lease fee",
+        "subtitle": "Designation: Monthly land fee",
         "rules": [
-          { "label": "Recurrence", "value": "Recurring — monthly" },
-          { "label": "Contribution amount", "value": "Set by the manager" },
-          { "label": "Sending method", "value": "Invoice" },
-          { "label": "Membership mode", "value": "Contract" }
+          {
+            "label": "Recurrence",
+            "value": "Recurring — monthly"
+          },
+          {
+            "label": "Contribution amount",
+            "value": "Set by the manager"
+          },
+          {
+            "label": "Sending method",
+            "value": "Invoice — automatic, 10 days before"
+          },
+          {
+            "label": "Membership mode",
+            "value": "Contract"
+          }
         ]
       },
       "federation": {
@@ -138,7 +162,7 @@
         "rules": [
           { "label": "Recurrence", "value": "One-time" },
           { "label": "Contribution amount", "value": "Set by the manager" },
-          { "label": "Sending method", "value": "Invoice" },
+          { "label": "Sending method", "value": "Invoice — issued by hand" },
           { "label": "Membership mode", "value": "Contract" }
         ]
       },
@@ -148,7 +172,7 @@
         "rules": [
           { "label": "Recurrence", "value": "Recurring — monthly" },
           { "label": "Contribution amount", "value": "Set by the manager" },
-          { "label": "Sending method", "value": "Invoice" },
+          { "label": "Sending method", "value": "Invoice — automatic, 7 days before" },
           { "label": "Membership mode", "value": "Contract" }
         ]
       },
@@ -157,9 +181,9 @@
         "subtitle": "Designation: Musician's dues",
         "rules": [
           { "label": "Recurrence", "value": "One-time" },
-          { "label": "Contribution amount", "value": "Set by the manager" },
-          { "label": "Sending method", "value": "Invoice" },
-          { "label": "Membership mode", "value": "Contract" }
+          { "label": "Contribution amount", "value": "Set in the model — €90" },
+          { "label": "Sending method", "value": "Invoice — automatic, 15 days before" },
+          { "label": "Membership mode", "value": "Simple membership" }
         ]
       }
     },
@@ -178,15 +202,36 @@
         "items": [
           { "subscription": "Lucas Martin — Membership share", "date": "1 January 2026", "paymentMethod": "SEPA bank transfer", "amount": "50 €", "status": "Invoiced", "color": "primary" },
           { "subscription": "Sophie Dubois — Membership share", "date": "3 March 2026", "paymentMethod": "SEPA direct debit", "amount": "50 €", "status": "To invoice", "color": "warning" },
-          { "subscription": "Atelier Nomade — Share ×3", "date": "1 January 2026", "paymentMethod": "SEPA bank transfer", "amount": "150 €", "status": "Invoiced", "color": "primary" }
+          { "subscription": "Atelier Nomade — Membership share", "date": "1 January 2026", "paymentMethod": "SEPA bank transfer", "amount": "50 €", "status": "Invoiced", "color": "primary" }
         ]
       },
-      "ateliers": {
-        "subtitle": "Contributions — Les Mains Vertes Workshop",
+      "immobilier-solidaire": {
+        "subtitle": "Contributions — Terres Communes Land Trust",
         "items": [
-          { "subscription": "Marie Petit — Workshop membership", "date": "March 2026", "paymentMethod": "Bank card", "amount": "18 €", "status": "Invoiced", "color": "primary" },
-          { "subscription": "Thomas Roy — Woodworking machine", "date": "April 2026", "paymentMethod": "SEPA direct debit", "amount": "24 €", "status": "To invoice", "color": "warning" },
-          { "subscription": "Léa Fontaine — Membership + locker", "date": "March 2026 (from the 5th)", "paymentMethod": "Cash", "amount": "30 €", "status": "Invoiced", "color": "primary" }
+          {
+            "subscription": "Durand household — BRS fee",
+            "date": "March 2026",
+            "paymentMethod": "SEPA bank transfer",
+            "amount": "180 €",
+            "status": "Paid",
+            "color": "success"
+          },
+          {
+            "subscription": "Lopez household — BRS fee",
+            "date": "April 2026",
+            "paymentMethod": "SEPA direct debit",
+            "amount": "165 €",
+            "status": "To invoice",
+            "color": "warning"
+          },
+          {
+            "subscription": "Traoré household — BRS fee",
+            "date": "March 2026",
+            "paymentMethod": "SEPA bank transfer",
+            "amount": "210 €",
+            "status": "Invoiced",
+            "color": "primary"
+          }
         ]
       },
       "federation": {
@@ -209,7 +254,7 @@
         "subtitle": "Contributions — Faubourg Marching Band",
         "items": [
           { "subscription": "Nora Benali — Annual dues", "date": "2026", "paymentMethod": "SEPA bank transfer", "amount": "90 €", "status": "Invoiced", "color": "primary" },
-          { "subscription": "Julien Costa — Annual dues", "date": "2027", "paymentMethod": "Cash", "amount": "70 €", "status": "To invoice", "color": "warning" },
+          { "subscription": "Julien Costa — Annual dues", "date": "2027", "paymentMethod": "Cash", "amount": "90 €", "status": "To invoice", "color": "warning" },
           { "subscription": "Inès Lambert — Tuba rental", "date": "5 March 2026", "paymentMethod": "SEPA direct debit", "amount": "20 €", "status": "Invoiced", "color": "primary" }
         ]
       }
@@ -237,12 +282,30 @@
           { "name": "Shared equipment", "unit": "Kit", "qty": "12", "price": "8 € / session", "occupation": "77 %" }
         ]
       },
-      "ateliers": {
-        "subtitle": "Les Mains Vertes Workshop — 3 active types",
+      "immobilier-solidaire": {
+        "subtitle": "Les Tilleuls residence — 3 active types",
         "rows": [
-          { "name": "Workbenches", "unit": "Workbench", "qty": "10", "price": "18 € / month", "occupation": "90 %" },
-          { "name": "Wood machines", "unit": "Machine", "qty": "4", "price": "6 € / hour", "occupation": "68 %" },
-          { "name": "Tool lockers", "unit": "Locker", "qty": "20", "price": "5 € / month", "occupation": "81 %" }
+          {
+            "name": "2-room homes",
+            "unit": "Home",
+            "qty": "12",
+            "price": "150 € / month",
+            "occupation": "100 %"
+          },
+          {
+            "name": "3-room homes",
+            "unit": "Home",
+            "qty": "20",
+            "price": "180 € / month",
+            "occupation": "95 %"
+          },
+          {
+            "name": "4-room homes",
+            "unit": "Home",
+            "qty": "10",
+            "price": "210 € / month",
+            "occupation": "90 %"
+          }
         ]
       },
       "federation": {
@@ -294,17 +357,37 @@
         "rows": [
           { "occupant": "Lucas Martin", "model": "Cooperative member share", "contribution": "€50", "statut": "Active" },
           { "occupant": "Sophie Dubois", "model": "Cooperative member share", "contribution": "€50", "statut": "Active" },
-          { "occupant": "Atelier Nomade", "model": "Cooperative member share", "contribution": "€150", "statut": "Active" },
+          { "occupant": "Atelier Nomade", "model": "Cooperative member share", "contribution": "€50", "statut": "Active" },
           { "occupant": "Studio Kerne", "model": "Cooperative member share", "contribution": "€50", "statut": "Upcoming" }
         ]
       },
-      "ateliers": {
-        "subtitle": "Les Mains Vertes Workshop — 4 subscriptions",
+      "immobilier-solidaire": {
+        "subtitle": "Terres Communes Land Trust — 4 subscriptions",
         "rows": [
-          { "occupant": "Marie Petit", "model": "Workshop membership", "contribution": "€18", "statut": "Active" },
-          { "occupant": "Thomas Roy", "model": "Workshop membership", "contribution": "€24", "statut": "Active" },
-          { "occupant": "Léa Fontaine", "model": "Workshop membership", "contribution": "€30", "statut": "Active" },
-          { "occupant": "Studio Kerne", "model": "Workshop membership", "contribution": "€18", "statut": "Upcoming" }
+          {
+            "occupant": "Durand household",
+            "model": "BRS land lease fee",
+            "contribution": "€180",
+            "statut": "Active"
+          },
+          {
+            "occupant": "Lopez household",
+            "model": "BRS land lease fee",
+            "contribution": "€165",
+            "statut": "Active"
+          },
+          {
+            "occupant": "Traoré household",
+            "model": "BRS land lease fee",
+            "contribution": "€210",
+            "statut": "Active"
+          },
+          {
+            "occupant": "Garnier household",
+            "model": "BRS land lease fee",
+            "contribution": "€195",
+            "statut": "Upcoming"
+          }
         ]
       },
       "federation": {
@@ -329,9 +412,9 @@
         "subtitle": "Faubourg Marching Band — 4 subscriptions",
         "rows": [
           { "occupant": "Nora Benali", "model": "Musician's dues", "contribution": "€90", "statut": "Active" },
-          { "occupant": "Julien Costa", "model": "Musician's dues", "contribution": "€70", "statut": "Active" },
-          { "occupant": "Inès Lambert", "model": "Musician's dues", "contribution": "€110", "statut": "Active" },
-          { "occupant": "Yanis Roche", "model": "Musician's dues", "contribution": "€40", "statut": "Upcoming" }
+          { "occupant": "Julien Costa", "model": "Musician's dues", "contribution": "€90", "statut": "Active" },
+          { "occupant": "Inès Lambert", "model": "Instrument loan", "contribution": "€20", "statut": "Active" },
+          { "occupant": "Yanis Roche", "model": "Musician's dues", "contribution": "€90", "statut": "Upcoming" }
         ]
       }
     },
@@ -353,17 +436,37 @@
         "rows": [
           { "label": "LIE-F-26030014", "org": "Lucas Martin", "amount": "50 €", "status": "Paid" },
           { "label": "LIE-F-26030013", "org": "Sophie Dubois", "amount": "50 €", "status": "Invoiced" },
-          { "label": "LIE-F-26030012", "org": "Atelier Nomade", "amount": "150 €", "status": "Paid" },
+          { "label": "LIE-F-26030012", "org": "Atelier Nomade", "amount": "50 €", "status": "Paid" },
           { "label": "LIE-F-26030010", "org": "Studio Kerne", "amount": "50 €", "status": "Partially paid" }
         ]
       },
-      "ateliers": {
-        "subtitle": "Les Mains Vertes Workshop — 4 invoices",
+      "immobilier-solidaire": {
+        "subtitle": "Terres Communes Land Trust — 4 invoices",
         "rows": [
-          { "label": "MVE-F-26030014", "org": "Marie Petit", "amount": "18 €", "status": "Paid" },
-          { "label": "MVE-F-26030013", "org": "Thomas Roy", "amount": "24 €", "status": "Invoiced" },
-          { "label": "MVE-F-26030012", "org": "Léa Fontaine", "amount": "30 €", "status": "Paid" },
-          { "label": "MVE-F-26030010", "org": "Studio Kerne", "amount": "18 €", "status": "Partially paid" }
+          {
+            "label": "TER-F-26030014",
+            "org": "Durand household",
+            "amount": "180 €",
+            "status": "Paid"
+          },
+          {
+            "label": "TER-F-26030013",
+            "org": "Lopez household",
+            "amount": "165 €",
+            "status": "Invoiced"
+          },
+          {
+            "label": "TER-F-26030012",
+            "org": "Traoré household",
+            "amount": "210 €",
+            "status": "Paid"
+          },
+          {
+            "label": "TER-F-26030010",
+            "org": "Garnier household",
+            "amount": "195 €",
+            "status": "Partially paid"
+          }
         ]
       },
       "federation": {
@@ -388,9 +491,9 @@
         "subtitle": "Faubourg Marching Band — 4 invoices",
         "rows": [
           { "label": "FAN-F-26030014", "org": "Nora Benali", "amount": "90 €", "status": "Paid" },
-          { "label": "FAN-F-26030013", "org": "Julien Costa", "amount": "70 €", "status": "Invoiced" },
-          { "label": "FAN-F-26030012", "org": "Inès Lambert", "amount": "110 €", "status": "Paid" },
-          { "label": "FAN-F-26030010", "org": "Yanis Roche", "amount": "40 €", "status": "Partially paid" }
+          { "label": "FAN-F-26030013", "org": "Julien Costa", "amount": "90 €", "status": "Invoiced" },
+          { "label": "FAN-F-26030012", "org": "Inès Lambert", "amount": "20 €", "status": "Paid" },
+          { "label": "FAN-F-26030010", "org": "Yanis Roche", "amount": "90 €", "status": "Partially paid" }
         ]
       }
     },
@@ -404,13 +507,28 @@
       ],
       "cooperatives": [
         { "label": "Bank transfer", "org": "Lucas Martin — 50 €", "date": "5 March", "status": "Reconciled" },
-        { "label": "SEPA direct debit", "org": "Atelier Nomade — 150 €", "date": "3 March", "status": "Reconciled" },
+        { "label": "SEPA direct debit", "org": "Atelier Nomade — 50 €", "date": "3 March", "status": "Reconciled" },
         { "label": "Cash", "org": "Sophie Dubois — 50 €", "date": "Pending", "status": "To reconcile" }
       ],
-      "ateliers": [
-        { "label": "Card payment", "org": "Marie Petit — 18 €", "date": "5 March", "status": "Reconciled" },
-        { "label": "SEPA direct debit", "org": "Thomas Roy — 24 €", "date": "3 March", "status": "Reconciled" },
-        { "label": "Cash", "org": "Léa Fontaine — 30 €", "date": "Pending", "status": "To reconcile" }
+      "immobilier-solidaire": [
+        {
+          "label": "Bank transfer",
+          "org": "Durand household — 180 €",
+          "date": "1 March",
+          "status": "Reconciled"
+        },
+        {
+          "label": "SEPA direct debit",
+          "org": "Lopez household — 165 €",
+          "date": "3 March",
+          "status": "Reconciled"
+        },
+        {
+          "label": "Bank transfer",
+          "org": "Traoré household — 210 €",
+          "date": "Pending",
+          "status": "To reconcile"
+        }
       ],
       "federation": [
         { "label": "Bank transfer", "org": "Loire Section — 320 €", "date": "5 March", "status": "Reconciled" },
@@ -424,8 +542,8 @@
       ],
       "fanfare": [
         { "label": "Bank transfer", "org": "Nora Benali — 90 €", "date": "5 March", "status": "Reconciled" },
-        { "label": "Cash", "org": "Julien Costa — 70 €", "date": "3 March", "status": "Reconciled" },
-        { "label": "SEPA direct debit", "org": "Inès Lambert — 110 €", "date": "Pending", "status": "To reconcile" }
+        { "label": "Cash", "org": "Julien Costa — 90 €", "date": "3 March", "status": "Reconciled" },
+        { "label": "SEPA direct debit", "org": "Inès Lambert — 20 €", "date": "Pending", "status": "To reconcile" }
       ]
     },
     "adaptiveContributionDiagram": {
@@ -466,7 +584,7 @@
         ]
       },
       "cooperatives": {
-        "subtitle": "Cooperative member share — Lucas Martin",
+        "subtitle": "Occupancy agreement — Atelier Nomade",
         "ref": "no. LIE-260034",
         "steps": [
           { "label": "Contract generated from the model", "state": "done" },
@@ -474,13 +592,22 @@
           { "label": "To be signed by the contributor", "state": "current" }
         ]
       },
-      "ateliers": {
-        "subtitle": "Workshop membership — Marie Petit",
-        "ref": "no. MVE-260027",
+      "immobilier-solidaire": {
+        "subtitle": "BRS land lease fee — Durand household",
+        "ref": "no. TER-260042",
         "steps": [
-          { "label": "Contract generated from the model", "state": "done" },
-          { "label": "Sent for electronic signature", "state": "done" },
-          { "label": "To be signed by the contributor", "state": "current" }
+          {
+            "label": "BRS lease signed at the notary's office",
+            "state": "done"
+          },
+          {
+            "label": "Contract added without electronic signature",
+            "state": "done"
+          },
+          {
+            "label": "Signed",
+            "state": "done"
+          }
         ]
       },
       "federation": {
@@ -502,7 +629,7 @@
         ]
       },
       "fanfare": {
-        "subtitle": "Musician's dues — Inès Lambert",
+        "subtitle": "Instrument loan — Inès Lambert",
         "ref": "no. FAN-260028",
         "steps": [
           { "label": "Contract generated from the model", "state": "done" },
@@ -516,8 +643,8 @@
       "changeLabel": "Modified items",
       "note": "Amendment text generated from the model, ready to send for signature.",
       "tiers-lieux": { "ref": "Amendment to contract no. GRA-260012", "fieldLabel": "Amount excl. VAT", "before": "€340", "after": "€374" },
-      "cooperatives": { "ref": "Amendment to contract no. LIE-260034", "fieldLabel": "Number of shares", "before": "1 share", "after": "2 shares" },
-      "ateliers": { "ref": "Amendment to contract no. MVE-260027", "fieldLabel": "Workbench slots", "before": "Workbench 3", "after": "Workbench 3 + 5" },
+      "cooperatives": { "ref": "Amendment to contract no. LIE-260034", "fieldLabel": "Occupied area", "before": "40 m²", "after": "55 m²" },
+      "immobilier-solidaire": { "ref": "Amendment to contract no. TER-260042", "fieldLabel": "Amount excl. VAT", "before": "€180", "after": "€184" },
       "federation": { "ref": "Amendment to contract no. FFM-260038", "fieldLabel": "Dues tier", "before": "Under 50 registered members", "after": "50 to 150 registered members" },
       "creche": { "ref": "Amendment to contract no. PFR-260016", "fieldLabel": "Care days", "before": "3 days / week", "after": "5 days / week" },
       "fanfare": { "ref": "Amendment to contract no. FAN-260028", "fieldLabel": "Instrument on loan", "before": "Percussion", "after": "Percussion + tuba" }
@@ -533,19 +660,31 @@
         ]
       },
       "cooperatives": {
-        "subtitle": "Lucas Martin — Cooperative member share",
+        "subtitle": "Atelier Nomade — Occupancy agreement",
         "rows": [
           { "label": "Proof of identity", "status": "Accepted", "color": "success" },
-          { "label": "Signed cooperative commitment", "status": "Pending", "color": "warning" },
+          { "label": "Insurance certificate", "status": "Pending", "color": "warning" },
           { "label": "Bank details", "status": "Accepted", "color": "success" }
         ]
       },
-      "ateliers": {
-        "subtitle": "Marie Petit — Workshop membership",
+      "immobilier-solidaire": {
+        "subtitle": "Durand household — BRS land lease fee",
         "rows": [
-          { "label": "Proof of identity", "status": "Accepted", "color": "success" },
-          { "label": "Signed workshop charter", "status": "Pending", "color": "warning" },
-          { "label": "Liability insurance", "status": "Accepted", "color": "success" }
+          {
+            "label": "Tax notice",
+            "status": "Accepted",
+            "color": "success"
+          },
+          {
+            "label": "Proof of income ceiling",
+            "status": "Pending",
+            "color": "warning"
+          },
+          {
+            "label": "Home insurance certificate",
+            "status": "Accepted",
+            "color": "success"
+          }
         ]
       },
       "federation": {
@@ -565,7 +704,7 @@
         ]
       },
       "fanfare": {
-        "subtitle": "Inès Lambert — Musician's dues",
+        "subtitle": "Inès Lambert — Instrument loan",
         "rows": [
           { "label": "Proof of identity", "status": "Accepted", "color": "success" },
           { "label": "Instrument loan authorization", "status": "Pending", "color": "warning" },
@@ -589,11 +728,26 @@
           { "label": "E-invoicing", "sub": "Chorus Pro", "status": "Coming soon", "color": "neutral" }
         ]
       },
-      "ateliers": {
+      "immobilier-solidaire": {
         "rows": [
-          { "label": "Pennylane", "sub": "Accounting", "status": "Connected", "color": "success" },
-          { "label": "Stripe", "sub": "Online payments", "status": "Connected", "color": "success" },
-          { "label": "HelloAsso", "sub": "Memberships", "status": "Coming soon", "color": "neutral" }
+          {
+            "label": "Pennylane",
+            "sub": "Accounting",
+            "status": "Connected",
+            "color": "success"
+          },
+          {
+            "label": "Stripe",
+            "sub": "SEPA direct debit",
+            "status": "Connected",
+            "color": "success"
+          },
+          {
+            "label": "SuperPDP",
+            "sub": "E-invoicing",
+            "status": "Soon",
+            "color": "neutral"
+          }
         ]
       },
       "federation": {
@@ -625,7 +779,7 @@
       "status": "Sent",
       "tiers-lieux": { "receiptLabel": "Tax receipt", "receipt": "Receipt #2024-118", "donor": "Julie Marchand", "amount": "€80" },
       "cooperatives": { "receiptLabel": "Donation receipt", "receipt": "#2024-118", "donor": "Camille Roussel", "amount": "€150" },
-      "ateliers": { "receiptLabel": "Tax receipt", "receipt": "Receipt #2024-118", "donor": "Hugo Lefèvre", "amount": "€50" },
+      "immobilier-solidaire": { "receiptLabel": "Tax receipt", "receipt": "Receipt #2026-042", "donor": "Camille Roux", "amount": "€100" },
       "federation": { "receiptLabel": "Tax receipt", "receipt": "Receipt #2024-118", "donor": "Sami Benyahia", "amount": "€70" },
       "creche": { "receiptLabel": "Tax receipt", "receipt": "Receipt #2024-118", "donor": "Karim Haddad", "amount": "€100" },
       "fanfare": { "receiptLabel": "Tax receipt", "receipt": "Receipt #2024-118", "donor": "Pauline Girard", "amount": "€60" }
@@ -651,13 +805,13 @@
         "rowBefore": "€60 / quarter",
         "rowAfter": "€48 (last quarter)"
       },
-      "ateliers": {
-        "subtitle": "Supplies (wood, glue, varnish) — Les Mains Vertes Workshop",
-        "provisioned": "€300 / month",
-        "regularized": "€260 / month",
-        "rowLabel": "Marie Petit — average usage",
-        "rowBefore": "€15 / month",
-        "rowAfter": "€11 (last month)"
+      "immobilier-solidaire": {
+        "subtitle": "Co-ownership charges — Les Tilleuls residence",
+        "provisioned": "€1,800 / month",
+        "regularized": "€1,650 / month",
+        "rowLabel": "Durand household — 3-room home",
+        "rowBefore": "€45 / month",
+        "rowAfter": "€41 (last month)"
       },
       "federation": {
         "subtitle": "Federation liability insurance — French Multisport Federation",
@@ -708,14 +862,14 @@
         "rowBefore": "€60 / year",
         "rowAfter": "€61.40 / year"
       },
-      "ateliers": {
-        "subtitle": "Subscriptions — Les Mains Vertes Workshop",
-        "index": "INSEE consumer price index (+2.4%)",
-        "before": "€2,100 / month",
-        "after": "€2,150 / month",
-        "rowLabel": "Marie Petit — subscription",
-        "rowBefore": "€35 / month",
-        "rowAfter": "€35.84 / month"
+      "immobilier-solidaire": {
+        "subtitle": "BRS fees — Terres Communes Land Trust",
+        "index": "Rent reference index (+2.2%)",
+        "before": "€7,560 / month",
+        "after": "€7,726 / month",
+        "rowLabel": "Durand household — fee",
+        "rowBefore": "€180 / month",
+        "rowAfter": "€184 / month"
       },
       "federation": {
         "subtitle": "Federation dues — French Multisport Federation",
@@ -763,12 +917,21 @@
           { "label": "Cascade — Bord de Seine Cooperative", "amount": "€1,450 / month" }
         ]
       },
-      "ateliers": {
-        "root": "Shared workshop network",
+      "immobilier-solidaire": {
+        "root": "Network of community land trusts",
         "rows": [
-          { "label": "Cascade — Les Mains Vertes Workshop", "amount": "€860 / month" },
-          { "label": "Cascade — Canal Workshop", "amount": "€540 / month" },
-          { "label": "Cascade — Belleville Workshop", "amount": "€410 / month" }
+          {
+            "label": "Cascade — Terres Communes Land Trust",
+            "amount": "€7,560 / month"
+          },
+          {
+            "label": "Cascade — Val de Loire Land Trust",
+            "amount": "€4,200 / month"
+          },
+          {
+            "label": "Cascade — Atlantic Coast Land Trust",
+            "amount": "€3,150 / month"
+          }
         ]
       },
       "federation": {
@@ -804,7 +967,7 @@
       "autoAdjusted": "Automatically adjusted",
       "tiers-lieux": { "purpose": "Common charges for the month", "objective": "€1,200", "contributors": "12", "perPerson": "€100" },
       "cooperatives": { "purpose": "Annual mutualization fund", "objective": "€3,400", "contributors": "34", "perPerson": "€100" },
-      "ateliers": { "purpose": "Supplies for the month", "objective": "€540", "contributors": "27", "perPerson": "€20" },
+      "immobilier-solidaire": { "purpose": "Residence works fund", "objective": "€2,400", "contributors": "42", "perPerson": "€57" },
       "federation": { "purpose": "Pooled funding for a shared sports coach", "objective": "€24,000", "contributors": "38", "perPerson": "€632" },
       "creche": { "purpose": "Shared position for the month", "objective": "€1,600", "contributors": "16", "perPerson": "€100" },
       "fanfare": { "purpose": "Rehearsal room rental for the quarter", "objective": "€560", "contributors": "28", "perPerson": "€20" }
