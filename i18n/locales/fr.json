@@ -1012,8 +1012,7 @@
       "copy": "Copier le message",
       "copied": "Message copié",
       "privacyTitle": "Pas de données personnelles",
-      "privacy": "L'assistant n'est pas géré par Cascade. N'y collez jamais les données de vos contributeurs : noms, e-mails, adresses, IBAN, montants.",
-      "disclaimer": "Les réponses de l'assistant sont une aide, pas une réponse officielle de Cascade. Une question sans réponse, un doute ou un bug : écrivez-nous à"
+      "privacy": "L'assistant n'est pas géré par Cascade. N'y collez jamais les données de vos contributeurs : noms, e-mails, adresses, IBAN, montants."
     },
     "seoSuffix": "Aide Cascade",
     "breadcrumbRoot": "Aide",

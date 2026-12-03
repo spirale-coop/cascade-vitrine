@@ -73,11 +73,6 @@ async function copyPrompt() {
         :title="t('aide.ia.privacyTitle')"
         :description="t('aide.ia.privacy')"
       />
-
-      <p class="mt-4 text-xs text-pretty text-muted">
-        {{ t('aide.ia.disclaimer') }}
-        <ULink to="mailto:bonjour@cascade.coop" class="font-medium text-primary">bonjour@cascade.coop</ULink>.
-      </p>
     </template>
   </UModal>
 </template>

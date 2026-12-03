@@ -1012,8 +1012,7 @@
       "copy": "Copy the message",
       "copied": "Message copied",
       "privacyTitle": "No personal data",
-      "privacy": "The assistant is not run by Cascade. Never paste your contributors' data into it: names, emails, addresses, IBANs, amounts.",
-      "disclaimer": "The assistant's answers are help, not an official answer from Cascade. A question it can't answer, a doubt or a bug: write to us at"
+      "privacy": "The assistant is not run by Cascade. Never paste your contributors' data into it: names, emails, addresses, IBANs, amounts."
     },
     "seoSuffix": "Cascade Help",
     "breadcrumbRoot": "Help",
