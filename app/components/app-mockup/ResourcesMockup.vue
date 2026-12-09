@@ -1,7 +1,7 @@
 <script setup lang="ts">
 const { t, tm, rt } = useI18n()
 const scenario = useFeatureScenario()
-const data = computed(() => resolveI18nMessages<{ subtitle: string, rows: { name: string, unit: string, qty: string, price: string, occupation: string }[] }>(tm(`mockups.resourcesMockup.${scenario.value}`), rt))
+const data = computed(() => resolveI18nMessages<{ subtitle: string, rows: { name: string, availability: string, count: string }[] }>(tm(`mockups.resourcesMockup.${scenario.value}`), rt))
 </script>
 
 <template>
@@ -24,19 +24,17 @@ const data = computed(() => resolveI18nMessages<{ subtitle: string, rows: { name
           <thead class="bg-elevated/50 text-xs text-muted">
             <tr>
               <th class="px-3 py-2 font-medium">{{ t('mockups.resourcesMockup.columnResource') }}</th>
-              <th class="hidden px-3 py-2 font-medium sm:table-cell">{{ t('mockups.resourcesMockup.columnQuantity') }}</th>
-              <th class="px-3 py-2 font-medium">{{ t('mockups.resourcesMockup.columnPrice') }}</th>
-              <th class="px-3 py-2 font-medium">{{ t('mockups.resourcesMockup.columnOccupation') }}</th>
+              <th class="px-3 py-2 font-medium">{{ t('mockups.resourcesMockup.columnAvailability') }}</th>
+              <th class="px-3 py-2 text-right font-medium">{{ t('mockups.resourcesMockup.columnCount') }}</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-default">
             <tr v-for="row in data.rows" :key="row.name">
               <td class="px-3 py-2.5 font-medium text-highlighted">{{ row.name }}</td>
-              <td class="hidden px-3 py-2.5 text-muted sm:table-cell">{{ row.qty }} × {{ row.unit }}</td>
-              <td class="px-3 py-2.5 text-muted">{{ row.price }}</td>
               <td class="px-3 py-2.5">
-                <UBadge color="primary" variant="subtle" size="sm">{{ row.occupation }}</UBadge>
+                <UBadge color="neutral" variant="subtle" size="sm">{{ row.availability }}</UBadge>
               </td>
+              <td class="px-3 py-2.5 text-right text-muted">{{ row.count }}</td>
             </tr>
           </tbody>
         </table>

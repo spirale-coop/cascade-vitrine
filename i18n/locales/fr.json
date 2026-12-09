@@ -49,66 +49,187 @@
       "description": "Infrastructure numérique pour la gestion collective de ressources — contrats, contributions, facturation, paiements."
     },
     "pilotageMockup": {
-      "windowTitle": "Pilotage",
-      "chartCaption": "Contributions perçues — 6 derniers mois",
+      "windowTitle": "Tableau de bord",
+      "monthTitle": "Contributions du mois (HT)",
+      "todoTitle": "À faire",
       "tiers-lieux": {
         "stats": [
-          { "label": "Ressources actives", "value": "12" },
-          { "label": "Taux d’occupation", "value": "92 %" },
-          { "label": "Contributions / mois", "value": "4 280 €" },
-          { "label": "Factures en attente", "value": "2" }
+          {
+            "label": "Attendu",
+            "value": "4 280 €"
+          },
+          {
+            "label": "Facturé",
+            "value": "3 940 €"
+          },
+          {
+            "label": "Payé",
+            "value": "3 600 €"
+          },
+          {
+            "label": "Reste à encaisser",
+            "value": "680 €"
+          }
+        ],
+        "todo": [
+          {
+            "count": "2",
+            "label": "contrats à contre-signer"
+          },
+          {
+            "count": "3",
+            "label": "contributions à facturer"
+          }
         ]
       },
       "cooperatives": {
         "stats": [
-          { "label": "Coopérateurs actifs", "value": "34" },
-          { "label": "Taux de participation", "value": "88 %" },
-          { "label": "Parts sociales collectées", "value": "1 950 €" },
-          { "label": "Factures en attente", "value": "3" }
+          {
+            "label": "Attendu",
+            "value": "1 950 €"
+          },
+          {
+            "label": "Facturé",
+            "value": "1 950 €"
+          },
+          {
+            "label": "Payé",
+            "value": "1 700 €"
+          },
+          {
+            "label": "Reste à encaisser",
+            "value": "250 €"
+          }
+        ],
+        "todo": [
+          {
+            "count": "2",
+            "label": "paiements échoués"
+          },
+          {
+            "count": "1",
+            "label": "contribution partiellement payée"
+          }
         ]
       },
       "immobilier-solidaire": {
         "stats": [
           {
-            "label": "Logements en BRS",
-            "value": "42"
-          },
-          {
-            "label": "Ménages à jour",
-            "value": "95 %"
-          },
-          {
-            "label": "Redevances / mois",
+            "label": "Attendu",
             "value": "7 560 €"
           },
           {
-            "label": "Factures à émettre",
-            "value": "3"
+            "label": "Facturé",
+            "value": "7 560 €"
+          },
+          {
+            "label": "Payé",
+            "value": "7 185 €"
+          },
+          {
+            "label": "Reste à encaisser",
+            "value": "375 €"
+          }
+        ],
+        "todo": [
+          {
+            "count": "3",
+            "label": "contributions à facturer"
+          },
+          {
+            "count": "2",
+            "label": "mandats SEPA à renseigner"
           }
         ]
       },
       "federation": {
         "stats": [
-          { "label": "Sections actives", "value": "38" },
-          { "label": "Taux de renouvellement", "value": "91 %" },
-          { "label": "Cotisations / an", "value": "14 250 €" },
-          { "label": "Factures en attente", "value": "4" }
+          {
+            "label": "Attendu",
+            "value": "5 200 €"
+          },
+          {
+            "label": "Facturé",
+            "value": "4 800 €"
+          },
+          {
+            "label": "Payé",
+            "value": "4 100 €"
+          },
+          {
+            "label": "Reste à encaisser",
+            "value": "1 100 €"
+          }
+        ],
+        "todo": [
+          {
+            "count": "5",
+            "label": "contrats à envoyer"
+          },
+          {
+            "count": "2",
+            "label": "contrats à contre-signer"
+          }
         ]
       },
       "creche": {
         "stats": [
-          { "label": "Familles actives", "value": "16" },
-          { "label": "Taux d’occupation", "value": "94 %" },
-          { "label": "Contributions / mois", "value": "6 100 €" },
-          { "label": "Factures en attente", "value": "1" }
+          {
+            "label": "Attendu",
+            "value": "7 680 €"
+          },
+          {
+            "label": "Facturé",
+            "value": "7 680 €"
+          },
+          {
+            "label": "Payé",
+            "value": "7 200 €"
+          },
+          {
+            "label": "Reste à encaisser",
+            "value": "480 €"
+          }
+        ],
+        "todo": [
+          {
+            "count": "1",
+            "label": "paiement échoué"
+          },
+          {
+            "count": "2",
+            "label": "mandats SEPA à renseigner"
+          }
         ]
       },
       "fanfare": {
         "stats": [
-          { "label": "Musiciens actifs", "value": "28" },
-          { "label": "Taux d’usage du local", "value": "83 %" },
-          { "label": "Contributions / mois", "value": "540 €" },
-          { "label": "Factures en attente", "value": "2" }
+          {
+            "label": "Attendu",
+            "value": "2 520 €"
+          },
+          {
+            "label": "Facturé",
+            "value": "2 520 €"
+          },
+          {
+            "label": "Payé",
+            "value": "2 160 €"
+          },
+          {
+            "label": "Reste à encaisser",
+            "value": "360 €"
+          }
+        ],
+        "todo": [
+          {
+            "count": "4",
+            "label": "contributions à facturer"
+          },
+          {
+            "count": "1",
+            "label": "contribution partiellement payée"
+          }
         ]
       }
     },
@@ -119,7 +240,7 @@
         "subtitle": "Désignation : Redevance d'occupation",
         "rules": [
           { "label": "Récurrence", "value": "Récurrent — mensuel" },
-          { "label": "Montant de contribution", "value": "Fixé par le gérant" },
+          { "label": "Montant de contribution", "value": "Par souscription" },
           { "label": "Mode d'envoi", "value": "Facture — automatique, 5 jours avant" },
           { "label": "Moyen de paiement", "value": "Prélèvement SEPA" },
           { "label": "Mode d'adhésion", "value": "Contrat" }
@@ -129,11 +250,11 @@
         "title": "Part sociale coopérateur",
         "subtitle": "Désignation : Souscription de parts sociales",
         "rules": [
-          { "label": "Récurrence", "value": "Permanent (sans échéance)" },
-          { "label": "Montant de contribution", "value": "Fixé dans le modèle — 50 €" },
+          { "label": "Récurrence", "value": "Permanent" },
+          { "label": "Montant de contribution", "value": "Tarif unique — 50 €" },
           { "label": "Mode d'envoi", "value": "Facture — émise à la main" },
           { "label": "Moyen de paiement", "value": "Virement SEPA" },
-          { "label": "Mode d'adhésion", "value": "Adhésion sous conditions" }
+          { "label": "Mode d'adhésion", "value": "Conditions" }
         ]
       },
       "immobilier-solidaire": {
@@ -146,7 +267,7 @@
           },
           {
             "label": "Montant de contribution",
-            "value": "Fixé par le gérant"
+            "value": "Par souscription"
           },
           {
             "label": "Mode d'envoi",
@@ -167,7 +288,7 @@
         "subtitle": "Désignation : Cotisation de section",
         "rules": [
           { "label": "Récurrence", "value": "Ponctuel" },
-          { "label": "Montant de contribution", "value": "Fixé par le gérant" },
+          { "label": "Montant de contribution", "value": "Par souscription" },
           { "label": "Mode d'envoi", "value": "Facture — émise à la main" },
           { "label": "Moyen de paiement", "value": "Virement SEPA" },
           { "label": "Mode d'adhésion", "value": "Contrat" }
@@ -178,7 +299,7 @@
         "subtitle": "Désignation : Participation familiale",
         "rules": [
           { "label": "Récurrence", "value": "Récurrent — mensuel" },
-          { "label": "Montant de contribution", "value": "Fixé par le gérant" },
+          { "label": "Montant de contribution", "value": "Par souscription" },
           { "label": "Mode d'envoi", "value": "Facture — automatique, 7 jours avant" },
           { "label": "Moyen de paiement", "value": "Prélèvement SEPA" },
           { "label": "Mode d'adhésion", "value": "Contrat" }
@@ -189,10 +310,10 @@
         "subtitle": "Désignation : Cotisation de musicien",
         "rules": [
           { "label": "Récurrence", "value": "Ponctuel" },
-          { "label": "Montant de contribution", "value": "Fixé dans le modèle — 90 €" },
+          { "label": "Montant de contribution", "value": "Tarif unique — 90 €" },
           { "label": "Mode d'envoi", "value": "Facture — automatique, 15 jours avant" },
           { "label": "Moyen de paiement", "value": "Chèque" },
-          { "label": "Mode d'adhésion", "value": "Adhésion simple" }
+          { "label": "Mode d'adhésion", "value": "Sans signature" }
         ]
       }
     },
@@ -270,75 +391,128 @@
     },
     "resourcesMockup": {
       "windowTitle": "Ressources",
-      "title": "Ressources",
-      "columnResource": "Ressource",
-      "columnQuantity": "Quantité",
-      "columnPrice": "Prix unitaire",
-      "columnOccupation": "Occupation",
+      "title": "Types de ressources",
+      "columnResource": "Type de ressources",
+      "columnAvailability": "Disponibilité",
+      "columnCount": "Ressources",
       "tiers-lieux": {
-        "subtitle": "Bâtiment « Les petits voisins » — 3 types actifs",
+        "subtitle": "Bâtiment « Les petits voisins » — 3 types en service",
         "rows": [
-          { "name": "Bureaux privatifs", "unit": "Bureau", "qty": "8", "price": "340 € / mois", "occupation": "92 %" },
-          { "name": "Places de parking", "unit": "Place", "qty": "15", "price": "45 € / mois", "occupation": "73 %" },
-          { "name": "Casiers de stockage", "unit": "Casier", "qty": "22", "price": "12 € / mois", "occupation": "86 %" }
+          {
+            "name": "Bureaux privatifs",
+            "availability": "Exclusive",
+            "count": "8"
+          },
+          {
+            "name": "Salles de réunion",
+            "availability": "Exclusive",
+            "count": "3"
+          },
+          {
+            "name": "Espace de coworking",
+            "availability": "Capacité",
+            "count": "2"
+          }
         ]
       },
       "cooperatives": {
-        "subtitle": "Coopérative Lieux Vivants — 3 types actifs",
+        "subtitle": "Coopérative Lieux Vivants — 3 types en service",
         "rows": [
-          { "name": "Ateliers de production", "unit": "Atelier", "qty": "6", "price": "210 € / mois", "occupation": "88 %" },
-          { "name": "Salles de réunion", "unit": "Salle", "qty": "3", "price": "25 € / demi-jour", "occupation": "64 %" },
-          { "name": "Matériel partagé", "unit": "Kit", "qty": "12", "price": "8 € / session", "occupation": "77 %" }
+          {
+            "name": "Ateliers de production",
+            "availability": "Exclusive",
+            "count": "6"
+          },
+          {
+            "name": "Salles de réunion",
+            "availability": "Exclusive",
+            "count": "3"
+          },
+          {
+            "name": "Matériel partagé",
+            "availability": "Illimitée",
+            "count": "12"
+          }
         ]
       },
       "immobilier-solidaire": {
-        "subtitle": "Résidence Les Tilleuls — 3 types actifs",
+        "subtitle": "Résidence Les Tilleuls — 3 types en service",
         "rows": [
           {
             "name": "Logements T2",
-            "unit": "Logement",
-            "qty": "12",
-            "price": "150 € / mois",
-            "occupation": "100 %"
+            "availability": "Exclusive",
+            "count": "12"
           },
           {
             "name": "Logements T3",
-            "unit": "Logement",
-            "qty": "20",
-            "price": "180 € / mois",
-            "occupation": "95 %"
+            "availability": "Exclusive",
+            "count": "20"
           },
           {
             "name": "Logements T4",
-            "unit": "Logement",
-            "qty": "10",
-            "price": "210 € / mois",
-            "occupation": "90 %"
+            "availability": "Exclusive",
+            "count": "10"
           }
         ]
       },
       "federation": {
-        "subtitle": "Fédération Française Multisports — 3 types actifs",
+        "subtitle": "Fédération Française Multisports — 3 types en service",
         "rows": [
-          { "name": "Salle de formation", "unit": "Salle", "qty": "2", "price": "40 € / demi-jour", "occupation": "70 %" },
-          { "name": "Véhicule utilitaire partagé", "unit": "Véhicule", "qty": "1", "price": "25 € / jour", "occupation": "82 %" },
-          { "name": "Matériel événementiel", "unit": "Kit", "qty": "15", "price": "10 € / jour", "occupation": "65 %" }
+          {
+            "name": "Salles de formation",
+            "availability": "Capacité",
+            "count": "2"
+          },
+          {
+            "name": "Véhicule utilitaire partagé",
+            "availability": "Exclusive",
+            "count": "1"
+          },
+          {
+            "name": "Matériel événementiel",
+            "availability": "Illimitée",
+            "count": "15"
+          }
         ]
       },
       "creche": {
-        "subtitle": "Crèche « Les petits fripons » — 3 types actifs",
+        "subtitle": "Crèche « Les petits fripons » — 3 types en service",
         "rows": [
-          { "name": "Places d’accueil", "unit": "Place", "qty": "16", "price": "480 € / mois", "occupation": "94 %" },
-          { "name": "Créneaux de garde partagée", "unit": "Créneau", "qty": "12", "price": "15 € / demi-jour", "occupation": "77 %" },
-          { "name": "Matériel de puériculture", "unit": "Kit", "qty": "8", "price": "5 € / mois", "occupation": "62 %" }
+          {
+            "name": "Sections d’accueil",
+            "availability": "Capacité",
+            "count": "3"
+          },
+          {
+            "name": "Salle de motricité",
+            "availability": "Exclusive",
+            "count": "1"
+          },
+          {
+            "name": "Matériel de puériculture",
+            "availability": "Illimitée",
+            "count": "8"
+          }
         ]
       },
       "fanfare": {
-        "subtitle": "Fanfare du Faubourg — 3 types actifs",
+        "subtitle": "Fanfare du Faubourg — 3 types en service",
         "rows": [
-          { "name": "Local de répétition", "unit": "Créneau", "qty": "6", "price": "20 € / soirée", "occupation": "83 %" },
-          { "name": "Instruments du parc commun", "unit": "Instrument", "qty": "14", "price": "8 € / mois", "occupation": "71 %" },
-          { "name": "Casiers de rangement", "unit": "Casier", "qty": "18", "price": "4 € / mois", "occupation": "89 %" }
+          {
+            "name": "Locaux de répétition",
+            "availability": "Exclusive",
+            "count": "2"
+          },
+          {
+            "name": "Instruments du parc commun",
+            "availability": "Exclusive",
+            "count": "14"
+          },
+          {
+            "name": "Casiers de rangement",
+            "availability": "Exclusive",
+            "count": "18"
+          }
         ]
       }
     },
@@ -349,7 +523,7 @@
       "columns": {
         "occupant": "Contributeur",
         "model": "Modèle de souscription",
-        "contribution": "Montant",
+        "contribution": "Montant HT",
         "status": "Statut"
       },
       "tiers-lieux": {

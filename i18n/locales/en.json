@@ -49,66 +49,187 @@
       "description": "Digital infrastructure for the collective management of resources — contracts, contributions, invoicing, payments."
     },
     "pilotageMockup": {
-      "windowTitle": "Oversight",
-      "chartCaption": "Contributions received — last 6 months",
+      "windowTitle": "Dashboard",
+      "monthTitle": "This month's contributions (excl. VAT)",
+      "todoTitle": "To do",
       "tiers-lieux": {
         "stats": [
-          { "label": "Active resources", "value": "12" },
-          { "label": "Occupancy rate", "value": "92%" },
-          { "label": "Contributions / month", "value": "€4,280" },
-          { "label": "Pending invoices", "value": "2" }
+          {
+            "label": "Expected",
+            "value": "€4,280"
+          },
+          {
+            "label": "Invoiced",
+            "value": "€3,940"
+          },
+          {
+            "label": "Paid",
+            "value": "€3,600"
+          },
+          {
+            "label": "Still to collect",
+            "value": "€680"
+          }
+        ],
+        "todo": [
+          {
+            "count": "2",
+            "label": "contracts to countersign"
+          },
+          {
+            "count": "3",
+            "label": "contributions to invoice"
+          }
         ]
       },
       "cooperatives": {
         "stats": [
-          { "label": "Active co-op members", "value": "34" },
-          { "label": "Participation rate", "value": "88%" },
-          { "label": "Membership shares collected", "value": "€1,950" },
-          { "label": "Pending invoices", "value": "3" }
+          {
+            "label": "Expected",
+            "value": "€1,950"
+          },
+          {
+            "label": "Invoiced",
+            "value": "€1,950"
+          },
+          {
+            "label": "Paid",
+            "value": "€1,700"
+          },
+          {
+            "label": "Still to collect",
+            "value": "€250"
+          }
+        ],
+        "todo": [
+          {
+            "count": "2",
+            "label": "failed payments"
+          },
+          {
+            "count": "1",
+            "label": "partially paid contribution"
+          }
         ]
       },
       "immobilier-solidaire": {
         "stats": [
           {
-            "label": "Homes under BRS lease",
-            "value": "42"
-          },
-          {
-            "label": "Households up to date",
-            "value": "95%"
-          },
-          {
-            "label": "Fees / month",
+            "label": "Expected",
             "value": "€7,560"
           },
           {
-            "label": "Invoices to issue",
-            "value": "3"
+            "label": "Invoiced",
+            "value": "€7,560"
+          },
+          {
+            "label": "Paid",
+            "value": "€7,185"
+          },
+          {
+            "label": "Still to collect",
+            "value": "€375"
+          }
+        ],
+        "todo": [
+          {
+            "count": "3",
+            "label": "contributions to invoice"
+          },
+          {
+            "count": "2",
+            "label": "SEPA mandates to collect"
           }
         ]
       },
       "federation": {
         "stats": [
-          { "label": "Active sections", "value": "38" },
-          { "label": "Renewal rate", "value": "91%" },
-          { "label": "Dues / year", "value": "€14,250" },
-          { "label": "Pending invoices", "value": "4" }
+          {
+            "label": "Expected",
+            "value": "€5,200"
+          },
+          {
+            "label": "Invoiced",
+            "value": "€4,800"
+          },
+          {
+            "label": "Paid",
+            "value": "€4,100"
+          },
+          {
+            "label": "Still to collect",
+            "value": "€1,100"
+          }
+        ],
+        "todo": [
+          {
+            "count": "5",
+            "label": "contracts to send"
+          },
+          {
+            "count": "2",
+            "label": "contracts to countersign"
+          }
         ]
       },
       "creche": {
         "stats": [
-          { "label": "Active families", "value": "16" },
-          { "label": "Occupancy rate", "value": "94%" },
-          { "label": "Contributions / month", "value": "€6,100" },
-          { "label": "Pending invoices", "value": "1" }
+          {
+            "label": "Expected",
+            "value": "€7,680"
+          },
+          {
+            "label": "Invoiced",
+            "value": "€7,680"
+          },
+          {
+            "label": "Paid",
+            "value": "€7,200"
+          },
+          {
+            "label": "Still to collect",
+            "value": "€480"
+          }
+        ],
+        "todo": [
+          {
+            "count": "1",
+            "label": "failed payment"
+          },
+          {
+            "count": "2",
+            "label": "SEPA mandates to collect"
+          }
         ]
       },
       "fanfare": {
         "stats": [
-          { "label": "Active musicians", "value": "28" },
-          { "label": "Rehearsal room usage rate", "value": "83%" },
-          { "label": "Contributions / month", "value": "€540" },
-          { "label": "Pending invoices", "value": "2" }
+          {
+            "label": "Expected",
+            "value": "€2,520"
+          },
+          {
+            "label": "Invoiced",
+            "value": "€2,520"
+          },
+          {
+            "label": "Paid",
+            "value": "€2,160"
+          },
+          {
+            "label": "Still to collect",
+            "value": "€360"
+          }
+        ],
+        "todo": [
+          {
+            "count": "4",
+            "label": "contributions to invoice"
+          },
+          {
+            "count": "1",
+            "label": "partially paid contribution"
+          }
         ]
       }
     },
@@ -119,7 +240,7 @@
         "subtitle": "Designation: Occupancy fee",
         "rules": [
           { "label": "Recurrence", "value": "Recurring — monthly" },
-          { "label": "Contribution amount", "value": "Set by the manager" },
+          { "label": "Contribution amount", "value": "Per subscription" },
           { "label": "Sending method", "value": "Invoice — automatic, 5 days before" },
           { "label": "Payment method", "value": "SEPA direct debit" },
           { "label": "Membership mode", "value": "Contract" }
@@ -129,11 +250,11 @@
         "title": "Cooperative member share",
         "subtitle": "Designation: Member share subscription",
         "rules": [
-          { "label": "Recurrence", "value": "Permanent (no end date)" },
-          { "label": "Contribution amount", "value": "Set in the model — €50" },
+          { "label": "Recurrence", "value": "Permanent" },
+          { "label": "Contribution amount", "value": "Single price — €50" },
           { "label": "Sending method", "value": "Invoice — issued by hand" },
           { "label": "Payment method", "value": "SEPA bank transfer" },
-          { "label": "Membership mode", "value": "Membership by agreeing to terms" }
+          { "label": "Membership mode", "value": "Terms" }
         ]
       },
       "immobilier-solidaire": {
@@ -146,7 +267,7 @@
           },
           {
             "label": "Contribution amount",
-            "value": "Set by the manager"
+            "value": "Per subscription"
           },
           {
             "label": "Sending method",
@@ -167,7 +288,7 @@
         "subtitle": "Designation: Section dues",
         "rules": [
           { "label": "Recurrence", "value": "One-time" },
-          { "label": "Contribution amount", "value": "Set by the manager" },
+          { "label": "Contribution amount", "value": "Per subscription" },
           { "label": "Sending method", "value": "Invoice — issued by hand" },
           { "label": "Payment method", "value": "SEPA bank transfer" },
           { "label": "Membership mode", "value": "Contract" }
@@ -178,7 +299,7 @@
         "subtitle": "Designation: Family contribution",
         "rules": [
           { "label": "Recurrence", "value": "Recurring — monthly" },
-          { "label": "Contribution amount", "value": "Set by the manager" },
+          { "label": "Contribution amount", "value": "Per subscription" },
           { "label": "Sending method", "value": "Invoice — automatic, 7 days before" },
           { "label": "Payment method", "value": "SEPA direct debit" },
           { "label": "Membership mode", "value": "Contract" }
@@ -189,10 +310,10 @@
         "subtitle": "Designation: Musician's dues",
         "rules": [
           { "label": "Recurrence", "value": "One-time" },
-          { "label": "Contribution amount", "value": "Set in the model — €90" },
+          { "label": "Contribution amount", "value": "Single price — €90" },
           { "label": "Sending method", "value": "Invoice — automatic, 15 days before" },
           { "label": "Payment method", "value": "Cheque" },
-          { "label": "Membership mode", "value": "Simple membership" }
+          { "label": "Membership mode", "value": "No signature" }
         ]
       }
     },
@@ -270,75 +391,128 @@
     },
     "resourcesMockup": {
       "windowTitle": "Resources",
-      "title": "Resources",
-      "columnResource": "Resource",
-      "columnQuantity": "Quantity",
-      "columnPrice": "Unit price",
-      "columnOccupation": "Occupancy",
+      "title": "Resource types",
+      "columnResource": "Resource type",
+      "columnAvailability": "Availability",
+      "columnCount": "Resources",
       "tiers-lieux": {
-        "subtitle": "Building \"Les petits voisins\" — 3 active types",
+        "subtitle": "Building \"Les petits voisins\" — 3 types in service",
         "rows": [
-          { "name": "Private offices", "unit": "Office", "qty": "8", "price": "340 € / month", "occupation": "92 %" },
-          { "name": "Parking spaces", "unit": "Space", "qty": "15", "price": "45 € / month", "occupation": "73 %" },
-          { "name": "Storage lockers", "unit": "Locker", "qty": "22", "price": "12 € / month", "occupation": "86 %" }
+          {
+            "name": "Private offices",
+            "availability": "Exclusive",
+            "count": "8"
+          },
+          {
+            "name": "Meeting rooms",
+            "availability": "Exclusive",
+            "count": "3"
+          },
+          {
+            "name": "Coworking space",
+            "availability": "Capacity",
+            "count": "2"
+          }
         ]
       },
       "cooperatives": {
-        "subtitle": "Lieux Vivants Cooperative — 3 active types",
+        "subtitle": "Lieux Vivants Cooperative — 3 types in service",
         "rows": [
-          { "name": "Production workshops", "unit": "Workshop", "qty": "6", "price": "210 € / month", "occupation": "88 %" },
-          { "name": "Meeting rooms", "unit": "Room", "qty": "3", "price": "25 € / half-day", "occupation": "64 %" },
-          { "name": "Shared equipment", "unit": "Kit", "qty": "12", "price": "8 € / session", "occupation": "77 %" }
+          {
+            "name": "Production workshops",
+            "availability": "Exclusive",
+            "count": "6"
+          },
+          {
+            "name": "Meeting rooms",
+            "availability": "Exclusive",
+            "count": "3"
+          },
+          {
+            "name": "Shared equipment",
+            "availability": "Unlimited",
+            "count": "12"
+          }
         ]
       },
       "immobilier-solidaire": {
-        "subtitle": "Les Tilleuls residence — 3 active types",
+        "subtitle": "Les Tilleuls residence — 3 types in service",
         "rows": [
           {
             "name": "2-room homes",
-            "unit": "Home",
-            "qty": "12",
-            "price": "150 € / month",
-            "occupation": "100 %"
+            "availability": "Exclusive",
+            "count": "12"
           },
           {
             "name": "3-room homes",
-            "unit": "Home",
-            "qty": "20",
-            "price": "180 € / month",
-            "occupation": "95 %"
+            "availability": "Exclusive",
+            "count": "20"
           },
           {
             "name": "4-room homes",
-            "unit": "Home",
-            "qty": "10",
-            "price": "210 € / month",
-            "occupation": "90 %"
+            "availability": "Exclusive",
+            "count": "10"
           }
         ]
       },
       "federation": {
-        "subtitle": "French Multisport Federation — 3 active types",
+        "subtitle": "French Multisport Federation — 3 types in service",
         "rows": [
-          { "name": "Training room", "unit": "Room", "qty": "2", "price": "40 € / half-day", "occupation": "70 %" },
-          { "name": "Shared utility vehicle", "unit": "Vehicle", "qty": "1", "price": "25 € / day", "occupation": "82 %" },
-          { "name": "Event equipment", "unit": "Kit", "qty": "15", "price": "10 € / day", "occupation": "65 %" }
+          {
+            "name": "Training rooms",
+            "availability": "Capacity",
+            "count": "2"
+          },
+          {
+            "name": "Shared utility van",
+            "availability": "Exclusive",
+            "count": "1"
+          },
+          {
+            "name": "Event equipment",
+            "availability": "Unlimited",
+            "count": "15"
+          }
         ]
       },
       "creche": {
-        "subtitle": "Daycare \"Les petits fripons\" — 3 active types",
+        "subtitle": "Daycare \"Les petits fripons\" — 3 types in service",
         "rows": [
-          { "name": "Childcare spots", "unit": "Spot", "qty": "16", "price": "480 € / month", "occupation": "94 %" },
-          { "name": "Shared care slots", "unit": "Slot", "qty": "12", "price": "15 € / half-day", "occupation": "77 %" },
-          { "name": "Childcare equipment", "unit": "Kit", "qty": "8", "price": "5 € / month", "occupation": "62 %" }
+          {
+            "name": "Childcare groups",
+            "availability": "Capacity",
+            "count": "3"
+          },
+          {
+            "name": "Movement room",
+            "availability": "Exclusive",
+            "count": "1"
+          },
+          {
+            "name": "Childcare equipment",
+            "availability": "Unlimited",
+            "count": "8"
+          }
         ]
       },
       "fanfare": {
-        "subtitle": "Faubourg Marching Band — 3 active types",
+        "subtitle": "Faubourg Marching Band — 3 types in service",
         "rows": [
-          { "name": "Rehearsal space", "unit": "Slot", "qty": "6", "price": "20 € / evening", "occupation": "83 %" },
-          { "name": "Shared instrument pool", "unit": "Instrument", "qty": "14", "price": "8 € / month", "occupation": "71 %" },
-          { "name": "Storage lockers", "unit": "Locker", "qty": "18", "price": "4 € / month", "occupation": "89 %" }
+          {
+            "name": "Rehearsal rooms",
+            "availability": "Exclusive",
+            "count": "2"
+          },
+          {
+            "name": "Shared instruments",
+            "availability": "Exclusive",
+            "count": "14"
+          },
+          {
+            "name": "Storage lockers",
+            "availability": "Exclusive",
+            "count": "18"
+          }
         ]
       }
     },
@@ -349,7 +523,7 @@
       "columns": {
         "occupant": "Contributor",
         "model": "Subscription model",
-        "contribution": "Amount",
+        "contribution": "Amount excl. VAT",
         "status": "Status"
       },
       "tiers-lieux": {
