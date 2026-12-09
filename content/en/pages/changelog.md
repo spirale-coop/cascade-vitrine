@@ -13,6 +13,88 @@ description: This document tracks the improvements and fixes made to the applica
 ::
 
 ::page-prose
+## 8 December 2026
+
+### Room booking: a resource on each subscription :changelog-tag{type="feature"}
+
+A subscription model can now be linked to a resource type (meeting rooms, coworking desks…). Each subscription of that model then carries a resource, chosen at creation or given in a "Resource" column of the bulk invitation. The subscription keeps a copy of the resource's characteristics at the time it was chosen: changing them later does not change what was agreed. Switching resources can trigger an amendment. The subscription list gains a "Resource" column and filter, and a resource's page lists its subscriptions.
+
+### No more double booking of the same resource :changelog-tag{type="feature"}
+
+A subscription that would exceed its resource's availability is refused, with the list of conflicting subscriptions: one at a time for an exclusive resource, up to N at once for a capacity of N. Back-to-back slots (2–5 pm then 5–7 pm) are still accepted. The check also applies to bulk invitations and when you reduce a type's availability or a resource's capacity.
+
+### Import resources from a CSV file :changelog-tag{type="feature"}
+
+To open a venue, create all its rooms or offices at once: download the resource type's CSV template, fill it in and import it. Each row is checked before the import, and nothing is created while a row has an error. Up to 1,000 resources per file.
+
+### People authorized to subscribe for a contributor :changelog-tag{type="feature"}
+
+Each contributor can carry a list of email addresses or domains (`@example.com`) authorized to subscribe on its behalf, valid for all its subscriptions. It is filled in when creating the subscription, on its page, by the contributor on their signing page, or in a bulk invitation column. It will be used by the upcoming self-service booking link.
+
+### Redesigned forms, menu and settings :changelog-tag{type="improvement"}
+
+The subscription model, subscription and cascade settings forms share one layout: a fixed bar with the steps and the number of fields left to fill in, choice cards with examples, help bubbles, and a confirmation before leaving a modified form. Some labels change: "Per subscription", "Single price", "No signature" and "Terms" replace "Set by the manager", "Set in the model", "Simple membership" and "Membership by agreeing to terms". The country now comes first in an organization's or contributor's details. In the menu, switching cascades is easier to spot, "Documents to review" and "Contribution gaps" always show with their count, and "My cascade" becomes "Cascade settings", where accounting is now turned on with a switch.
+
+## 7 December 2026
+
+### "Occupant list" export :changelog-tag{type="feature"}
+
+For a chosen month, the Exports screen produces an Excel file of each cascade's occupants (one tab per cascade): billing details, dates, amounts excl. and incl. VAT for the month and the previous month. A colour code flags arrivals, amount changes and departures. Useful while invoicing still happens in another tool.
+
+## 6 December 2026
+
+### Issued invoices and credit notes can no longer be altered :changelog-tag{type="improvement"}
+
+An issued invoice or credit note can no longer be edited or deleted, as regulations require: a mistake is corrected with a credit note, then a new invoice. The PDF is frozen at issue, and a cascade's prefix can no longer change once it has invoiced.
+
+### E-invoicing through Falco for Belgian organizations :changelog-tag{type="feature"}
+
+A Belgian organization can send its e-invoices through Falco instead of SuperPDP, and also pass them to its Horus accounting. The recipient is looked up in the Peppol directory before sending. An "E-invoice" filter in the contribution list finds invoices that were rejected, left as PDF only or flagged as an anomaly, whatever the operator.
+
+## 4 December 2026
+
+### Accounting export in FEC format :changelog-tag{type="feature"}
+
+The sales export offers the FEC format, read by most accounting software, next to the Pennylane file. It includes project and budget codes. Revenue and VAT account numbers must now start with at least 3 digits.
+
+### Amount still to collect in the subscription list :changelog-tag{type="feature"}
+
+Two sortable columns show, for each subscription, the amount still to collect excl. VAT on due contributions and the number of incomplete payments. The amount column switches to excl. VAT.
+
+### Lists: filters, date shortcuts and view tabs :changelog-tag{type="feature"}
+
+Filters are picked from a "Filter" menu and shown as chips that are easy to remove. Dates offer shortcuts (next 30 days, this month…). Contributions and subscriptions gain new filters and tabs with their count (To invoice, Failed payments, To countersign…). Each "To do" card on the dashboard opens the list on the matching tab.
+
+## 3 December 2026
+
+### Organizations based in Spain :changelog-tag{type="feature"}
+
+Spain is offered wherever a country is chosen: Spanish NIF and VAT numbers checked, Spanish IBANs and Spanish legal forms. A Spanish organization invoices as PDF, without e-invoicing for now.
+
+### Contributor pages and documents in Spanish :changelog-tag{type="feature"}
+
+Each organization now has a language, French or Spanish. For an organization in Spanish, everything the contributor sees follows that language: signing and SEPA mandate pages, contracts, invoices, credit notes and emails. The manager's screens stay in French.
+
+## 1 December 2026
+
+### A dashboard for the cascade :changelog-tag{type="feature"}
+
+The dashboard shows what is waiting for you (contracts to countersign, contributions to invoice, failed payments…), where the month's money stands (expected, invoiced, paid, still to collect) and the subscriptions ending within 30 days. An alert flags a Stripe account or billing details to complete.
+
+### Contribution gaps :changelog-tag{type="feature"}
+
+A new page lists contributions already invoiced or paid whose amount no longer matches the subscription, for example after a backdated amendment, with the cause of each gap. A button creates the contribution that settles it, or the credit note if it is negative.
+
+### Always the same cascade at sign-in :changelog-tag{type="fix"}
+
+A user attached to several cascades always lands on the oldest one, instead of one or the other at random.
+
+## 30 November 2026
+
+### Routing code for e-invoicing :changelog-tag{type="feature"}
+
+A French company that receives its e-invoices on a specific department can give its routing code, picked from the directory's list. The manager enters it on the subscription, or the contributor does before signing. The invoice is then sent to that department, and the code appears on the PDF.
+
 ## 29 November 2026
 
 ### Several bookings by the same contributor on a one-off model :changelog-tag{type="feature"}
