@@ -115,7 +115,7 @@ steps:
     status: available
   - icon: i-lucide-receipt-text
     label: Invoicing & accounting export
-    automation: Compliant invoice generated automatically before each due date, accounting export ready for Pennylane
+    automation: Compliant invoice generated automatically before each due date, accounting export for Pennylane or in FEC format
     status: available
   - icon: i-lucide-credit-card
     label: Payments
@@ -127,7 +127,7 @@ steps:
     status: available
   - icon: i-lucide-box
     label: Resource booking
-    automation: Describe your rooms and equipment, then let people book them by the day or by the hour
+    automation: Describe your rooms and equipment, attach them to subscriptions, with no double booking
     status: in-progress
   - icon: i-lucide-plug
     label: API connections

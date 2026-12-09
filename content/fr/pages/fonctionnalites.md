@@ -23,9 +23,10 @@ lots:
     mockup: subscription-model
     features:
       - 'Récurrence : ponctuelle (à la journée ou à l''heure), mensuelle ou permanente sans échéance (cycles hebdomadaire, trimestriel et annuel à venir)'
-      - 'Montant fixé par le gérant à chaque souscription, ou dans le modèle (prix HT ou gratuit)'
+      - 'Montant par souscription ou tarif unique fixé dans le modèle (prix HT ou gratuit)'
       - Facture envoyée par e-mail (simple notification par e-mail à venir)
-      - 'Adhésion par contrat, sous conditions ou simple, avec modèle de contrat et d''avenant'
+      - 'Signature d''un contrat, de conditions générales, ou adhésion sans signature, avec modèle de contrat et d''avenant'
+      - Lien vers un type de ressources (salles, bureaux…) pour les réservations
       - Reçu fiscal envoyé automatiquement une fois le don payé
     automation: Un seul modèle, appliqué automatiquement à chaque nouvelle souscription. Définissez autant de modèles différents que vous souhaitez.
   - icon: i-lucide-file-signature
@@ -35,6 +36,9 @@ lots:
     features:
       - Souscription à partir d'un modèle de souscription
       - Invitation en masse par import d'un fichier Excel
+      - Personnes autorisées à souscrire au nom d'un contributeur (adresses ou domaines)
+      - Reste à encaisser et paiements incomplets de chaque souscription
+      - Pages et documents du contributeur en français ou en espagnol
       - Signature électronique et pièces justificatives collectées à la signature
       - Historique complet des versions
     automation: Import en masse pour intégrer de gros volumes de souscripteurs d'un coup.
@@ -47,6 +51,7 @@ lots:
       - 'Conditions générales à signer en ligne, à la place du contrat : le contributeur les signe seul, sans contre-signature de votre part'
       - 'Suivi des statuts : invitation envoyée, à signer par le contributeur, documents à valider, à contre-signer, signé'
       - Signature électronique
+      - Contrat déjà signé sur papier ajouté sans signature électronique
       - Contrat signé archivé et téléchargeable en PDF
     automation: "Le contrat est prérempli depuis le modèle dès la souscription : il ne reste qu'à le relire et l'envoyer."
   - icon: i-lucide-file-diff
@@ -78,6 +83,7 @@ lots:
       - Ajout manuel d’une contribution pour gérer tous les cas particuliers en conservant le contexte de la souscription.
       - Lancement manuel de la facturation à l’unité ou en masse
       - Repérage et régularisation des écarts de montant après un avenant
+      - 'Filtres et onglets de vues avec leur nombre : à facturer, paiements échoués, partiellement payées…'
     automation: Un cockpit opérationnel pour gérer l'activité financière du collectif.
   - icon: i-lucide-receipt-text
     title: Facturation
@@ -86,20 +92,22 @@ lots:
     features:
       - Génération de factures depuis les contributions
       - Gestion des avoirs
-      - Numérotation légale et contenu complet (TVA, mentions, IBAN…)
+      - Numérotation légale et contenu complet (TVA, forme juridique, mentions, IBAN…)
+      - Factures et avoirs inaltérables une fois émis
       - 'Statuts : à facturer, facturée, partiellement payée, payée'
-      - Export comptable prêt pour Pennylane (comptes clients, produits et TVA, codes analytiques)
+      - Export comptable pour Pennylane ou au format FEC (comptes clients, produits et TVA, codes analytiques)
+      - Liste mensuelle des occupants en Excel, pour une facturation tenue dans un autre logiciel
     automation: Facture émise et envoyée automatiquement avant chaque échéance, selon le délai choisi dans le modèle.
   - icon: i-lucide-line-chart
     title: Pilotage
-    description: Comprendre en un coup d'œil les ressources, les contributions et les flux du collectif.
+    description: Voir en un coup d'œil ce qui vous attend et où en est l'argent du mois.
     mockup: pilotage
-    status: in-progress
     features:
-      - Tableaux de bord par ressource ou occupant
-      - Vue d'ensemble des contributions et paiements
-      - Export des données
-    automation: Alertes automatiques sur les seuils définis et rapports périodiques envoyés au collectif.
+      - 'À faire : contrats à envoyer ou à contre-signer, contributions à facturer, paiements échoués, mandats SEPA à renseigner…'
+      - 'Contributions du mois : attendu, facturé, payé, reste à encaisser'
+      - Souscriptions actives, à venir et celles qui se terminent dans les 30 jours
+      - Alerte quand le compte Stripe ou les informations de facturation sont à compléter
+    automation: Chaque carte « À faire » ouvre la liste déjà filtrée sur ce qu'elle compte.
   - icon: i-lucide-credit-card
     title: Paiements
     description: Suivre les paiements reçus, quel que soit le moyen, et les rattacher aux factures correspondantes.
@@ -118,11 +126,11 @@ lots:
     mockup: resources
     status: in-progress
     features:
-      - Types de ressources et caractéristiques (étage, surface, équipements…) (disponible)
+      - Types de ressources et caractéristiques (étage, surface, équipements…), import par fichier CSV (disponible)
       - Disponibilité illimitée, exclusive ou avec une capacité (disponible)
-      - Créneaux à l'heure sur les modèles ponctuels (disponible)
-      - Lien de réservation pour vos occupants, ouvert aux seules personnes autorisées (à venir)
-      - Réservations sans chevauchement sur une même ressource (à venir)
+      - Une ressource sur chaque souscription, à la journée ou à l'heure (disponible)
+      - Réservations sans chevauchement sur une même ressource (disponible)
+      - Lien de réservation en libre-service pour les personnes autorisées (à venir)
     automation: Chaque réservation devient une souscription, avec sa ressource et son créneau, sans ressaisie.
   - icon: i-lucide-plug
     title: Connexions API
@@ -130,9 +138,9 @@ lots:
     mockup: api-connections
     status: upcoming
     features:
-      - Synchronisation directe avec les logiciels comptables (l'export Pennylane est déjà disponible)
+      - Synchronisation directe avec les logiciels comptables (les exports Pennylane et FEC sont déjà disponibles)
       - Paiements synchronisés avec les prestataires existants (le prélèvement via Stripe est déjà disponible)
-      - Facturation électronique conforme aux obligations réglementaires, via la plateforme agréée SuperPDP (en cours d'activation)
+      - Facturation électronique conforme aux obligations réglementaires, via SuperPDP ou Falco (en cours d'activation)
     automation: Les écritures se synchronisent automatiquement avec vos outils existants, sans ressaisie.
   - icon: i-lucide-heart-handshake
     title: Mode association

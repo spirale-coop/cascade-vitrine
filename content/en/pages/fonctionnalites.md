@@ -23,9 +23,10 @@ lots:
     mockup: subscription-model
     features:
       - 'Recurrence: one-off (by the day or by the hour), monthly or permanent with no end date (weekly, quarterly and annual cycles coming soon)'
-      - Amount set by the manager for each subscription, or in the model (price excl. VAT, or free)
+      - Amount per subscription or a single price set in the model (excl. VAT, or free)
       - Invoice sent by email (plain email notification coming soon)
-      - Membership by contract, by agreeing to terms or simple, with a contract and amendment template
+      - Signature of a contract, of terms and conditions, or membership with no signature, with a contract and amendment template
+      - Link to a resource type (rooms, offices…) for bookings
       - Tax receipt sent automatically once the donation is paid
     automation: A single model, applied automatically to every new subscription. Define as many different models as you need.
   - icon: i-lucide-file-signature
@@ -35,6 +36,9 @@ lots:
     features:
       - Subscription derived from a subscription model
       - Bulk invitation by importing an Excel file
+      - People authorized to subscribe on a contributor's behalf (addresses or domains)
+      - Amount still to collect and incomplete payments for each subscription
+      - Contributor pages and documents in French or Spanish
       - Electronic signature and supporting documents collected at signature
       - Full version history
     automation: Bulk import to onboard large volumes of subscribers at once.
@@ -47,6 +51,7 @@ lots:
       - 'Terms and conditions signed online instead of a contract: the contributor signs them alone, with no countersignature on your side'
       - 'Status tracking: invitation sent, to be signed by the contributor, documents to review, to countersign, signed'
       - Electronic signature
+      - Contract already signed on paper added without electronic signature
       - Signed contract archived and downloadable as PDF
     automation: "The contract is pre-filled from the model at subscription: you just review and send it."
   - icon: i-lucide-file-diff
@@ -78,6 +83,7 @@ lots:
       - Manual contributions to handle special cases, without losing the subscription's context
       - Manual invoicing, one at a time or in bulk
       - Spotting and settling amount gaps after an amendment
+      - 'Filters and view tabs with their count: to invoice, failed payments, partially paid…'
     automation: A single operational cockpit for managing the collective's financial activity.
   - icon: i-lucide-receipt-text
     title: Invoicing
@@ -86,20 +92,22 @@ lots:
     features:
       - Invoice generation from contributions
       - Credit note management
-      - Legal numbering and full content (VAT, mandatory notices, IBAN…)
+      - Legal numbering and full content (VAT, legal form, mandatory notices, IBAN…)
+      - Invoices and credit notes that can no longer be altered once issued
       - 'Statuses: to invoice, invoiced, partially paid, paid'
-      - Accounting export ready for Pennylane (customer, revenue and VAT accounts, analytic codes)
+      - Accounting export for Pennylane or in FEC format (customer, revenue and VAT accounts, analytic codes)
+      - Monthly occupant list in Excel, for invoicing kept in another tool
     automation: Invoice issued and sent automatically before each due date, according to the lead time set in the model.
   - icon: i-lucide-line-chart
     title: Oversight
-    description: Understand the collective's resources, contributions, and flows at a glance.
+    description: See at a glance what is waiting for you and where the month's money stands.
     mockup: pilotage
-    status: in-progress
     features:
-      - Dashboards by resource or occupant
-      - Overview of contributions and payments
-      - Data export
-    automation: Automatic alerts on defined thresholds and periodic reports sent to the collective.
+      - 'To do: contracts to send or countersign, contributions to invoice, failed payments, SEPA mandates to collect…'
+      - "This month's contributions: expected, invoiced, paid, still to collect"
+      - Active and upcoming subscriptions, and those ending within 30 days
+      - Alert when the Stripe account or billing details need completing
+    automation: Each "To do" card opens the list already filtered on what it counts.
   - icon: i-lucide-credit-card
     title: Payments
     description: Track payments received, regardless of method, and match them to the corresponding invoices.
@@ -118,11 +126,11 @@ lots:
     mockup: resources
     status: in-progress
     features:
-      - Resource types and their characteristics (floor, area, equipment…) (available)
+      - Resource types and their characteristics (floor, area, equipment…), CSV import (available)
       - Unlimited, exclusive or capacity-based availability (available)
-      - Hourly time slots on one-off models (available)
-      - Booking link for your occupants, open to authorized people only (coming soon)
-      - No overlapping bookings on the same resource (coming soon)
+      - A resource on each subscription, by the day or by the hour (available)
+      - No overlapping bookings on the same resource (available)
+      - Self-service booking link for authorized people (coming soon)
     automation: Each booking becomes a subscription, with its resource and time slot, with no re-entry.
   - icon: i-lucide-plug
     title: API connections
@@ -130,9 +138,9 @@ lots:
     mockup: api-connections
     status: upcoming
     features:
-      - Direct sync with accounting software (the Pennylane export is already available)
+      - Direct sync with accounting software (the Pennylane and FEC exports are already available)
       - Payments synced with existing providers (direct debit through Stripe is already available)
-      - E-invoicing compliant with regulatory requirements, through the approved platform SuperPDP (being activated)
+      - E-invoicing compliant with regulatory requirements, through SuperPDP or Falco (being activated)
     automation: Entries sync automatically with your existing tools, with no re-entry.
   - icon: i-lucide-heart-handshake
     title: Nonprofit mode

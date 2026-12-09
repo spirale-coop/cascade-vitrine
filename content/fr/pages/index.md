@@ -115,7 +115,7 @@ steps:
     status: available
   - icon: i-lucide-receipt-text
     label: Facturation & export comptable
-    automation: Facture conforme générée automatiquement avant chaque échéance, export comptable prêt pour Pennylane
+    automation: Facture conforme générée automatiquement avant chaque échéance, export comptable pour Pennylane ou au format FEC
     status: available
   - icon: i-lucide-credit-card
     label: Paiements
@@ -127,7 +127,7 @@ steps:
     status: available
   - icon: i-lucide-box
     label: Réservation des ressources
-    automation: Décrivez vos salles et équipements, puis faites-les réserver à la journée ou à l'heure
+    automation: Décrivez vos salles et équipements, rattachez-les aux souscriptions, sans double réservation
     status: in-progress
   - icon: i-lucide-plug
     label: Connexions API

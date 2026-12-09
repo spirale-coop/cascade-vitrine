@@ -1,23 +1,13 @@
 <script setup lang="ts">
+// The cascade dashboard: the month's contributions (excl. VAT) and the "To do"
+// cards. Text and figures live in i18n/locales/{fr,en}.json under
+// mockups.pilotageMockup.<scenario>.
 type Stat = { label: string, value: string }
-
-// Pure chart data with no linguistic content — kept out of the translation
-// files. Only the `stats` labels/values below are routed through i18n.
-const BARS: Record<FeatureScenarioKey, number[]> = {
-  'tiers-lieux': [40, 55, 48, 62, 58, 70],
-  cooperatives: [30, 42, 38, 50, 46, 55],
-  'immobilier-solidaire': [20, 28, 25, 33, 30, 38],
-  federation: [35, 40, 38, 44, 42, 48],
-  creche: [50, 58, 55, 63, 60, 68],
-  fanfare: [25, 30, 28, 34, 31, 36]
-}
+type Todo = { count: string, label: string }
 
 const { t, tm, rt } = useI18n()
 const scenario = useFeatureScenario()
-const data = computed(() => ({
-  stats: resolveI18nMessages<Stat[]>(tm(`mockups.pilotageMockup.${scenario.value}.stats`), rt),
-  bars: BARS[scenario.value]
-}))
+const data = computed(() => resolveI18nMessages<{ stats: Stat[], todo: Todo[] }>(tm(`mockups.pilotageMockup.${scenario.value}`), rt))
 </script>
 
 <template>
@@ -30,7 +20,8 @@ const data = computed(() => ({
     </div>
 
     <div class="flex flex-col gap-4 p-4 sm:p-6">
-      <div class="grid grid-cols-2 gap-3">
+      <p class="text-xs font-medium text-muted">{{ t('mockups.pilotageMockup.monthTitle') }}</p>
+      <div class="-mt-2 grid grid-cols-2 gap-3">
         <div v-for="stat in data.stats" :key="stat.label" class="rounded-lg border border-default p-3">
           <p class="text-lg font-semibold text-highlighted">{{ stat.value }}</p>
           <p class="mt-1 text-xs text-muted">{{ stat.label }}</p>
@@ -38,15 +29,13 @@ const data = computed(() => ({
       </div>
 
       <div class="rounded-lg border border-default p-3">
-        <p class="text-xs text-muted">{{ t('mockups.pilotageMockup.chartCaption') }}</p>
-        <div class="mt-3 flex items-end gap-2">
-          <div
-            v-for="(h, i) in data.bars"
-            :key="i"
-            class="flex-1 rounded-t bg-primary"
-            :style="{ height: `${h}px`, opacity: 0.75 }"
-          />
-        </div>
+        <p class="text-xs font-medium text-muted">{{ t('mockups.pilotageMockup.todoTitle') }}</p>
+        <ul class="mt-2 flex flex-col gap-2">
+          <li v-for="item in data.todo" :key="item.label" class="flex items-center gap-2 text-sm text-toned">
+            <span class="flex h-6 min-w-6 items-center justify-center rounded-full bg-primary/10 px-1.5 text-xs font-semibold text-primary">{{ item.count }}</span>
+            {{ item.label }}
+          </li>
+        </ul>
       </div>
     </div>
   </div>
