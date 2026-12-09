@@ -13,6 +13,88 @@ description: Ce document retrace les évolutions et corrections apportées à l'
 ::
 
 ::page-prose
+## 8 décembre 2026
+
+### Réservation de salles : une ressource sur chaque souscription :changelog-tag{type="feature"}
+
+Un modèle de souscription peut désormais être lié à un type de ressources (salles de réunion, postes de coworking…). Chaque souscription de ce modèle porte alors une ressource, choisie à la création ou indiquée dans une colonne « Ressource » de l'invitation en masse. La souscription garde une copie des caractéristiques de la ressource au moment du choix : les modifier ensuite ne change pas ce qui a été convenu. Changer de ressource peut déclencher un avenant. La liste des souscriptions gagne une colonne et un filtre « Ressource », et la page d'une ressource liste ses souscriptions.
+
+### Plus de double réservation d'une même ressource :changelog-tag{type="feature"}
+
+Une souscription qui ferait dépasser la disponibilité de sa ressource est refusée, avec la liste des souscriptions en conflit : une seule à la fois pour une ressource exclusive, jusqu'à N en même temps pour une capacité N. Des créneaux bout à bout (14 h–17 h puis 17 h–19 h) restent acceptés. Le contrôle vaut aussi pour l'invitation en masse et quand vous réduisez la disponibilité d'un type ou la capacité d'une ressource.
+
+### Importer ses ressources depuis un fichier CSV :changelog-tag{type="feature"}
+
+Pour ouvrir un lieu, créez toutes ses salles ou bureaux d'un coup : téléchargez le modèle CSV du type de ressources, remplissez-le puis importez-le. Chaque ligne est vérifiée avant l'import, et rien n'est créé tant qu'une ligne est en erreur. Jusqu'à 1 000 ressources par fichier.
+
+### Personnes autorisées à souscrire pour un contributeur :changelog-tag{type="feature"}
+
+Chaque contributeur peut porter une liste d'adresses e-mail ou de domaines (`@exemple.fr`) autorisés à souscrire en son nom, valable pour toutes ses souscriptions. Elle se remplit à la création de la souscription, sur sa page, par le contributeur lui-même sur sa page de signature, ou dans une colonne de l'invitation en masse. Elle servira au futur lien de réservation en libre-service.
+
+### Formulaires, menu et paramètres repensés :changelog-tag{type="improvement"}
+
+Les formulaires du modèle de souscription, de la souscription et des paramètres de la cascade adoptent une même présentation : barre fixe avec les étapes et le nombre de champs à remplir, cartes de choix illustrées d'exemples, bulles d'aide et confirmation avant de quitter un formulaire modifié. Certains libellés changent : « Par souscription », « Tarif unique », « Sans signature » et « Conditions » remplacent « Fixé par le gérant », « Fixé dans le modèle », « Adhésion simple » et « Adhésion sous conditions ». Le pays vient en premier dans les informations d'une organisation ou d'un contributeur. Dans le menu, le changement de cascade est plus visible, « Documents à valider » et « Écarts de contributions » sont toujours affichés avec leur nombre, et « Ma cascade » devient « Paramètres de la cascade », où la comptabilité s'active désormais d'un interrupteur.
+
+## 7 décembre 2026
+
+### Export « Liste des occupants » :changelog-tag{type="feature"}
+
+L'écran Exports produit, pour un mois choisi, un fichier Excel des occupants de chaque cascade (un onglet par cascade) : coordonnées de facturation, dates, montants HT et TTC du mois et du mois précédent. Un code couleur signale les arrivées, les changements de montant et les départs. Utile quand la facturation se fait encore dans un autre logiciel.
+
+## 6 décembre 2026
+
+### Factures et avoirs émis inaltérables :changelog-tag{type="improvement"}
+
+Une facture ou un avoir émis ne peut plus être modifié ni supprimé, comme l'exige la réglementation : une erreur se corrige par un avoir, puis une nouvelle facture. Le PDF est figé à l'émission, et le préfixe d'une cascade ne peut plus changer une fois qu'elle a facturé.
+
+### Facture électronique avec Falco pour les organisations belges :changelog-tag{type="feature"}
+
+Une organisation belge peut faire passer ses factures électroniques par Falco plutôt que par SuperPDP, et les envoyer aussi dans sa comptabilité Horus. Le destinataire est cherché dans l'annuaire Peppol avant l'envoi. Un filtre « Facture électronique » dans la liste des contributions retrouve les factures refusées, restées en PDF seul ou en anomalie, quel que soit l'opérateur.
+
+## 4 décembre 2026
+
+### Export comptable au format FEC :changelog-tag{type="feature"}
+
+L'export des ventes propose le format FEC, lu par la plupart des logiciels comptables, à côté du fichier pour Pennylane. Il reprend les codes projet et budget. Les numéros de compte de produit et de TVA doivent désormais commencer par au moins 3 chiffres.
+
+### Reste à encaisser sur la liste des souscriptions :changelog-tag{type="feature"}
+
+Deux colonnes triables montrent, pour chaque souscription, le reste à encaisser hors taxes sur les contributions échues et le nombre de paiements incomplets. La colonne de montant passe en hors taxes.
+
+### Listes : filtres, raccourcis de dates et onglets de vues :changelog-tag{type="feature"}
+
+Les filtres se choisissent dans un menu « Filtrer » et s'affichent en puces faciles à retirer. Les dates proposent des raccourcis (30 prochains jours, ce mois-ci…). Contributions et souscriptions gagnent de nouveaux filtres et des onglets avec leur nombre (À facturer, Paiements échoués, À contre-signer…). Chaque carte « À faire » du tableau de bord ouvre la liste sur l'onglet correspondant.
+
+## 3 décembre 2026
+
+### Organisations établies en Espagne :changelog-tag{type="feature"}
+
+L'Espagne est proposée partout où l'on choisit un pays : NIF et TVA espagnols contrôlés, IBAN espagnols et formes juridiques espagnoles. Une organisation espagnole facture en PDF, sans facture électronique pour l'instant.
+
+### Pages et documents du contributeur en espagnol :changelog-tag{type="feature"}
+
+Chaque organisation a désormais une langue, français ou espagnol. Pour une organisation en espagnol, tout ce que voit le contributeur suit cette langue : pages de signature et de mandat SEPA, contrats, factures, avoirs et e-mails. Les écrans du gérant restent en français.
+
+## 1 décembre 2026
+
+### Un tableau de bord pour la cascade :changelog-tag{type="feature"}
+
+Le tableau de bord montre ce qui vous attend (contrats à contre-signer, contributions à facturer, paiements échoués…), où en est l'argent du mois (attendu, facturé, payé, reste à encaisser) et les souscriptions qui se terminent dans les 30 jours. Une alerte signale un compte Stripe ou des informations de facturation à compléter.
+
+### Écarts de contributions :changelog-tag{type="feature"}
+
+Une nouvelle page liste les contributions déjà facturées ou payées dont le montant ne correspond plus à la souscription, par exemple après un avenant rétroactif, avec l'origine de chaque écart. Un bouton crée la contribution qui le régularise, ou l'avoir s'il est négatif.
+
+### Toujours la même cascade à la connexion :changelog-tag{type="fix"}
+
+Un utilisateur rattaché à plusieurs cascades arrive toujours sur la plus ancienne, au lieu de l'une ou l'autre au hasard.
+
+## 30 novembre 2026
+
+### Code de routage pour la facture électronique :changelog-tag{type="feature"}
+
+Une entreprise française qui reçoit ses factures électroniques sur un service précis peut indiquer son code de routage, choisi dans la liste de l'annuaire. Le gérant le renseigne sur la souscription, ou le contributeur avant de signer. La facture est alors adressée à ce service, et le code figure sur le PDF.
+
 ## 29 novembre 2026
 
 ### Plusieurs réservations d'un même contributeur sur un modèle ponctuel :changelog-tag{type="feature"}
