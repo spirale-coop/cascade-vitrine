@@ -1,5 +1,5 @@
 <script setup lang="ts">
-type TagType = 'feature' | 'fix' | 'improvement'
+type TagType = 'feature' | 'fix' | 'improvement' | 'security'
 
 defineProps<{ type: TagType }>()
 
@@ -8,7 +8,8 @@ const { t } = useI18n()
 const tags = {
   feature: { color: 'primary', icon: 'i-lucide-sparkles' },
   fix: { color: 'warning', icon: 'i-lucide-bug' },
-  improvement: { color: 'neutral', icon: 'i-lucide-wrench' }
+  improvement: { color: 'neutral', icon: 'i-lucide-wrench' },
+  security: { color: 'info', icon: 'i-lucide-lock' }
 } as const
 </script>
 

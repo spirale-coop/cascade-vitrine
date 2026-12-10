@@ -13,6 +13,46 @@ description: This document tracks the improvements and fixes made to the applica
 ::
 
 ::page-prose
+## 10 December 2026
+
+### Self-service subscription: a link to share :changelog-tag{type="feature"}
+
+Your contributors can now subscribe to a free model on their own, without you inviting them. Turn on a permanent link on the model and share it: the person enters their e-mail address, receives a validation link, picks their organization, and their subscription starts straight away. Only addresses authorized by one of your contributing organizations can subscribe, and the "Subscription requests" screen lets you follow requests in progress.
+
+### Annual tax receipt :changelog-tag{type="feature"}
+
+For a monthly donation, no more sending twelve receipts a year: a recurring model can now issue a single annual tax receipt per donor. Sent from 10 January, it lists all of the year's payments.
+
+## 9 December 2026
+
+### Your organization's VAT status :changelog-tag{type="feature"}
+
+VAT exemption threshold, exempt activity or charging VAT: set your status in the cascade settings. Your invoices then carry the right legal notice automatically, and e-invoicing takes it into account.
+
+### Payment methods allowed per model :changelog-tag{type="feature"}
+
+Each subscription model now states the payment methods it accepts, on top of its default method. Only those are offered on its subscriptions.
+
+### Room booking: usage rules and the resource in contracts :changelog-tag{type="feature"}
+
+For a resource type booked by the hour, set the slot step, the minimum and maximum duration and the opening hours: a slot outside these rules is refused. Your contracts can also mention the booked resource (title, area, floor…), with no field to fill in by hand.
+
+### Direct debit without a mandate: the contribution stays on direct debit :changelog-tag{type="improvement"}
+
+When a contributor has not yet signed their SEPA mandate at invoicing time, their contribution no longer switches to bank transfer. It will be debited once the mandate is signed, after an e-mail announcing the date; meanwhile, the contributions list shows "No active mandate".
+
+### Contracts: entered values always shown as plain text :changelog-tag{type="security"}
+
+Information inserted in a contract, whether entered by you or by the contributor, is now always shown exactly as typed, never interpreted as code.
+
+### VAT rate change: expected payments recalculated :changelog-tag{type="fix"}
+
+When a model's VAT rate changes, the expected amount of contributions not yet invoiced is recalculated straight away: debits and payments match the amount of the upcoming invoice.
+
+### Editing a subscription that starts mid-period :changelog-tag{type="fix"}
+
+A subscription that starts mid-month can be edited again without an error: its current effective date is kept.
+
 ## 8 December 2026
 
 ### Room booking: a resource on each subscription :changelog-tag{type="feature"}
@@ -43,7 +83,7 @@ For a chosen month, the Exports screen produces an Excel file of each cascade's 
 
 ## 6 December 2026
 
-### Issued invoices and credit notes can no longer be altered :changelog-tag{type="improvement"}
+### Issued invoices and credit notes can no longer be altered :changelog-tag{type="security"}
 
 An issued invoice or credit note can no longer be edited or deleted, as regulations require: a mistake is corrected with a credit note, then a new invoice. The PDF is frozen at issue, and a cascade's prefix can no longer change once it has invoiced.
 
