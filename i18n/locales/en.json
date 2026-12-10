@@ -1160,7 +1160,8 @@
     "tag": {
       "feature": "New",
       "fix": "Fix",
-      "improvement": "Improvement"
+      "improvement": "Improvement",
+      "security": "Security"
     }
   },
   "aide": {
