@@ -2,7 +2,7 @@
 title: "Créer une contribution ou un avoir à la main"
 module: "Contributions"
 moduleSlug: contributions
-order: 2
+order: 3
 actors: ["Gérant"]
 enBref: "Ajoute toi-même une contribution à une souscription, en plus de celles générées automatiquement : des frais ponctuels, une régularisation… Avec un montant négatif, tu crées un avoir qui corrige une contribution déjà due."
 where: "Contributions › Créer une contribution"
@@ -94,6 +94,7 @@ Clique sur **Créer**. Tu reviens à la liste des contributions, où ta contribu
 - Le montant ne peut pas être nul.
 - Une contribution que tu as créée est conservée quand la souscription change de version, contrairement aux contributions automatiques à venir, qui sont remplacées.
 - Le prélèvement SEPA est refusé si le modèle de souscription n'a pas de délai de prélèvement.
+- Pour créer beaucoup de contributions d'un coup (une par souscription, avec des montants différents), passe par [Créer des contributions en masse depuis un fichier](/aide/contributions/creer-des-contributions-en-masse) : les règles sont les mêmes.
 
 ## Questions fréquentes
 

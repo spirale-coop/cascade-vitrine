@@ -2,9 +2,9 @@
 title: "Modifier une souscription"
 module: "Souscriptions"
 moduleSlug: souscriptions
-order: 7
+order: 8
 actors: ["Gérant"]
-enBref: "Corrige une souscription tant que le contributeur n'a pas signé son contrat (ou sans contrat) : dates, montant, moyen de paiement et informations du contributeur. Après signature, la modification passe par un avenant."
+enBref: "Corrige une souscription tant que le contributeur n'a pas signé son contrat (ou sans contrat) : dates, montant, moyen de paiement et informations du contributeur. Après signature, tu choisis entre modifier le contact et la révision annuelle, et créer un avenant."
 where: "Souscriptions › (le contributeur) › Enregistrer"
 status: review
 needs: ["creer-une-souscription"]
@@ -23,11 +23,11 @@ videoStatus: none
 
 ### 1. Ouvre la souscription
 
-Dans le menu, va dans **Souscriptions**, puis clique sur le nom du contributeur. La page s'ouvre sur la dernière version de la souscription.
+Dans le menu, va dans **Souscriptions**, puis clique sur le nom du contributeur. La page s'ouvre sur la fiche de la souscription, en lecture seule : le modèle, la période, le montant, le moyen de paiement et les informations du contributeur, sans rien à modifier. Clique sur **Modifier la souscription**, en haut de la fiche, pour ouvrir le formulaire (tant que le contributeur n'a pas signé, ou sans contrat, c'est le formulaire complet décrit ci-dessous). **Modifier le contributeur** ouvre la fiche du contributeur, où se corrigent son identité et sa facturation.
 
 ![La liste des souscriptions, avec le nom du contributeur à ouvrir](/aide/modifier-une-souscription/modifier-souscription-01-liste.png)
 
-En haut de la page, l'**Historique** liste les versions de la souscription (la version affichée est en gras) avec, pour chacune, l'état de son contrat. Si le contrat n'a pas encore été envoyé, un bouton **Créer le contrat** y figure. Le formulaire de modification se trouve juste en dessous.
+Sous la fiche, l'**Historique** liste les versions de la souscription (la version affichée est en gras) avec, pour chacune, l'état de son contrat et un bouton pour l'ouvrir (**Voir le contrat**, **Voir l'avenant** ou **Voir les conditions**). Si le contrat n'a pas encore été envoyé, un bouton **Créer le contrat** y figure.
 
 ![L'historique de la souscription, au-dessus du formulaire](/aide/modifier-une-souscription/modifier-souscription-02-historique.png)
 
@@ -82,14 +82,15 @@ Clique sur **Enregistrer**. Le message **Modifié(e)** confirme la modification.
 
 ## Bon à savoir
 
-- **Le formulaire est grisé** (et le bouton **Enregistrer** disparaît) dans trois cas : un avenant existe déjà pour la version affichée (alerte **Avenant existant**), la souscription est terminée (alerte **Souscription expirée**), ou elle est ponctuelle. Pour une souscription ponctuelle, aucune alerte n'explique le blocage.
+- **Le bouton Modifier la souscription est grisé** quand la souscription ne peut plus être modifiée (terminée, ponctuelle, ou une version plus récente existe) : survole-le pour lire la raison. Ouvrir l'adresse du formulaire dans ces cas te ramène à la fiche avec un message.
+- **Retour** et **Annuler**, dans le formulaire, reviennent à la fiche, en demandant confirmation s'il reste des modifications non enregistrées.
 - Une souscription terminée n'est plus modifiable : sa date de fin est passée.
 
 ![L'alerte Souscription expirée au-dessus du formulaire grisé](/aide/modifier-une-souscription/modifier-souscription-09-expiree.png)
 
-- **Le moment de la signature change tout.** Tant que le contributeur n'a pas signé, ou si le modèle est en Adhésion simple, la souscription est modifiée sur place : il n'y a ni nouvelle version ni avenant. Dès qu'il a signé, voir [Faire un avenant](/aide/souscriptions/faire-un-avenant), qui détaille aussi les dates minimales, la confirmation des changements et les éléments repris dans l'avenant.
-- Le **Nom**, l'**Email** et les informations légales du contributeur sont toujours enregistrés directement, même après signature : ils ne créent pas de version.
-- Le bouton **Annuler** (en haut de la page, ou sur la ligne d'une version dans l'**Historique**) supprime la souscription et son contrat. Il est proposé tant que le contrat n'est pas signé, y compris sans contrat. Une fois le contrat signé, il disparaît. Voir [Annuler une souscription](/aide/souscriptions/annuler-une-souscription).
+- **Le moment de la signature change tout.** Tant que le contributeur n'a pas signé, ou si le modèle est en Adhésion simple, la souscription est modifiée sur place : il n'y a ni nouvelle version ni avenant. Dès que le contrat est signé, la fiche propose deux boutons distincts : **Modifier la souscription** change seulement le contact de la souscription et la révision annuelle (un encadré rappelle que ces modifications ne touchent pas au contrat, et l'enregistrement ne crée jamais d'avenant), et **Créer un avenant** change ce que le contrat encadre. Pour ce dernier, voir [Faire un avenant](/aide/souscriptions/faire-un-avenant), qui détaille aussi les dates minimales, la confirmation des changements et les éléments repris dans l'avenant.
+- Les informations du contributeur (identité, facturation, compte client) sont toujours enregistrées directement, même après signature : elles ne créent pas de version. Après signature, elles se corrigent depuis **Modifier le contributeur** et ne figurent plus dans les formulaires de la souscription ; avant signature, le formulaire complet les garde.
+- Le bouton **Annuler** (en haut de la fiche quand l'**Historique** n'est pas affiché, sinon sur la ligne d'une version de l'**Historique**) supprime la souscription et son contrat. Il est proposé tant que le contrat n'est pas signé, y compris sans contrat. Une fois le contrat signé, il disparaît. Voir [Annuler une souscription](/aide/souscriptions/annuler-une-souscription).
 - Le **Montant HT** n'est modifiable que si le modèle de souscription fixe le montant côté gérant. Les autres réglages du modèle (récurrence, délais, mode d'envoi) se changent dans le modèle : voir [Modifier un modèle de souscription](/aide/modeles-de-souscription/modifier-un-modele-de-souscription).
 - Pour retrouver une souscription dans la liste : voir [Consulter et filtrer les souscriptions](/aide/souscriptions/consulter-et-filtrer-les-souscriptions). Pour relire les versions passées : voir [Consulter l'historique des versions d'une souscription](/aide/souscriptions/consulter-l-historique-des-versions).
 
@@ -99,8 +100,8 @@ Clique sur **Enregistrer**. Le message **Modifié(e)** confirme la modification.
 :::accordion-item{label="Je modifie la souscription, mais aucun avenant n'est proposé."}
 Le contributeur n'a pas encore signé son contrat, ou le modèle est en Adhésion simple : la souscription est modifiée directement, sans avenant.
 :::
-:::accordion-item{label="Le formulaire est grisé, je ne peux plus enregistrer."}
-Regarde l'alerte en haut du formulaire : un avenant existe déjà (ouvre la dernière version depuis la liste des souscriptions), ou la souscription est terminée. Sans alerte, la souscription est ponctuelle et ne peut pas être modifiée.
+:::accordion-item{label="Le bouton Modifier la souscription est grisé."}
+Survole-le : l'infobulle donne la raison (souscription terminée, ponctuelle, ou une version plus récente existe : ouvre alors la dernière version depuis la liste des souscriptions).
 :::
 :::accordion-item{label="J'ai changé le montant, mais mes contributions n'ont pas bougé."}
 Enregistrer ne touche pas aux contributions déjà créées. Pour corriger l'une d'elles, crée un avoir puis une nouvelle contribution : voir [Créer une contribution ou un avoir à la main](/aide/contributions/creer-une-contribution-ou-un-avoir).

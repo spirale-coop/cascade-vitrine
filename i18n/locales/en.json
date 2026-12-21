@@ -1229,6 +1229,10 @@
         "title": "Subscription models",
         "description": "Define your rules: recurrence, amount, invoicing, payment, contract."
       },
+      "ressources": {
+        "title": "Resources",
+        "description": "Describe the rooms and spaces to book, and track their occupancy."
+      },
       "souscriptions": {
         "title": "Subscriptions",
         "description": "Invite contributors, follow and edit their subscriptions."

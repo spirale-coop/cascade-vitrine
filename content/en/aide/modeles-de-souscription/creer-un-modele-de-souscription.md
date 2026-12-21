@@ -37,21 +37,21 @@ Give the model a **Nom** (Name), the one you will find in the lists and when cre
 
 In the recurrence section, three choices:
 
-- **Récurrent** (Recurring): the contribution comes back at regular intervals. Then choose the cycle (**Mois** (Month) for now, the other cycles are not available yet) and, if you wish, a default end date for subscriptions. Leave checked or uncheck the **Prorata** (Pro rata) box: checked by default, it prorates the first and last periods by the number of days; unchecked, any period started is due in full.
+- **Récurrent** (Recurring): the contribution comes back at regular intervals. Then choose the cycle (**Mois** (Month) for now: **Semaine** (Week), **Trimestre** (Quarter) and **Année** (Year) are shown but greyed out) and, if you wish, a default end date for subscriptions. Leave checked or uncheck the **Prorata** (Pro rata) box: checked by default, it prorates the first and last periods by the number of days; unchecked, any period started is due in full.
 - **Ponctuel** (One-time): a single contribution, on the subscription's start date.
 - **Permanent**: a single contribution on the start date, with no planned end.
 
-For **Ponctuel** and **Permanent**, no additional field appears.
+For **Permanent**, no additional field appears. For **Ponctuel** (One-time), a **Précision des dates** (Date precision) field is added, with two choices: **À la journée** (By the day) and **À l'heure** (By the hour).
 
 ![The Récurrent (Recurring) choice with its cycle and its default end date](/aide/creer-un-modele-de-souscription/creer-modele-souscription-03a-recurrent.png)
 
-![The Ponctuel (One-time) choice: no extra field](/aide/creer-un-modele-de-souscription/creer-modele-souscription-03b-ponctuel.png)
+![The Ponctuel (One-time) choice and its Précision des dates (Date precision) field](/aide/creer-un-modele-de-souscription/creer-modele-souscription-03b-ponctuel.png)
 
-### 4. Check the contribution amount
+### 4. Choose the contribution amount
 
-For now, only one option exists: the amount is **fixed by the manager**, meaning you enter it yourself when creating each subscription. Nothing to set here.
+Two options are offered. With **Fixé par le gérant** (Set by the manager) (the default choice), you enter the amount yourself when creating each subscription: nothing to set here. With **Fixé dans le modèle** (Set in the model), you fill in a **Prix HT** (Price excl. VAT) in the model: each subscription takes it over without being able to change it, and changing it later does not change existing subscriptions. **Fixé par le contributeur** (Set by the contributor) and **Adaptative** (Adaptive) are announced as "coming soon".
 
-![The amount set by the manager](/aide/creer-un-modele-de-souscription/creer-modele-souscription-04-montant.png)
+![The contribution amount options](/aide/creer-un-modele-de-souscription/creer-modele-souscription-04-montant.png)
 
 ### 5. Set the sending method
 
@@ -63,13 +63,13 @@ In the collapsible **Comptabilité** (Accounting) section, fill in the **Compte 
 
 ### 6. Choose the default payment method
 
-Five methods are offered: **Carte bancaire** (Bank card), **Virement SEPA** (SEPA transfer), **Prélèvement SEPA** (SEPA direct debit), **Espèces** (Cash) and **Chèque** (Cheque). With **Prélèvement SEPA**, a direct debit lead time field appears: at least 2 days are required between the invoice and the direct debit, automatic invoicing must be active, and a warning tells you when the notice period is shortened (between 2 and 13 days). Another warning is displayed if the online payment account is not operational. See [Choose the default payment method and the direct debit lead time](/en/aide/modeles-de-souscription/choisir-le-moyen-de-paiement-par-defaut).
+Five methods are offered: **Carte bancaire** (Bank card), **Virement SEPA** (SEPA transfer), **Prélèvement SEPA** (SEPA direct debit), **Espèces** (Cash) and **Chèque** (Cheque). The direct debit lead time field (**Prélever … jours après l'échéance de la facture** (Debit … days after the invoice due date)) is shown whatever the method chosen and is required for **Prélèvement SEPA**: a negative number debits before the due date, and an example of dates is shown under the field. With **Prélèvement SEPA**, at least 2 days are required between the invoice and the direct debit, automatic invoicing must be active, and a warning tells you when the notice period is shortened (between 2 and 13 days). Another warning is displayed if the online payment account is not operational. See [Choose the default payment method and the direct debit lead time](/en/aide/modeles-de-souscription/choisir-le-moyen-de-paiement-par-defaut).
 
 ![The Prélèvement SEPA (SEPA direct debit) payment method and its direct debit lead time](/aide/creer-un-modele-de-souscription/creer-modele-souscription-06-paiement.png)
 
 ### 7. Choose the contribution receipt
 
-Only one type is available for now: the simple receipt.
+Only one type is available for now: the simple receipt (**Reçu fiscal** (Tax receipt) is shown but greyed out).
 
 ![The contribution receipt](/aide/creer-un-modele-de-souscription/creer-modele-souscription-07-recu.png)
 
@@ -103,7 +103,7 @@ In both cases, type `[` (opening bracket) or click the **Données de publipostag
 
 ![The menu of data to insert between square brackets](/aide/creer-un-modele-de-souscription/creer-modele-souscription-11a-crochet.png)
 
-For information that does not exist yet, choose **Nouveau champ** (New field): the field is created and added to the text.
+For information that does not exist yet, type its name after the bracket (for example `[Lieu`): the menu then offers **Nouveau champ** (New field), which creates the field and adds it to the text. This option appears neither in the menu that opens with `[` alone, nor in the one of the **Données de publipostage** (Mail merge data) button.
 
 ![Creating a new field](/aide/creer-un-modele-de-souscription/creer-modele-souscription-11b-nouveau-champ.png)
 
@@ -115,7 +115,7 @@ A field can also be filled in by the contributor themselves at the time of signi
 
 ### 12. Set up the amendment template
 
-This step only concerns the **Contrat** (Contract) method; there is no Avenants (Amendments) step with **Adhésion sous conditions** (Membership with conditions). Click **Suivant** (Next) to reach the **Avenants** step. The amendment template consists of a header, paragraphs that only appear if a specific change is made, and a footer. By default, it contains one empty paragraph. The details are in [Set up the amendment template (conditional paragraphs)](/en/aide/modeles-de-souscription/configurer-le-modele-d-avenant).
+This step only concerns the **Contrat** (Contract) method; there is no Avenants (Amendments) step with **Adhésion sous conditions** (Membership with conditions). Click **Suivant** (Next) to reach the **Avenants** step. The amendment template consists of a header, paragraphs that only appear if a specific change is made, and a footer. By default, it contains a mandatory **Paragraphe 1** (Paragraph 1): you write its text and choose the triggering value (for example **Date de fin** (End date) or **Montant HT** (Amount excl. VAT)) in **Le paragraphe s'affiche si l'une de ces valeurs est modifiée** (The paragraph is shown if one of these values is changed). The details are in [Set up the amendment template (conditional paragraphs)](/en/aide/modeles-de-souscription/configurer-le-modele-d-avenant).
 
 ![The Avenants (Amendments) step](/aide/creer-un-modele-de-souscription/creer-modele-souscription-12-avenants.png)
 
@@ -152,7 +152,7 @@ They only appear if the membership method is **Contrat** (Contract). With **Adh�
 :::accordion-item{label="Why has my model generated no contributions?"}
 A model alone generates nothing: you need to create subscriptions. With **Adhésion sous conditions** (Membership with conditions), contributions are created when the contributor signs; with the **Contrat** (Contract) method, they are only created when the contract is signed by both parties.
 :::
-:::accordion-item{label="Can I change the amount in the model?"}
-No, for now the amount is entered when creating each subscription.
+:::accordion-item{label="Can I set the amount in the model?"}
+Yes, with the **Fixé dans le modèle** (Set in the model) option: you fill in the **Prix HT** (Price excl. VAT) in the model. With **Fixé par le gérant** (Set by the manager), the amount is entered when creating each subscription.
 :::
 ::

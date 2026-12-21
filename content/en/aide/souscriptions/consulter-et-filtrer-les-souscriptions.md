@@ -4,7 +4,7 @@ module: "Subscriptions"
 moduleSlug: souscriptions
 order: 2
 actors: ["Manager"]
-enBref: "Find your Cascade's subscriptions in a single list: search for a contributor or a model, sort the columns, read the status and the amount, and open a subscription or its contributions."
+enBref: "Find your Cascade's subscriptions in a single list: search for a contributor or a model, sort the columns, read the status, the amount excl. VAT and where collection stands (left to collect, incomplete payments), and open a subscription or its contributions."
 where: "Subscriptions"
 status: review
 needs: ["creer-une-souscription"]
@@ -22,7 +22,7 @@ videoStatus: none
 
 ### 1. Open the list
 
-In the menu, click **Souscriptions** (Subscriptions). The list shows one row per subscription: the contributor, the subscription model, the first effective date, the end date, the status and the amount. If a subscription has several versions, it still takes up only one row, and it is its most recent version that is summarized.
+In the menu, click **Souscriptions** (Subscriptions). The list shows one row per subscription: the contributor (with the subscription model below), the status, the amount excl. VAT, the amount left to collect excl. VAT, the incomplete payments, the effective date and the end date. If a subscription has several versions, it still takes up only one row, and it is its most recent version that is summarized.
 
 A small document icon, with no column title, marks subscriptions with a contract: hover over it to read **Avec contrat** (With contract), or **Avec contrat et avenants** (With contract and amendments) when the subscription already has several versions.
 
@@ -36,19 +36,21 @@ Type a few letters in the **Rechercher…** (Search…) field. The list updates 
 
 ### 3. Sort the columns
 
-Click a column header to sort the list: **Contributeur** (Contributor), **Modèle de souscription** (Subscription model), **Date de première prise d'effet** (First effective date), **Date de fin** (End date) or **Statut** (Status). A first click sorts in ascending order, a second in descending order; the header icon shows the current sort direction. Sorting by status follows the order of a subscription's life: **À venir** (Upcoming), then **Actif** (Active), then **Terminé** (Ended).
+Click a column header to sort the list: **Contributeur·ice** (Contributor), **Statut** (Status), **Reste à encaisser HT** (Left to collect excl. VAT), **Paiements incomplets** (Incomplete payments), **Prise d'effet** (Effective date) or **Fin** (End). A first click sorts in ascending order, a second in descending order; the header icon shows the current sort direction. Sorting by status follows the order of a subscription's life: **À venir** (Upcoming), then **Actif** (Active), then **Terminé** (Ended).
 
-The **Montant** (Amount) column and the contract icon column cannot be sorted.
+The **Montant HT** (Amount excl. VAT) column cannot be sorted. Sorting on **Reste à encaisser HT** (Left to collect excl. VAT) or **Paiements incomplets** (Incomplete payments) in descending order brings the subscriptions to follow up to the top.
 
 ![Sorting by first effective date](/aide/consulter-et-filtrer-les-souscriptions/souscriptions-liste-03-tri.png)
 
-### 4. Read the status, the end date and the amount
+### 4. Read the status, the amounts and collection
 
 On a narrow screen, scroll the table to the right to see the last columns.
 
 - **Date de fin** (End date): a dash means the subscription has no planned end.
 - **Statut** (Status): **À venir** (Upcoming) as long as the first effective date has not arrived, **Terminé** (Ended) as soon as the end date of the most recent version is reached (the day itself included), **Actif** (Active) otherwise.
-- **Montant** (Amount): the amount incl. VAT of the most recent version, calculated with the subscription model's VAT rate. It is the amount of one contribution, whether one-off or generated at each due date.
+- **Montant HT** (Amount excl. VAT): the amount excl. VAT of the most recent version. It is the amount of one contribution, whether one-off or generated at each due date.
+- **Reste à encaisser HT** (Left to collect excl. VAT): over the subscription's due contributions (dated today or earlier), all versions combined, the expected amount excl. VAT minus the amount paid excl. VAT. A credit note lowers it, and it can become negative. It is the same calculation as the dashboard's **Reste à encaisser** (Left to collect) tile.
+- **Paiements incomplets** (Incomplete payments): the number of due contributions partially paid, or whose payment failed without another payment going through. An orange badge shows it; a dash means there are none. A contribution that no one has yet tried to pay is not counted.
 
 ![The Statut (Status) and Montant (Amount) columns](/aide/consulter-et-filtrer-les-souscriptions/souscriptions-liste-04-statut.png)
 
@@ -80,6 +82,7 @@ At the bottom of the list, choose the number of subscriptions shown per page (50
 - The status depends only on the dates. A subscription whose contract is not yet signed is **Actif** (Active) as soon as its effective date has arrived; the progress of the contract is followed in the subscription itself (see [Send a contract for signature](/en/aide/contrats-et-signature/envoyer-un-contrat-en-signature)).
 - An ended subscription stays in the list, with the status **Terminé** (Ended). A cancelled subscription, however, is deleted and disappears from the list: see [Cancel a subscription](/en/aide/souscriptions/annuler-une-souscription).
 - The **Contributions** link only appears for subscriptions whose contract is signed; so there is none for subscriptions without a contract.
+- The **Reste à encaisser HT** (Left to collect excl. VAT) and **Paiements incomplets** (Incomplete payments) indicators only count contributions due as of today. The dashboard, however, counts partially paid contributions up to the end of the month and failed payments with no date limit: its figures can therefore differ from the sum of the list.
 - The amount shown does not take previous versions into account: only the most recent version counts. See [Make an amendment](/en/aide/souscriptions/faire-un-avenant) to change the amount of a signed subscription.
 
 ## Frequently asked questions
@@ -92,6 +95,6 @@ Check that you are in the right Cascade, then clear the search field. After a bu
 For now, the list cannot be filtered by status: click the **Statut** (Status) header to group the **Actif** (Active) subscriptions, or the upcoming and ended ones.
 :::
 :::accordion-item{label="Why is the amount not the one in my original contract?"}
-The **Montant** (Amount) column shows the amount incl. VAT of the most recent version of the subscription. If an amendment changed the amount, it is the new one that appears.
+The **Montant HT** (Amount excl. VAT) column shows the amount excl. VAT of the most recent version of the subscription. If an amendment changed the amount, it is the new one that appears.
 :::
 ::

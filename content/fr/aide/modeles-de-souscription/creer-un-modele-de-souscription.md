@@ -37,21 +37,21 @@ Donne un **Nom** au modèle, celui que tu retrouveras dans les listes et à la c
 
 Dans la section de récurrence, trois choix :
 
-- **Récurrent** : la contribution revient à intervalles réguliers. Choisis alors le cycle (**Mois** pour l'instant, les autres cycles ne sont pas encore disponibles) et, si tu veux, une date de fin par défaut des souscriptions. Laisse ou décoche la case **Prorata** : activée par défaut, elle calcule la première et la dernière période au prorata des jours ; désactivée, toute période entamée est due en entier.
+- **Récurrent** : la contribution revient à intervalles réguliers. Choisis alors le cycle (**Mois** pour l'instant : **Semaine**, **Trimestre** et **Année** sont affichés mais grisés) et, si tu veux, une date de fin par défaut des souscriptions. Laisse ou décoche la case **Prorata** : activée par défaut, elle calcule la première et la dernière période au prorata des jours ; désactivée, toute période entamée est due en entier.
 - **Ponctuel** : une seule contribution, à la date de début de la souscription.
 - **Permanent** : une seule contribution à la date de début, sans fin prévue.
 
-Pour **Ponctuel** et **Permanent**, aucun champ supplémentaire n'apparaît.
+Pour **Permanent**, aucun champ supplémentaire n'apparaît. Pour **Ponctuel**, un champ **Précision des dates** s'ajoute, avec deux choix : **À la journée** et **À l'heure**.
 
 ![Le choix Récurrent avec son cycle et sa date de fin par défaut](/aide/creer-un-modele-de-souscription/creer-modele-souscription-03a-recurrent.png)
 
-![Le choix Ponctuel : aucun champ en plus](/aide/creer-un-modele-de-souscription/creer-modele-souscription-03b-ponctuel.png)
+![Le choix Ponctuel et son champ Précision des dates](/aide/creer-un-modele-de-souscription/creer-modele-souscription-03b-ponctuel.png)
 
-### 4. Vérifie le montant de contribution
+### 4. Choisis le montant de contribution
 
-Pour l'instant, une seule option existe : le montant est **fixé par le gérant**, c'est-à-dire que tu le saisis toi-même à la création de chaque souscription. Rien à régler ici.
+Deux options sont proposées. Avec **Fixé par le gérant** (choix par défaut), tu saisis le montant toi-même à la création de chaque souscription : rien à régler ici. Avec **Fixé dans le modèle**, tu renseignes un **Prix HT** dans le modèle : chaque souscription le reprend sans pouvoir le modifier, et le modifier plus tard ne change pas les souscriptions existantes. **Fixé par le contributeur** et **Adaptative** sont annoncées « à venir ».
 
-![Le montant fixé par le gérant](/aide/creer-un-modele-de-souscription/creer-modele-souscription-04-montant.png)
+![Les options de montant de contribution](/aide/creer-un-modele-de-souscription/creer-modele-souscription-04-montant.png)
 
 ### 5. Règle le mode d'envoi
 
@@ -63,13 +63,13 @@ Dans la section repliable **Comptabilité**, renseigne le **Compte comptable de 
 
 ### 6. Choisis le moyen de paiement par défaut
 
-Cinq moyens sont proposés : **Carte bancaire**, **Virement SEPA**, **Prélèvement SEPA**, **Espèces** et **Chèque**. Avec **Prélèvement SEPA**, un champ de délai de prélèvement apparaît : il faut au moins 2 jours entre la facture et le prélèvement, la facturation automatique doit être active, et un avertissement te prévient quand le préavis est réduit (entre 2 et 13 jours). Un autre avertissement s'affiche si le compte de paiement en ligne n'est pas opérationnel. Voir [Choisir le moyen de paiement par défaut et le délai de prélèvement](/aide/modeles-de-souscription/choisir-le-moyen-de-paiement-par-defaut).
+Cinq moyens sont proposés : **Carte bancaire**, **Virement SEPA**, **Prélèvement SEPA**, **Espèces** et **Chèque**. Le champ de délai de prélèvement (**Prélever … jours après l'échéance de la facture**) est affiché quel que soit le moyen choisi et obligatoire pour **Prélèvement SEPA** : un nombre négatif prélève avant l'échéance, et un exemple de dates s'affiche sous le champ. Avec **Prélèvement SEPA**, il faut au moins 2 jours entre la facture et le prélèvement, la facturation automatique doit être active, et un avertissement te prévient quand le préavis est réduit (entre 2 et 13 jours). Un autre avertissement s'affiche si le compte de paiement en ligne n'est pas opérationnel. Voir [Choisir le moyen de paiement par défaut et le délai de prélèvement](/aide/modeles-de-souscription/choisir-le-moyen-de-paiement-par-defaut).
 
 ![Le moyen de paiement Prélèvement SEPA et son délai de prélèvement](/aide/creer-un-modele-de-souscription/creer-modele-souscription-06-paiement.png)
 
 ### 7. Choisis le reçu de contribution
 
-Un seul type est disponible pour l'instant : le reçu simple.
+Un seul type est disponible pour l'instant : le reçu simple (**Reçu fiscal** est affiché mais grisé).
 
 ![Le reçu de contribution](/aide/creer-un-modele-de-souscription/creer-modele-souscription-07-recu.png)
 
@@ -103,7 +103,7 @@ Dans les deux cas, tape `[` (crochet ouvrant) ou clique sur le bouton des **Donn
 
 ![Le menu des données à insérer entre crochets](/aide/creer-un-modele-de-souscription/creer-modele-souscription-11a-crochet.png)
 
-Pour une information qui n'existe pas encore, choisis **Nouveau champ** : le champ est créé et ajouté au texte.
+Pour une information qui n'existe pas encore, tape son nom après le crochet (par exemple `[Lieu`) : le menu propose alors **Nouveau champ**, qui crée le champ et l'ajoute au texte. Cette option ne figure ni dans le menu qui s'ouvre avec `[` seul, ni dans celui du bouton des **Données de publipostage**.
 
 ![La création d'un nouveau champ](/aide/creer-un-modele-de-souscription/creer-modele-souscription-11b-nouveau-champ.png)
 
@@ -115,7 +115,7 @@ Un champ peut aussi être rempli par le contributeur lui-même au moment de la s
 
 ### 12. Configure le modèle d'avenant
 
-Cette étape concerne uniquement le mode **Contrat** ; il n'y a pas d'étape Avenants en **Adhésion sous conditions**. Clique sur **Suivant** pour arriver à l'étape **Avenants**. Le modèle d'avenant se compose d'un en-tête, de paragraphes qui n'apparaissent que si un changement précis est fait, et d'un pied de page. Par défaut, il contient un paragraphe vide. Le détail est dans [Configurer le modèle d'avenant (paragraphes conditionnels)](/aide/modeles-de-souscription/configurer-le-modele-d-avenant).
+Cette étape concerne uniquement le mode **Contrat** ; il n'y a pas d'étape Avenants en **Adhésion sous conditions**. Clique sur **Suivant** pour arriver à l'étape **Avenants**. Le modèle d'avenant se compose d'un en-tête, de paragraphes qui n'apparaissent que si un changement précis est fait, et d'un pied de page. Par défaut, il contient un **Paragraphe 1** obligatoire : tu y rédiges le texte et tu choisis la valeur déclencheuse (par exemple **Date de fin** ou **Montant HT**) dans **Le paragraphe s'affiche si l'une de ces valeurs est modifiée**. Le détail est dans [Configurer le modèle d'avenant (paragraphes conditionnels)](/aide/modeles-de-souscription/configurer-le-modele-d-avenant).
 
 ![L'étape Avenants](/aide/creer-un-modele-de-souscription/creer-modele-souscription-12-avenants.png)
 
@@ -152,7 +152,7 @@ Elles n'apparaissent que si le mode d'adhésion est **Contrat**. Avec **Adhésio
 :::accordion-item{label="Pourquoi mon modèle n'a généré aucune contribution ?"}
 Un modèle seul ne génère rien : il faut créer des souscriptions. En **Adhésion sous conditions**, les contributions sont créées à la signature du contributeur ; en mode **Contrat**, elles ne sont créées qu'au moment où le contrat est signé par les deux parties.
 :::
-:::accordion-item{label="Puis-je changer le montant dans le modèle ?"}
-Non, pour l'instant le montant se saisit à la création de chaque souscription.
+:::accordion-item{label="Puis-je fixer le montant dans le modèle ?"}
+Oui, avec l'option **Fixé dans le modèle** : tu renseignes le **Prix HT** dans le modèle. Avec **Fixé par le gérant**, le montant se saisit à la création de chaque souscription.
 :::
 ::

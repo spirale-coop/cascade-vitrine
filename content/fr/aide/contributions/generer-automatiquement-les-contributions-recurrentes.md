@@ -2,7 +2,7 @@
 title: "Générer automatiquement les contributions récurrentes"
 module: "Contributions"
 moduleSlug: contributions
-order: 3
+order: 4
 actors: ["Gérant"]
 enBref: "Cascade crée toute seule les contributions d'une souscription, mois après mois, sans que tu aies à les saisir. Cette fiche explique quand elles apparaissent, comment leur montant est calculé et comment les reconnaître dans la liste."
 where: "Contributions (créées automatiquement, repérées par l'icône Automatique)"

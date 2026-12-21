@@ -2,9 +2,9 @@
 title: "Edit a subscription"
 module: "Subscriptions"
 moduleSlug: souscriptions
-order: 7
+order: 8
 actors: ["Manager"]
-enBref: "Correct a subscription as long as the contributor has not signed their contract (or without a contract): dates, amount, payment method and contributor information. After signature, the change goes through an amendment."
+enBref: "Correct a subscription as long as the contributor has not signed their contract (or without a contract): dates, amount, payment method and contributor information. After signature, you choose between editing the contact and the annual review, and creating an amendment."
 where: "Subscriptions › (the contributor) › Save"
 status: review
 needs: ["creer-une-souscription"]
@@ -23,11 +23,11 @@ videoStatus: none
 
 ### 1. Open the subscription
 
-In the menu, go to **Souscriptions** (Subscriptions), then click the contributor's name. The page opens on the latest version of the subscription.
+In the menu, go to **Souscriptions** (Subscriptions), then click the contributor's name. The page opens on the subscription's sheet, read-only: the model, the period, the amount, the payment method and the contributor's information, with nothing to edit. Click **Modifier la souscription** (Edit the subscription), at the top of the sheet, to open the form (as long as the contributor has not signed, or without a contract, it is the full form described below). **Modifier le contributeur** (Edit the contributor) opens the contributor's sheet, where their identity and billing are corrected.
 
 ![The list of subscriptions, with the name of the contributor to open](/aide/modifier-une-souscription/modifier-souscription-01-liste.png)
 
-At the top of the page, the **Historique** (History) lists the versions of the subscription (the version displayed is in bold) with, for each one, the status of its contract. If the contract has not been sent yet, a **Créer le contrat** (Create the contract) button appears there. The edit form is just below.
+Under the sheet, the **Historique** (History) lists the versions of the subscription (the version displayed is in bold) with, for each one, the status of its contract and a button to open it (**Voir le contrat** (View the contract), **Voir l'avenant** (View the amendment) or **Voir les conditions** (View the terms)). If the contract has not been sent yet, a **Créer le contrat** (Create the contract) button appears there.
 
 ![The subscription history, above the form](/aide/modifier-une-souscription/modifier-souscription-02-historique.png)
 
@@ -82,14 +82,15 @@ Click **Enregistrer** (Save). The message **Modifié(e)** (Edited) confirms the 
 
 ## Good to know
 
-- **The form is greyed out** (and the **Enregistrer** (Save) button disappears) in three cases: an amendment already exists for the version displayed (alert **Avenant existant** (Existing amendment)), the subscription has ended (alert **Souscription expirée** (Expired subscription)), or it is one-off. For a one-off subscription, no alert explains the block.
+- **The Modifier la souscription (Edit the subscription) button is greyed out** when the subscription can no longer be edited (ended, one-off, or a more recent version exists): hover over it to read the reason. Opening the form's address in these cases takes you back to the sheet with a message.
+- **Retour** (Back) and **Annuler** (Cancel), in the form, go back to the sheet, asking for confirmation if there are unsaved changes left.
 - An ended subscription can no longer be edited: its end date has passed.
 
 ![The Souscription expirée (Expired subscription) alert above the greyed-out form](/aide/modifier-une-souscription/modifier-souscription-09-expiree.png)
 
-- **The moment of signature changes everything.** As long as the contributor has not signed, or if the model is in Simple membership, the subscription is edited in place: there is neither a new version nor an amendment. As soon as they have signed, see [Make an amendment](/en/aide/souscriptions/faire-un-avenant), which also details the minimum dates, the confirmation of changes and the elements carried into the amendment.
-- The contributor's **Nom** (Name), **Email** and legal information are always saved directly, even after signature: they do not create a version.
-- The **Annuler** (Cancel) button (at the top of the page, or on a version's row in the **Historique** (History)) deletes the subscription and its contract. It is offered as long as the contract is not signed, including without a contract. Once the contract is signed, it disappears. See [Cancel a subscription](/en/aide/souscriptions/annuler-une-souscription).
+- **The moment of signature changes everything.** As long as the contributor has not signed, or if the model is in Simple membership, the subscription is edited in place: there is neither a new version nor an amendment. As soon as the contract is signed, the sheet offers two separate buttons: **Modifier la souscription** (Edit the subscription) changes only the subscription's contact and the annual review (a box reminds you that these changes do not touch the contract, and saving never creates an amendment), and **Créer un avenant** (Create an amendment) changes what the contract governs. For the latter, see [Make an amendment](/en/aide/souscriptions/faire-un-avenant), which also details the minimum dates, the confirmation of changes and the elements carried into the amendment.
+- The contributor's information (identity, billing, customer account) is always saved directly, even after signature: it does not create a version. After signature, it is corrected from **Modifier le contributeur** (Edit the contributor) and no longer appears in the subscription forms; before signature, the full form keeps it.
+- The **Annuler** (Cancel) button (at the top of the sheet when the **Historique** (History) is not displayed, otherwise on a version's row in the **Historique** (History)) deletes the subscription and its contract. It is offered as long as the contract is not signed, including without a contract. Once the contract is signed, it disappears. See [Cancel a subscription](/en/aide/souscriptions/annuler-une-souscription).
 - The **Montant HT** (Amount excl. VAT) can only be edited if the subscription model has the amount set by the manager. The model's other settings (recurrence, lead times, sending mode) are changed in the model: see [Edit a subscription model](/en/aide/modeles-de-souscription/modifier-un-modele-de-souscription).
 - To find a subscription in the list: see [View and filter subscriptions](/en/aide/souscriptions/consulter-et-filtrer-les-souscriptions). To review past versions: see [View a subscription's version history](/en/aide/souscriptions/consulter-l-historique-des-versions).
 
@@ -99,8 +100,8 @@ Click **Enregistrer** (Save). The message **Modifié(e)** (Edited) confirms the 
 :::accordion-item{label="I'm editing the subscription, but no amendment is offered."}
 The contributor has not signed their contract yet, or the model is in Simple membership: the subscription is edited directly, without an amendment.
 :::
-:::accordion-item{label="The form is greyed out, I can no longer save."}
-Look at the alert at the top of the form: an amendment already exists (open the latest version from the list of subscriptions), or the subscription has ended. Without an alert, the subscription is one-off and cannot be edited.
+:::accordion-item{label="The Modifier la souscription button is greyed out."}
+Hover over it: the tooltip gives the reason (subscription ended, one-off, or a more recent version exists: then open the latest version from the list of subscriptions).
 :::
 :::accordion-item{label="I changed the amount, but my contributions did not change."}
 Saving does not touch contributions already created. To correct one of them, create a credit note and then a new contribution: see [Create a contribution or credit note by hand](/en/aide/contributions/creer-une-contribution-ou-un-avoir).

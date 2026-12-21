@@ -2,7 +2,7 @@
 title: "Inviter plusieurs contributeurs en masse"
 module: "Souscriptions"
 moduleSlug: souscriptions
-order: 6
+order: 7
 actors: ["Gérant"]
 enBref: "Invite d'un coup plusieurs contributeurs à signer un contrat : tu choisis un modèle de souscription, tu importes un fichier Excel avec une ligne par contributeur, tu vérifies le résultat, et Cascade crée les souscriptions et envoie les invitations."
 where: "Souscriptions › Inviter plusieurs contributeurs"

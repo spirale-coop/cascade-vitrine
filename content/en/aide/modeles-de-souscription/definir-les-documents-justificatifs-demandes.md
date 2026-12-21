@@ -56,7 +56,7 @@ Click **Suivant** (Next) up to the last step, **Avenants** (Amendments), then **
 
 ## What happens next?
 
-The documents are only requested when the contract is signed. Here is the journey, first from the contributor's side, then from yours.
+The documents are requested when the contract is signed. A document can also be marked **Annuelle** (Annual): it then has an expiry date, the contributor is reminded by email to renew it and you approve the renewal like a first upload. See [Renew a supporting document every year](/en/aide/modeles-de-souscription/renouveler-chaque-annee-une-piece-justificative). Here is the signing journey, first from the contributor's side, then from yours.
 
 - **Before signing**: when you send a contract for signature, the preparation page recalls the list in a card **Documents que le contributeur doit vous envoyer** (Documents the contributor must send you). See [Send a contract for signature](/en/aide/contrats-et-signature/envoyer-un-contrat-en-signature).
 - **Contributor's side**: they have no account, they act from the link received by email. On the contract page, a card **Justificatifs à fournir** (Supporting documents to provide) shows one field per document, all of them required. They can upload a PDF, JPEG or PNG file (drag and drop or click). They must upload all the documents before they can click **Signer** (Sign); otherwise the screen tells them « Envoyez d'abord tous les justificatifs requis ci-dessus pour pouvoir signer » (First send all the required supporting documents above in order to sign) and a message « Ce justificatif est requis. » (This supporting document is required.) appears under each empty field. If they first have to complete their information, the documents are only requested afterwards. See [Sign a contract (contributor)](/en/aide/contrats-et-signature/signer-un-contrat) and [Upload supporting documents](/en/aide/documents-justificatifs/deposer-des-documents-justificatifs).
@@ -67,6 +67,7 @@ The documents are only requested when the contract is signed. Here is the journe
 
 ## Good to know
 
+- For a document to be renewed every year, tick **Annuelle** (Annual) to the right of its row: see [Renew a supporting document every year](/en/aide/modeles-de-souscription/renouveler-chaque-annee-une-piece-justificative). The other documents are only uploaded once.
 - All the documents in the list are required: there is no optional document. Cascade does not check a file's content, you are the one who judges at review.
 - Cascade does not impose a maximum file size on the contributor; the formats offered are PDF, JPEG and PNG.
 - If you switch a model to **Adhésion simple** (Simple membership), the list of documents is emptied on saving.

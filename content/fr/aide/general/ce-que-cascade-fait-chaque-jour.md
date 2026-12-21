@@ -8,7 +8,7 @@ enBref: "Cascade crée les contributions à venir, émet les factures et effectu
 where: "Automatique (aucun écran)"
 status: review
 needs: []
-glossary: ["adresse-de-facturation", "avoir", "contrat", "contribution", "date-de-fin", "delai-avant-facturation", "delai-de-prelevement", "facture", "recurrent", "souscription"]
+glossary: ["adresse-de-facturation", "avoir", "contrat", "contribution", "date-de-fin", "delai-avant-facturation", "delai-de-prelevement", "facture", "indice-officiel", "recurrent", "souscription"]
 video: ""
 videoStatus: none
 ---
@@ -18,9 +18,13 @@ videoStatus: none
 ## Avant de commencer
 
 - Rien à faire : ces passages sont automatiques pour toutes les cascades. Certains ne concernent que les organisations connectées ou nécessitent l'activation d'une fonctionnalité.
-- Les horaires sont ceux du serveur, en temps universel (UTC) : **5 h, 6 h et 7 h UTC** correspondent à **6 h, 7 h et 8 h à Paris en hiver**, et à **7 h, 8 h et 9 h en été**. Dans la suite, les heures indiquées sont en UTC.
+- Les horaires sont ceux du serveur, en temps universel (UTC) : **5 h, 6 h et 7 h UTC** correspondent à **6 h, 7 h et 8 h à Paris en hiver**, et à **7 h, 8 h et 9 h en été**. Dans la suite, les heures indiquées sont en UTC (4 h 30 et 5 h 30 UTC : 5 h 30 et 6 h 30 à Paris en hiver).
 
 ## Chaque jour
+
+### 4 h 30 — Les indices officiels sont mis à jour
+
+Cascade relit les indices publiés par l'INSEE (IRL, ILC et ILAT) et complète sa table commune à toutes les cascades. Ce passage a lieu avant celui des révisions, qui attendent la dernière valeur publiée. Voir [Réviser chaque année le montant d'une souscription](/aide/contributions/reviser-chaque-annee-le-montant).
 
 ### 5 h — Les contributions à venir sont créées
 
@@ -38,6 +42,10 @@ Les autres souscriptions ne passent pas par ce rendez-vous du matin : leurs cont
 
 Voir [Générer automatiquement les contributions récurrentes](/aide/contributions/generer-automatiquement-les-contributions-recurrentes).
 
+### 5 h 30 — Les révisions de montant sont appliquées
+
+Ce passage concerne les souscriptions dont le modèle a une révision activée. Pour chaque révision dont le jour d'envoi de la lettre est arrivé (la date de révision, ou la date de report, moins le délai de prévenance), Cascade crée la nouvelle version de la souscription et envoie la lettre de révision au contributeur. Il envoie aussi, une fois par date prévue, l'e-mail de synthèse des révisions à venir, et renvoie les lettres qui n'ont pas pu partir. Une révision manquée un jour est appliquée au passage suivant. Ce passage suit celui de 5 h, pour que les nouvelles versions repartent des contributions déjà créées. Voir [Réviser chaque année le montant d'une souscription](/aide/contributions/reviser-chaque-annee-le-montant).
+
 ### 6 h — Les factures arrivées à échéance sont émises et envoyées
 
 Ce passage concerne les contributions dont le modèle de souscription est en mode d'envoi **Facture** avec la facturation automatique réglée (**Facturer automatiquement … jours avant la date de contribution**). Une contribution est facturée quand :
@@ -50,13 +58,27 @@ La facture est datée du jour, son échéance suit le délai de paiement du mod�
 - **Rattrapage** : une contribution dont le jour de facturation est déjà passé (souscription signée tard, contribution créée à la main, passage manqué) est facturée au passage suivant.
 - **Avoirs** : ils ne sont jamais facturés automatiquement. Facture-les depuis la liste : voir [Facturer des contributions (une ou plusieurs à la fois)](/aide/facturation/facturer-des-contributions).
 - **Données manquantes** : une contribution n'est pas facturée s'il manque l'adresse de facturation ou le SIRET de ton organisation, l'adresse de facturation du contributeur, ou le type d'opération. Elle reste en attente, sans message, et sera facturée au premier passage qui suit la correction. Voir [Modifier les réglages de la cascade (identité juridique, IBAN, TVA, adresse, logo, préfixe)](/aide/cascade-et-organisation/modifier-les-reglages-de-la-cascade).
-- **Prélèvement SEPA** : la facture sert de préavis. Si la date de prélèvement prévue tombe moins de 2 jours après la facture, elle est repoussée à 2 jours après. Une fois le prélèvement automatique activé, le passage de 7 h demande les prélèvements éligibles arrivés à date. Voir [Choisir le moyen de paiement par défaut et le délai de prélèvement](/aide/modeles-de-souscription/choisir-le-moyen-de-paiement-par-defaut).
+- **Prélèvement SEPA ou carte** : la facture sert de préavis. Si la date de prélèvement prévue tombe moins de 2 jours après la facture, elle est repoussée à 2 jours après. Une fois le prélèvement automatique activé, le passage de 7 h demande les débits éligibles arrivés à date. Voir [Choisir le moyen de paiement par défaut et le délai de prélèvement](/aide/modeles-de-souscription/choisir-le-moyen-de-paiement-par-defaut).
 
-### 7 h — Les prélèvements arrivés à date sont demandés
+### 9 h — Les pièces annuelles à renouveler sont relancées
 
-Une fois le prélèvement automatique activé, Cascade demande chaque matin les prélèvements SEPA éligibles dont la date est arrivée ou passée. Le paiement passe **En cours**, puis **Payé** ou **Échoué** selon la réponse de la banque. La fonctionnalité est désactivée par défaut en production : tant qu'elle n'est pas activée, aucun prélèvement automatique ne part.
+Ce passage concerne les pièces justificatives cochées **Annuelle** dont la souscription est en cours. Pour chaque pièce en vigueur, Cascade envoie au contributeur un e-mail 7 jours avant l'échéance, le jour de l'échéance, puis 7 jours après, chacun une seule fois et regroupé par souscription. Un passage manqué n'envoie que l'étape la plus tardive atteinte. Le 1er de chaque mois, au même horaire, l'utilisateur principal de l'organisation reçoit le récapitulatif des pièces restées en retard (au moins 10 jours après l'échéance). Voir [Renouveler chaque année une pièce justificative](/aide/modeles-de-souscription/renouveler-chaque-annee-une-piece-justificative).
 
-Un paiement n'est notamment pas prélevé si la contribution n'est pas encore facturée, est déjà payée ou partiellement payée, si un autre prélèvement est en cours ou a échoué, si le montant est inférieur à 0,50 € ou supérieur à 10 000 €, si le compte Stripe de l'organisation n'est pas opérationnel ou si le contributeur n'a pas de mandat SEPA actif. Après un échec, Cascade ne lance pas de nouveau prélèvement automatiquement : reprends la main, par exemple en enregistrant un paiement. Voir [Choisir le moyen de paiement par défaut et le délai de prélèvement](/aide/modeles-de-souscription/choisir-le-moyen-de-paiement-par-defaut).
+### 6 h 30 — Les débits restés sans réponse sont relus
+
+Un débit parti chez Stripe dont la réponse n'est jamais arrivée à Cascade reste **En cours**. Chaque matin, Cascade interroge Stripe sur ces débits et reprend le résultat trouvé (payé ou échoué). Ce passage a lieu avant celui des débits, pour qu'un débit simplement en retard ne bloque pas sa contribution un jour de plus. Un débit sans identifiant chez Stripe n'est pas relu : il reste à traiter dans la page **Débits**. Voir [Encaisser par Stripe (prélèvement SEPA ou carte bancaire)](/aide/paiements/encaisser-par-stripe).
+
+### 7 h — Les prélèvements et débits arrivés à date sont demandés
+
+Une fois le prélèvement automatique activé, Cascade demande chaque matin à Stripe les prélèvements SEPA et les débits de carte éligibles dont la date est arrivée ou passée. Le paiement passe **En cours**, puis **Payé** ou **Échoué** selon la réponse de la banque. Chaque moyen a son propre interrupteur : le débit par carte est désactivé par défaut. Tant qu'un moyen n'est pas activé, rien ne part automatiquement par ce moyen.
+
+Un paiement n'est notamment pas débité si la contribution n'est pas encore facturée (ou si la demande de paiement n'est pas encore envoyée), est déjà payée ou partiellement payée, si un autre débit est en cours ou a échoué, si le montant est inférieur à 0,50 € ou supérieur au plafond du moyen (10 000 € en SEPA, 999 999,99 € par carte), si le compte Stripe de l'organisation n'est pas opérationnel, si le contributeur n'a jamais enregistré de mandat ou n'a pas de mandat actif pour ce moyen, ou si sa carte est expirée.
+
+Après un échec, Cascade ne retente pas le débit tout seul. Il repart quand le contributeur enregistre un nouveau mandat ou une nouvelle carte, ou quand le gérant rétablit le mandat : au plus tôt 2 jours plus tard, à la date annoncée au contributeur. Sinon, reprends la main : programme le débit avec **Déclencher le prélèvement** ou enregistre un paiement. Voir [Choisir le moyen de paiement par défaut et le délai de prélèvement](/aide/modeles-de-souscription/choisir-le-moyen-de-paiement-par-defaut).
+
+### 9 h — Les cartes qui expirent bientôt sont signalées
+
+Une fois le paiement par carte activé, Cascade prévient chaque contributeur dont la carte enregistrée expire d'ici la fin du mois prochain, par un e-mail qui l'invite à en enregistrer une nouvelle. L'e-mail ne part qu'une fois par date d'expiration : un passage manqué est rattrapé le lendemain. Voir [Encaisser par Stripe (prélèvement SEPA ou carte bancaire)](/aide/paiements/encaisser-par-stripe).
 
 ### Toutes les heures — La connexion à SuperPDP est relue
 
@@ -78,7 +100,7 @@ Un fichier déposé par un contributeur mais jamais envoyé avec sa signature (u
 ## Bon à savoir
 
 - Il n'y a pas de bouton pour lancer ces passages à la main. Pour facturer tout de suite, facture depuis la liste des contributions.
-- Les passages de 5 h et 6 h sont dans cet ordre exprès : une contribution créée à 5 h dont le jour de facturation est déjà arrivé est facturée dès 6 h, le même matin. Le passage des prélèvements suit à 7 h, lorsqu'il est activé.
+- Les passages de 5 h et 6 h sont dans cet ordre exprès : une contribution créée à 5 h dont le jour de facturation est déjà arrivé est facturée dès 6 h, le même matin. Le passage des débits suit à 7 h, lorsqu'il est activé, après la relecture de 6 h 30.
 - Un avenant signé remplace les contributions automatiques non facturées à partir de sa date de prise d'effet ; les contributions déjà facturées et celles créées à la main sont conservées. Voir [Faire un avenant](/aide/souscriptions/faire-un-avenant).
 - Une facture émise n'est jamais modifiée, même si un avenant change ensuite le montant.
 

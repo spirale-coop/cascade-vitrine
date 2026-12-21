@@ -6,7 +6,7 @@ order: 1
 actors: ["Manager"]
 enBref: "Cancel a subscription as long as its contract is not signed by both parties: it is then permanently deleted, along with its contract."
 where: "Subscriptions › (the contributor) › Cancel"
-status: valid
+status: review
 needs: ["creer-une-souscription"]
 glossary: ["avenant", "contrat", "contributeur", "historique", "souscription", "version"]
 video: ""
@@ -22,17 +22,17 @@ videoStatus: none
 
 ### 1. Open the subscription
 
-In the menu, go to **Souscriptions** (Subscriptions), then click the contributor's name. You land on their subscription page (the latest version, if there are several).
+In the menu, go to **Souscriptions** (Subscriptions), then click the contributor's name. You land on their subscription's sheet, read-only (the latest version, if there are several).
 
 ![The list of subscriptions, with the name of the contributor to open](/aide/annuler-une-souscription/annuler-souscription-01-liste.png)
 
 ### 2. Find the Cancel button
 
-The red **Annuler** (Cancel) button is at the top right of the page. It cancels the version you are viewing.
+When the subscription has only one version and no contract (the **Historique** (History) is then not displayed), the red **Annuler** (Cancel) button is at the top right of the sheet. It cancels this version. As soon as the **Historique** (History) is displayed, you cancel from the row of the version concerned (see below).
 
-![The Annuler (Cancel) button at the top right of the page](/aide/annuler-une-souscription/annuler-souscription-02-bouton-fiche.png)
+![The Annuler (Cancel) button at the top right of the sheet](/aide/annuler-une-souscription/annuler-souscription-02-bouton-fiche.png)
 
-The **Historique** (History) block, at the top of the page, also offers an **Annuler** (Cancel) button on versions whose contract is not signed, subject to the conditions on contributions and direct debits. It is used to cancel a specific version, for example an amendment in progress while the previous version is already signed (see [View a subscription's version history](/en/aide/souscriptions/consulter-l-historique-des-versions)).
+The **Historique** (History) block, under the sheet, offers an **Annuler** (Cancel) button on versions whose contract is not signed, subject to the conditions on contributions and direct debits. It is used to cancel a specific version. On an amendment not yet signed, the button is called **Retirer l'avenant** (Withdraw the amendment), with below it « Pas encore signé : vous pouvez retirer l'avenant, le contrat signé continue. » (Not yet signed: you can withdraw the amendment, the signed contract continues.): the **Retirer cet avenant ?** (Withdraw this amendment?) window recalls what it changes and states that the signed contract continues unchanged; its buttons are **Garder l'avenant** (Keep the amendment) and **Retirer l'avenant** (Withdraw the amendment). You then return to the previous version with the message « L'avenant a été retiré. Le contrat signé continue. » (The amendment has been withdrawn. The signed contract continues.) (see [View a subscription's version history](/en/aide/souscriptions/consulter-l-historique-des-versions)).
 
 ![The Annuler (Cancel) button of a version in the Historique (History) block](/aide/annuler-une-souscription/annuler-souscription-03-bouton-historique.png)
 
@@ -49,7 +49,7 @@ You go back to the list of subscriptions, with the message « La souscription a 
 ## What happens next?
 
 - **What is deleted**: the cancelled version and its contract. If it was the only version, the subscription disappears entirely from the list. The contributor also disappears from your Cascade if they have no other subscription with you.
-- **If there were other versions** (for example a cancelled amendment): the previous versions are kept and the subscription stays in the list.
+- **If there were other versions** (for example a withdrawn amendment): the previous versions are kept and the subscription stays in the list. You return to the previous version (the message is « La révision a bien été annulée. » (The revision has been cancelled.) for a revision), and no longer to the list.
 - **Contributions**: for a model with a contract, no contribution is generated automatically before both parties have signed (see [What Cascade does every day](/en/aide/general/ce-que-cascade-fait-chaque-jour)). In simple membership, cancellation is still possible even if contributions exist: pending contributions and their unpaid payments are deleted. It is not possible if a contribution is invoiced, paid or corrected by a credit note from another version.
 - **Contributor**: no email is sent to inform them of the cancellation. Remember to let them know yourself if they had already received an invitation.
 

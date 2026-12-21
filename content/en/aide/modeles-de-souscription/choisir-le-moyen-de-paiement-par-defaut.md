@@ -37,7 +37,7 @@ This choice is only a starting point: each subscription takes over this method a
 
 ### 3. Set the direct debit lead time
 
-With **Prélèvement SEPA**, fill in **Prélever … jours avant la date de contribution** (Debit … days before the contribution date): this is the number of days before the contribution date at which the direct debit takes place. This field is required for direct debit. It appears when the sending method is **Facture**; with another payment method, you can leave it empty.
+With **Prélèvement SEPA**, fill in **Prélever … jours après l'échéance de la facture** (Debit … days after the invoice due date): this is the number of days, relative to the invoice due date, at which the direct debit takes place. A negative number debits before the due date; the screen shows the maximum lead time possible with the model's payment terms, and a dated example shows you the resulting direct debit date. This field is required for direct debit. It appears when the sending method is **Facture**; with another payment method, you can leave it empty.
 
 Direct debit needs automatic invoicing (**Facturer automatiquement … jours avant la date de contribution**): it is the invoice that notifies the contributor. The *notice period* is the number of days between the invoice and the direct debit.
 
@@ -45,14 +45,12 @@ Example: invoicing 20 days before the contribution date and direct debit 5 days 
 
 ![The Prélèvement SEPA method and its direct debit lead time](/aide/choisir-le-moyen-de-paiement-par-defaut/moyen-paiement-prelevement-03-prelevement.png)
 
-Two rules govern this notice period:
+Two things to know about this notice period:
 
-- There must be **at least 2 days** between the invoice and the direct debit. Below that, the model is refused, with a message giving the maximum lead time possible.
-- Between 2 and 13 days, the model is accepted but a box warns you: **Vous devez mentionner ce préavis réduit dans vos contrats.** (You must mention this shortened notice period in your contracts.) The notice period is available as data to insert in the contract: **Préavis de prélèvement (jours)** (Direct debit notice (days)).
+- Between 2 and 13 days, the model is accepted but a box (**Préavis d'au moins … jours entre la facture et le prélèvement** (Notice of at least … days between the invoice and the direct debit)) warns you: **Vous devez mentionner ce préavis réduit dans vos contrats.** (You must mention this shortened notice period in your contracts.) The notice period is available as data to insert in the contract: **Préavis de prélèvement (jours)** (Direct debit notice (days)).
+- The notice period never goes below **2 days**, and a notice period that is too short is not refused. If you enter a lead time more negative than the maximum shown under the field, the box shows **Préavis d'au moins 2 jours entre la facture et le prélèvement** (Notice of at least 2 days between the invoice and the direct debit) and the model is saved, with this maximum as the lead time.
 
-![The shortened notice warning (invoice 10 days before, direct debit 5 days before)](/aide/choisir-le-moyen-de-paiement-par-defaut/moyen-paiement-prelevement-04-preavis-reduit.png)
-
-![The refusal of a lead time that is too short, with the maximum lead time indicated](/aide/choisir-le-moyen-de-paiement-par-defaut/moyen-paiement-prelevement-05-refus.png)
+![The shortened notice warning (here, a notice of at least 10 days between the invoice and the direct debit)](/aide/choisir-le-moyen-de-paiement-par-defaut/moyen-paiement-prelevement-04-preavis-reduit.png)
 
 If the organization's online payment account cannot collect payments yet, a box **Le compte Stripe de l'organisation ne peut pas encore encaisser** (The organization's Stripe account cannot collect payments yet) tells you the account's status, with the **Configurer le compte Stripe** (Set up the Stripe account) button. You can still save the model.
 
@@ -92,7 +90,7 @@ To change the method of an existing subscription, open it from **Souscriptions**
 
 - Direct debit only exists with automatic invoicing: without it, the direct debit lead time is refused.
 - As long as a subscription of the model is on direct debit, you cannot empty the model's direct debit lead time or remove its automatic invoicing: first change the payment method of these subscriptions.
-- A one-time subscription can no longer be edited once created: its payment method is therefore the one chosen at creation.
+- A one-off subscription can no longer be edited once created: its payment method is therefore the one chosen at creation.
 - With a signed contract, changing a subscription's payment method creates an amendment like any other change.
 - The bulk import has no column for the payment method: imported subscriptions take the model's. See [Invite several contributors in bulk](/en/aide/souscriptions/inviter-plusieurs-contributeurs-en-masse).
 - When you change a model setting (for example the sending method), the fields that no longer apply are reset; the payment method, however, is kept.
@@ -100,11 +98,11 @@ To change the method of an existing subscription, open it from **Souscriptions**
 ## Frequently asked questions
 
 ::accordion
-:::accordion-item{label="I don't see the « Prélever … jours avant la date de contribution » field."}
+:::accordion-item{label="I don't see the « Prélever … jours après l'échéance de la facture » field."}
 It only appears if the model's sending method is **Facture** (Invoice).
 :::
-:::accordion-item{label="The model is refused although I filled in a direct debit lead time."}
-Check the automatic invoicing and the gap with the direct debit lead time: there must be at least 2 days between the invoice and the direct debit. With invoicing 10 days before the contribution date, the direct debit must take place at most 8 days before.
+:::accordion-item{label="I entered a direct debit lead time, but the model kept another one."}
+If your lead time is more negative than the maximum shown under the field, Cascade does not refuse the model: it keeps this maximum, which leaves at least 2 days between the invoice and the direct debit. Reopen the model to check the saved lead time.
 :::
 :::accordion-item{label="I changed the model's payment method, but my subscriptions did not change."}
 That is normal: the model's method is only a starting point for new subscriptions. Edit each subscription concerned.

@@ -37,7 +37,7 @@ Ce choix n'est qu'un point de départ : chaque souscription reprend ce moyen et 
 
 ### 3. Règle le délai de prélèvement
 
-Avec **Prélèvement SEPA**, renseigne **Prélever … jours avant la date de contribution** : c'est le nombre de jours avant la date de la contribution auquel le prélèvement a lieu. Ce champ est obligatoire pour le prélèvement. Il apparaît quand le mode d'envoi est **Facture** ; avec un autre moyen de paiement, tu peux le laisser vide.
+Avec **Prélèvement SEPA**, renseigne **Prélever … jours après l'échéance de la facture** : c'est le nombre de jours, par rapport à l'échéance de la facture, auquel le prélèvement a lieu. Un nombre négatif prélève avant l'échéance ; l'écran indique le délai maximum possible avec les conditions de règlement du modèle, et un exemple daté te montre la date de prélèvement obtenue. Ce champ est obligatoire pour le prélèvement. Il apparaît quand le mode d'envoi est **Facture** ; avec un autre moyen de paiement, tu peux le laisser vide.
 
 Le prélèvement a besoin de la facturation automatique (**Facturer automatiquement … jours avant la date de contribution**) : c'est la facture qui prévient le contributeur. Le *préavis* est le nombre de jours entre la facture et le prélèvement.
 
@@ -45,14 +45,12 @@ Exemple : facturation 20 jours avant la date de contribution et prélèvement 5 
 
 ![Le moyen Prélèvement SEPA et son délai de prélèvement](/aide/choisir-le-moyen-de-paiement-par-defaut/moyen-paiement-prelevement-03-prelevement.png)
 
-Deux règles encadrent ce préavis :
+Deux points à connaître sur ce préavis :
 
-- Il faut **au moins 2 jours** entre la facture et le prélèvement. En dessous, le modèle est refusé, avec un message qui donne le délai maximum possible.
-- Entre 2 et 13 jours, le modèle est accepté mais un encadré t'avertit : **Vous devez mentionner ce préavis réduit dans vos contrats.** Le préavis est disponible comme donnée à insérer dans le contrat : **Préavis de prélèvement (jours)**.
+- Entre 2 et 13 jours, le modèle est accepté mais un encadré (**Préavis d'au moins … jours entre la facture et le prélèvement**) t'avertit : **Vous devez mentionner ce préavis réduit dans vos contrats.** Le préavis est disponible comme donnée à insérer dans le contrat : **Préavis de prélèvement (jours)**.
+- Le préavis ne descend jamais sous **2 jours**, et un préavis trop court n'est pas refusé. Si tu saisis un délai plus négatif que le maximum indiqué sous le champ, l'encadré affiche **Préavis d'au moins 2 jours entre la facture et le prélèvement** et le modèle s'enregistre, avec ce maximum comme délai.
 
-![L'avertissement de préavis réduit (facture 10 jours avant, prélèvement 5 jours avant)](/aide/choisir-le-moyen-de-paiement-par-defaut/moyen-paiement-prelevement-04-preavis-reduit.png)
-
-![Le refus d'un délai trop court, avec le délai maximum indiqué](/aide/choisir-le-moyen-de-paiement-par-defaut/moyen-paiement-prelevement-05-refus.png)
+![L'avertissement de préavis réduit (ici, un préavis d'au moins 10 jours entre la facture et le prélèvement)](/aide/choisir-le-moyen-de-paiement-par-defaut/moyen-paiement-prelevement-04-preavis-reduit.png)
 
 Si le compte de paiement en ligne de l'organisation ne peut pas encore encaisser, un encadré **Le compte Stripe de l'organisation ne peut pas encore encaisser** t'indique l'état du compte, avec le bouton **Configurer le compte Stripe**. Tu peux quand même enregistrer le modèle.
 
@@ -100,11 +98,11 @@ Pour changer le moyen d'une souscription existante, ouvre-la depuis **Souscripti
 ## Questions fréquentes
 
 ::accordion
-:::accordion-item{label="Je ne vois pas le champ « Prélever … jours avant la date de contribution »."}
+:::accordion-item{label="Je ne vois pas le champ « Prélever … jours après l'échéance de la facture »."}
 Il n'apparaît que si le mode d'envoi du modèle est **Facture**.
 :::
-:::accordion-item{label="Le modèle est refusé alors que j'ai renseigné un délai de prélèvement."}
-Vérifie la facturation automatique et l'écart avec le délai de prélèvement : il faut au moins 2 jours entre la facture et le prélèvement. Avec une facturation 10 jours avant la date de contribution, le prélèvement doit avoir lieu au plus 8 jours avant.
+:::accordion-item{label="J'ai saisi un délai de prélèvement, mais le modèle en a gardé un autre."}
+Si ton délai est plus négatif que le maximum indiqué sous le champ, Cascade ne refuse pas le modèle : elle garde ce maximum, qui laisse au moins 2 jours entre la facture et le prélèvement. Rouvre le modèle pour relire le délai enregistré.
 :::
 :::accordion-item{label="J'ai changé le moyen de paiement du modèle, mais mes souscriptions n'ont pas changé."}
 C'est normal : le moyen du modèle ne sert que de point de départ pour les nouvelles souscriptions. Modifie chaque souscription concernée.

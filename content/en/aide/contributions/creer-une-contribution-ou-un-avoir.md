@@ -2,7 +2,7 @@
 title: "Create a contribution or credit note by hand"
 module: "Contributions"
 moduleSlug: contributions
-order: 2
+order: 3
 actors: ["Manager"]
 enBref: "Add a contribution to a subscription yourself, on top of the automatically generated ones: one-off fees, an adjustment… With a negative amount, you create a credit note that corrects a contribution that is already due."
 where: "Contributions › Create a contribution"
@@ -94,6 +94,7 @@ Click **Créer** (Create). You go back to the list of contributions, where your 
 - The amount cannot be zero.
 - A contribution you created is kept when the subscription changes version, unlike the upcoming automatic contributions, which are replaced.
 - SEPA direct debit is refused if the subscription model has no direct debit lead time.
+- To create many contributions at once (one per subscription, with different amounts), use [Create contributions in bulk from a file](/en/aide/contributions/creer-des-contributions-en-masse): the rules are the same.
 
 ## Frequently asked questions
 

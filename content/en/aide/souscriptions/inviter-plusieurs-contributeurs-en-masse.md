@@ -2,7 +2,7 @@
 title: "Invite several contributors in bulk"
 module: "Subscriptions"
 moduleSlug: souscriptions
-order: 6
+order: 7
 actors: ["Manager"]
 enBref: "Invite several contributors at once to sign a contract: you choose a subscription model, import an Excel file with one row per contributor, check the result, and Cascade creates the subscriptions and sends the invitations."
 where: "Subscriptions › Invite several contributors"

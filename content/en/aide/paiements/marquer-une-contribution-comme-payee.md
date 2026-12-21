@@ -2,7 +2,7 @@
 title: "Mark a contribution as paid"
 module: "Payments"
 moduleSlug: paiements
-order: 2
+order: 3
 actors: ["Manager"]
 enBref: "Record on a contribution a payment received outside the application: transfer, cheque or cash. Its status updates by itself: paid if everything is settled, partially paid otherwise."
 where: "Contributions › ⋮ at the end of the row › Add a payment"
