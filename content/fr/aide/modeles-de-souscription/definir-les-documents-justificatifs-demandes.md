@@ -56,7 +56,7 @@ Clique sur **Suivant** jusqu'à la dernière étape, **Avenants**, puis sur **En
 
 ## Et ensuite ?
 
-Les documents ne sont demandés qu'au moment de la signature du contrat. Voici le parcours, du côté du contributeur puis du tien.
+Les documents sont demandés au moment de la signature du contrat. Un document peut aussi être marqué **Annuelle** : il a alors une échéance, le contributeur est relancé par e-mail pour le renouveler et tu valides le renouvellement comme un premier dépôt. Voir [Renouveler chaque année une pièce justificative](/aide/modeles-de-souscription/renouveler-chaque-annee-une-piece-justificative). Voici le parcours de la signature, du côté du contributeur puis du tien.
 
 - **Avant la signature** : quand tu envoies un contrat en signature, la page de préparation rappelle la liste dans une carte **Documents que le contributeur doit vous envoyer**. Voir [Envoyer un contrat en signature](/aide/contrats-et-signature/envoyer-un-contrat-en-signature).
 - **Côté contributeur** : il n'a pas de compte, il agit depuis le lien reçu par e-mail. Sur la page du contrat, une carte **Justificatifs à fournir** affiche un champ par document, tous obligatoires. Il peut déposer un fichier PDF, JPEG ou PNG (glisser-déposer ou clic). Il doit déposer tous les documents avant de pouvoir cliquer sur **Signer** ; sinon l'écran lui indique « Envoyez d'abord tous les justificatifs requis ci-dessus pour pouvoir signer » et un message « Ce justificatif est requis. » apparaît sous chaque champ vide. S'il doit d'abord compléter ses informations, les documents ne lui sont demandés qu'ensuite. Voir [Signer un contrat (contributeur)](/aide/contrats-et-signature/signer-un-contrat) et [Déposer des documents justificatifs](/aide/documents-justificatifs/deposer-des-documents-justificatifs).
@@ -67,6 +67,7 @@ Les documents ne sont demandés qu'au moment de la signature du contrat. Voici l
 
 ## Bon à savoir
 
+- Pour qu'un document soit renouvelé chaque année, coche **Annuelle** à droite de sa ligne : voir [Renouveler chaque année une pièce justificative](/aide/modeles-de-souscription/renouveler-chaque-annee-une-piece-justificative). Les autres documents ne sont déposés qu'une fois.
 - Tous les documents de la liste sont obligatoires : il n'existe pas de document facultatif. Cascade ne vérifie pas le contenu d'un fichier, c'est toi qui juges à la validation.
 - Cascade n'impose pas de taille maximale de fichier au contributeur ; les formats proposés sont PDF, JPEG et PNG.
 - Si tu passes un modèle en **Adhésion simple**, la liste des documents est vidée à l'enregistrement.

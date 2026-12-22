@@ -4,7 +4,7 @@ module: "Facturation"
 moduleSlug: facturation
 order: 5
 actors: ["Gérant"]
-enBref: "Vois où en est une facture envoyée par voie électronique grâce à la pastille placée à côté de son numéro, et renvoie-la quand l'envoi a échoué pour une raison qui ne tient pas à la facture."
+enBref: "Vois où en est une facture envoyée par voie électronique, ou déclarée à l'administration quand son client est un particulier ou une entreprise étrangère, grâce à la pastille placée à côté de son numéro, et renvoie-la quand l'envoi a échoué pour une raison qui ne tient pas à la facture."
 where: "Contributions › (la contribution) › N° facture › pastille de statut"
 status: review
 needs: ["facturer-des-contributions", "modifier-les-reglages-de-la-cascade"]
@@ -16,6 +16,7 @@ videoStatus: none
 ## Avant de commencer
 
 - Ton organisation doit être connectée à SuperPDP, le service par lequel Cascade envoie les factures à la plateforme agréée, et son état doit être **Opérationnel**. Voir [Modifier les réglages de la cascade (identité juridique, IBAN, TVA, adresse, logo, préfixe)](/aide/cascade-et-organisation/modifier-les-reglages-de-la-cascade). Pour l'instant, cette connexion n'est pas ouverte en production : tant qu'aucune organisation n'est connectée, aucune pastille n'apparaît.
+- Pour que les factures aux particuliers et aux entreprises d'un autre pays soient déclarées (voir l'étape 2), une organisation française qui facture la TVA choisit son **Régime de déclaration de TVA** dans les réglages de la cascade, à côté de son statut de TVA. Une organisation en franchise de TVA n'a rien à renseigner.
 - Seules les factures émises *après* la connexion sont envoyées : connecter l'organisation n'envoie aucune facture déjà créée. Voir [Facturer des contributions (une ou plusieurs à la fois)](/aide/facturation/facturer-des-contributions) et [Facturer automatiquement](/aide/facturation/facturer-automatiquement).
 
 ## Étapes
@@ -32,6 +33,7 @@ La pastille est une icône seule, dont la couleur indique la situation :
 
 - **Gris** (flèche d'envoi) : la facture est en route (déposée, émise, reçue par la plateforme).
 - **Vert** (coche) : la facture est arrivée chez le destinataire ou a été traitée (mise à disposition, prise en charge, approuvée, payée…).
+- **Vert** (bâtiment) : **E-reporting**. La facture a été transmise à SuperPDP pour être déclarée à l'administration, parce que son client est un particulier ou une entreprise d'un autre pays : il n'a rien reçu par voie électronique et reçoit son PDF par e-mail, comme avant. Cette pastille remplace celles de la transmission ; si la déclaration échoue, tu vois la pastille rouge habituelle.
 - **Orange** (triangle) : la facture est **En litige** ou **Suspendue**.
 - **Rouge** (croix) : la facture a été rejetée, refusée ou jugée irrecevable.
 - **Orange** (document) : **PDF uniquement**, la facture n'est pas partie par voie électronique (voir l'étape 5).
@@ -53,24 +55,27 @@ Pour une organisation en Belgique, les statuts sont ceux du réseau Peppol : **T
 
 La pastille ne montre que le statut le plus récent, sans historique.
 
+Pour retrouver les factures déclarées, ouvre le filtre **Facture électronique** de la liste et choisis **E-reporting**.
+
 ### 5. Comprends « PDF uniquement » et « Anomalie »
 
 **PDF uniquement** : le contributeur a bien reçu le PDF par e-mail, mais la facture n'est pas transmise à la plateforme. L'infobulle en donne les raisons, par exemple :
 
-- l'acheteur n'a pas de SIRET (ou de N°BCE), ou n'est pas dans le même pays que le vendeur ;
-- la facture est à 0 % de TVA, ou le vendeur n'a pas de numéro de TVA ;
+- la facture est à 0 % de TVA sans motif d'exonération, ou le vendeur n'a pas de numéro de TVA ;
+- le client est un particulier (ou une entreprise sans numéro d'entreprise) et la facture ne porte pas son adresse e-mail ;
+- la cascade n'a pas encore de régime de déclaration de TVA dans ses réglages : la facture aux particuliers ou à l'étranger attend ;
 - la facture n'a pas de désignation, ou la cascade n'a pas de préfixe de facture défini ;
 - le vendeur n'est pas connecté à SuperPDP, ou le vendeur ou l'acheteur est introuvable dans l'annuaire des entreprises ;
 - la plateforme a refusé l'adresse de l'acheteur ;
 - c'est un avoir dont la facture d'origine n'a pas été transmise, ou une facture annulée par un avoir avant son envoi.
 
-Quand la raison vient d'une donnée de la facture (SIRET, numéro de TVA, désignation…), l'infobulle ajoute **Pour corriger : émettre un avoir puis une nouvelle facture** : une facture émise ne change jamais.
+Quand la raison vient d'une donnée de la facture (numéro de TVA, désignation, e-mail du client…), l'infobulle ajoute **Pour corriger : émettre un avoir puis une nouvelle facture** : une facture émise ne change jamais.
 
 **Anomalie** : l'envoi a échoué pour une raison que Cascade ne sait pas traiter (refus inattendu, SuperPDP injoignable après plusieurs essais…). L'infobulle ne donne pas la cause, que l'équipe lit de son côté.
 
 ### 6. Renvoie la facture si c'est possible
 
-Quand un nouvel envoi peut aboutir, une seconde pastille bleue, **Renvoi possible**, apparaît à côté de la première. C'est le cas d'une anomalie, d'un vendeur non connecté, d'un vendeur ou d'un acheteur introuvable dans l'annuaire, ou d'une adresse d'acheteur refusée par la plateforme (elle est alors recalculée au nouvel envoi).
+Quand un nouvel envoi peut aboutir, une seconde pastille bleue, **Renvoi possible**, apparaît à côté de la première. C'est le cas d'une anomalie, d'un vendeur non connecté, d'un régime de déclaration de TVA non renseigné, d'un vendeur ou d'un acheteur introuvable dans l'annuaire, ou d'une adresse d'acheteur refusée par la plateforme (elle est alors recalculée au nouvel envoi).
 
 ![Pastille bleue « Renvoi possible » à côté de la pastille « PDF uniquement »](/aide/suivre-le-statut-d-une-facture-electronique/suivre-statut-facture-06a-renvoi-possible.png)
 
@@ -87,13 +92,16 @@ Un message confirme : **1 facture sera renvoyée à la plateforme**, ou **N fact
 
 - **Mise à jour** : Cascade relit le statut de chaque facture envoyée toute la journée, tant que l'organisation est opérationnelle (voir [Ce que Cascade fait chaque jour](/aide/general/ce-que-cascade-fait-chaque-jour)). Recharge la liste pour voir un nouveau statut.
 - **Après un renvoi** : la facture est remise en file d'attente puis suivie comme les autres. Si le blocage persiste, elle revient en **PDF uniquement** ou en **Anomalie**.
+- **Après le choix du régime de déclaration de TVA** : les factures restées en **PDF uniquement** faute de régime partent d'elles-mêmes dès que tu enregistres le réglage, sans renvoi de ta part.
 - **Après une reconnexion** : les factures restées en « PDF uniquement » parce que le vendeur n'était pas connecté sont renvoyées d'elles-mêmes. Les anomalies et les adresses introuvables ne le sont pas.
 - Cascade n'envoie aucun e-mail ni notification quand un statut change ou qu'un envoi échoue.
 
 ## Bon à savoir
 
 - Le contributeur reçoit toujours le PDF par e-mail, quel que soit le sort de l'envoi électronique. Voir [Envoyer la facture par e-mail au contributeur](/aide/facturation/envoyer-la-facture-par-e-mail).
-- Il n'y a pas de rattrapage : une facture créée avant la connexion de l'organisation n'est jamais envoyée à la plateforme.
+- Il n'y a pas de rattrapage : une facture créée avant la connexion de l'organisation n'est jamais envoyée à la plateforme. Il en va de même des factures aux particuliers et à l'étranger émises avant que Cascade les déclare, sauf celles qui attendaient une reconnexion ou le choix du régime.
+- Un client sans numéro d'entreprise est considéré comme un particulier, quel que soit son pays.
+- Une facture déclarée reste affichée **E-reporting** : un rejet ultérieur par l'administration n'est pas remonté dans Cascade.
 - Une facture refusée pour une donnée qu'elle contient ne se renvoie pas : émets un avoir puis une nouvelle facture.
 - Dès qu'un avoir existe sur une facture non transmise, elle ne peut plus être renvoyée.
 - Si l'organisation est déconnectée de SuperPDP, le suivi des statuts s'arrête jusqu'à la reconnexion.

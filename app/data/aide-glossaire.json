@@ -78,7 +78,24 @@
       "consulter-et-filtrer-les-souscriptions",
       "annuler-une-souscription",
       "relancer-l-invitation-a-signer",
-      "modifier-une-souscription"
+      "modifier-une-souscription",
+      "reperer-et-regulariser-les-ecarts",
+      "reviser-chaque-annee-le-montant",
+      "faire-des-avenants-en-masse"
+    ]
+  },
+  {
+    "slug": "avenant-en-masse",
+    "term": "Avenant en masse",
+    "en": "Bulk amendment",
+    "nature": "concept",
+    "definition": [
+      "Un même avenant (nouveau montant et/ou nouvelle date de fin) appliqué en une fois aux souscriptions d'un seul modèle de souscription. Chaque souscription reçoit son propre avenant, identique à celui qu'on aurait fait depuis la souscription."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "faire-des-avenants-en-masse"
     ]
   },
   {
@@ -103,7 +120,24 @@
       "envoyer-la-facture-par-e-mail",
       "consulter-et-filtrer-les-contributions",
       "suivre-le-statut-d-une-facture-electronique",
-      "exporter-les-ventes-vers-la-comptabilite"
+      "exporter-les-ventes-vers-la-comptabilite",
+      "creer-des-contributions-en-masse",
+      "reperer-et-regulariser-les-ecarts"
+    ]
+  },
+  {
+    "slug": "caracteristique",
+    "term": "Caractéristique",
+    "en": null,
+    "nature": "concept",
+    "definition": [
+      "Information décrivant les ressources d'un type de ressources (étage, surface, équipement, nombre de places…). Elle a un libellé et un type (texte, nombre, sélecteur, oui/non, surface, montant), peut être obligatoire, affichée dans le choix de la ressource, ou servir de capacité."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "gerer-les-types-de-ressources",
+      "suivre-l-occupation-des-ressources"
     ]
   },
   {
@@ -213,7 +247,9 @@
     "articles": [
       "connecter-le-compte-stripe",
       "choisir-le-moyen-de-paiement-par-defaut",
-      "modifier-les-reglages-de-la-cascade"
+      "modifier-les-reglages-de-la-cascade",
+      "encaisser-par-stripe",
+      "souscrire-seul-a-un-modele-payant"
     ]
   },
   {
@@ -265,7 +301,9 @@
       "annuler-une-souscription",
       "modifier-une-souscription",
       "inviter-plusieurs-contributeurs-en-masse",
-      "consulter-la-liste-des-modeles"
+      "consulter-la-liste-des-modeles",
+      "reviser-chaque-annee-le-montant",
+      "renouveler-chaque-annee-une-piece-justificative"
     ]
   },
   {
@@ -298,7 +336,14 @@
       "annuler-une-souscription",
       "modifier-une-souscription",
       "facturer-des-contributions",
-      "consulter-et-filtrer-les-contributions"
+      "consulter-et-filtrer-les-contributions",
+      "creer-des-contributions-en-masse",
+      "reperer-et-regulariser-les-ecarts",
+      "reviser-chaque-annee-le-montant",
+      "renouveler-chaque-annee-une-piece-justificative",
+      "encaisser-par-stripe",
+      "faire-des-avenants-en-masse",
+      "souscrire-seul-a-un-modele-payant"
     ]
   },
   {
@@ -330,7 +375,29 @@
       "envoyer-la-facture-par-e-mail",
       "consulter-et-filtrer-les-souscriptions",
       "modifier-une-souscription",
-      "suivre-le-statut-d-une-facture-electronique"
+      "suivre-le-statut-d-une-facture-electronique",
+      "creer-des-contributions-en-masse",
+      "reperer-et-regulariser-les-ecarts",
+      "reviser-chaque-annee-le-montant",
+      "encaisser-par-stripe",
+      "souscrire-seul-a-un-modele-payant"
+    ]
+  },
+  {
+    "slug": "creneau",
+    "term": "Créneau",
+    "en": null,
+    "nature": "concept",
+    "definition": [
+      "Période réservée sur une ressource d'un type à l'heure, avec une heure de début et une heure de fin. Il respecte les règles d'usage du type : pas des créneaux, durées minimale et maximale, plages réservables."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "gerer-les-types-de-ressources",
+      "rendre-une-ressource-indisponible",
+      "suivre-l-occupation-des-ressources",
+      "souscrire-seul-a-un-modele-payant"
     ]
   },
   {
@@ -344,7 +411,9 @@
     ],
     "values": "Semaine, Mois, Trimestre, Année",
     "parent": "recurrent",
-    "articles": []
+    "articles": [
+      "reviser-chaque-annee-le-montant"
+    ]
   },
   {
     "slug": "date-de-fin",
@@ -368,7 +437,8 @@
       "consulter-l-historique-des-versions",
       "generer-automatiquement-les-contributions-recurrentes",
       "modifier-une-souscription",
-      "inviter-plusieurs-contributeurs-en-masse"
+      "inviter-plusieurs-contributeurs-en-masse",
+      "faire-des-avenants-en-masse"
     ]
   },
   {
@@ -406,7 +476,55 @@
       "consulter-l-historique-des-versions",
       "generer-automatiquement-les-contributions-recurrentes",
       "modifier-une-souscription",
-      "inviter-plusieurs-contributeurs-en-masse"
+      "inviter-plusieurs-contributeurs-en-masse",
+      "creer-des-contributions-en-masse",
+      "reperer-et-regulariser-les-ecarts",
+      "reviser-chaque-annee-le-montant",
+      "faire-des-avenants-en-masse"
+    ]
+  },
+  {
+    "slug": "date-de-revision",
+    "term": "Date de révision",
+    "en": null,
+    "nature": "champ",
+    "definition": [
+      "La prochaine échéance de révision d'une souscription : toujours un début de période (selon la récurrence du modèle).",
+      "Elle passe à l'année suivante à chaque révision appliquée ou abandonnée.",
+      "Sans date de révision (ni indice de référence, en mode indice), la souscription est « à configurer » : aucune révision n'est calculée ni envoyée."
+    ],
+    "values": "Un début de période",
+    "parent": null,
+    "articles": [
+      "reviser-chaque-annee-le-montant"
+    ]
+  },
+  {
+    "slug": "debit",
+    "term": "Débit",
+    "en": "Debit",
+    "nature": "concept",
+    "definition": [
+      "Un paiement que Cascade déclenche elle-même via Stripe, sans action du contributeur, sur le mandat qu'il a enregistré : prélèvement SEPA ou débit de carte. Il est créé à la date prévue pour la contribution, Stripe en confirme l'issue (en cours, payé, échoué, contesté) et chaque débit apparaît dans la page Débits. Le gérant peut aussi en programmer un à la main quand un débit a échoué ou qu'une contribution n'est que partiellement payée : le contributeur est alors prévenu au moins 2 jours avant. On dit « débit » pour les deux moyens ; « prélèvement » ne désigne que le SEPA."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "encaisser-par-stripe"
+    ]
+  },
+  {
+    "slug": "declencheur-d-un-paragraphe-d-avenant",
+    "term": "Déclencheur (d'un paragraphe d'avenant)",
+    "en": "Amendment paragraph trigger",
+    "nature": "concept",
+    "definition": [
+      "Donnée du modèle d'avenant (Montant HT, Date de fin, un champ du contrat…) dont le changement fait apparaître un paragraphe dans l'avenant. Un paragraphe n'entre dans l'avenant d'une souscription que si l'un de ses déclencheurs change pour elle."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "faire-des-avenants-en-masse"
     ]
   },
   {
@@ -466,8 +584,38 @@
       "modifier-un-modele-de-souscription",
       "rediger-le-modele-de-contrat",
       "generer-automatiquement-les-contributions-recurrentes",
-      "modifier-une-souscription"
+      "modifier-une-souscription",
+      "encaisser-par-stripe",
+      "souscrire-seul-a-un-modele-payant"
     ]
+  },
+  {
+    "slug": "delai-de-prevenance",
+    "term": "Délai de prévenance",
+    "en": null,
+    "nature": "parametre",
+    "definition": [
+      "Nombre de jours entre l'envoi de la lettre de révision et la date de révision (30 par défaut).",
+      "La révision apparaît à l'écran Révisions 15 jours avant l'envoi de sa lettre.",
+      "Un changement ne vaut que pour les révisions à venir."
+    ],
+    "values": "1 à 365 jours",
+    "parent": null,
+    "articles": [
+      "reviser-chaque-annee-le-montant"
+    ]
+  },
+  {
+    "slug": "demande-de-souscription",
+    "term": "Demande de souscription",
+    "en": null,
+    "nature": "concept",
+    "definition": [
+      "Ce qu'une personne a saisi sur le lien permanent, tant que ce n'est pas validé (e-mail et/ou paiement). Suivie dans l'écran Demandes de souscription, à part des listes de souscriptions et de contributions, elle devient une souscription à la validation, expire ou est invalidée. À éviter : « souscription en attente »."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": []
   },
   {
     "slug": "designation",
@@ -481,7 +629,8 @@
     "parent": "facture",
     "articles": [
       "facturer-des-contributions",
-      "configurer-la-facturation-automatique"
+      "configurer-la-facturation-automatique",
+      "creer-des-contributions-en-masse"
     ]
   },
   {
@@ -504,7 +653,42 @@
       "contresigner-un-contrat",
       "envoyer-un-contrat-en-signature",
       "ajouter-un-contrat-sans-signature",
-      "rediger-le-modele-de-contrat"
+      "rediger-le-modele-de-contrat",
+      "renouveler-chaque-annee-une-piece-justificative"
+    ]
+  },
+  {
+    "slug": "ecart",
+    "term": "Écart",
+    "en": null,
+    "nature": "concept",
+    "definition": [
+      "La différence entre le montant théorique d'une contribution créée automatiquement et ce qui a été facturé pour elle (son montant, plus ses régularisations d'écart déjà faites).",
+      "Positif : le contributeur doit encore une somme. Négatif : une somme lui est due.",
+      "Il naît surtout d'un avenant dont l'effet remonte avant sa signature, sur une période déjà facturée ou payée, que l'avenant ne régénère jamais.",
+      "Il est recalculé à chaque affichage de la page « Écarts de contributions » : il disparaît dès qu'il est entièrement comblé."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "reperer-et-regulariser-les-ecarts"
+    ]
+  },
+  {
+    "slug": "echeance-d-une-piece",
+    "term": "Échéance d'une pièce",
+    "en": "Document expiry date",
+    "nature": "champ",
+    "definition": [
+      "La date « Valable jusqu'au » d'une pièce annuelle acceptée, saisie par le gérant à l'acceptation (proposée : un an plus tard).",
+      "Inclusive : la pièce est valable tout le jour indiqué et n'est échue que le lendemain.",
+      "Indicateurs sur la souscription : « Bientôt échue » (dernière semaine et jour de l'échéance), « Échue » (à partir du lendemain).",
+      "Le gérant peut la corriger ensuite ; cela redémarre les relances."
+    ],
+    "values": null,
+    "parent": "documents-justificatifs",
+    "articles": [
+      "renouveler-chaque-annee-une-piece-justificative"
     ]
   },
   {
@@ -513,7 +697,7 @@
     "en": null,
     "nature": null,
     "definition": [
-      "Le fichier des factures d'une période pour un fournisseur (logiciel comptable, ex. Pennylane), importé tel quel.",
+      "Le fichier des factures d'une période pour un fournisseur : un logiciel comptable (ex. Pennylane) ou un format standard (le FEC, que lisent la plupart des logiciels comptables), importé tel quel.",
       "Chaque téléchargement est enregistré ; une facture est dite exportée vers un fournisseur dès qu'elle figure dans un de ses exports."
     ],
     "values": null,
@@ -546,7 +730,23 @@
       "consulter-et-filtrer-les-contributions",
       "consulter-la-liste-des-modeles",
       "suivre-le-statut-d-une-facture-electronique",
-      "exporter-les-ventes-vers-la-comptabilite"
+      "exporter-les-ventes-vers-la-comptabilite",
+      "reperer-et-regulariser-les-ecarts"
+    ]
+  },
+  {
+    "slug": "flux-ical",
+    "term": "Flux iCal",
+    "en": null,
+    "nature": "concept",
+    "definition": [
+      "Lien propre à une ressource, à ajouter dans un agenda comme Google Agenda, qui y montre les périodes où la ressource est occupée. Il ne permet pas de réserver. Disponible pour les types de ressources exclusifs ou à capacité."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "gerer-les-types-de-ressources",
+      "rendre-une-ressource-indisponible"
     ]
   },
   {
@@ -564,7 +764,8 @@
       "valider-ou-rejeter-des-documents-justificatifs",
       "definir-les-documents-justificatifs-demandes",
       "modifier-son-compte",
-      "se-connecter"
+      "se-connecter",
+      "renouveler-chaque-annee-une-piece-justificative"
     ]
   },
   {
@@ -580,7 +781,39 @@
     "parent": null,
     "articles": [
       "annuler-une-souscription",
-      "consulter-l-historique-des-versions"
+      "consulter-l-historique-des-versions",
+      "reviser-chaque-annee-le-montant"
+    ]
+  },
+  {
+    "slug": "indice-officiel",
+    "term": "Indice officiel",
+    "en": null,
+    "nature": "concept",
+    "definition": [
+      "La valeur d'une série de l'INSEE sur une période : IRL (indice de référence des loyers), ILC (indice des loyers commerciaux) ou ILAT (indice des loyers des activités tertiaires), tous trois trimestriels.",
+      "La table des indices est commune à toute la plateforme, alimentée chaque jour depuis l'INSEE ; les administrateurs de Cascade peuvent la compléter ou la corriger.",
+      "Une révision n'est calculée que si l'indice de référence et le nouvel indice (la même période un an plus tard) sont publiés. Sinon elle est « en attente d'indice »."
+    ],
+    "values": "IRL, ILC, ILAT",
+    "parent": null,
+    "articles": [
+      "reviser-chaque-annee-le-montant",
+      "ce-que-cascade-fait-chaque-jour"
+    ]
+  },
+  {
+    "slug": "indisponibilite",
+    "term": "Indisponibilité",
+    "en": "Unavailability",
+    "nature": "concept",
+    "definition": [
+      "Une période, avec un début, une fin et un motif facultatif, que le gérant pose sur une ressource depuis sa page : pendant ce temps, la ressource entière (toutes les places d'une ressource à capacité N) ne peut porter aucune souscription, ni créée par le gérant ni demandée par le contributeur en souscription autonome. Elle suit la précision du type de ressources (jours, fin comprise, ou créneau à l'heure, fin exclue). Elle ne se pose pas sur une période déjà occupée par une souscription ni sur une autre indisponibilité. Elle sort la période de ce que la ressource offre, donc des travaux ne font pas baisser le taux d'occupation. Le motif est une note interne, visible des gérants seulement. Sans effet sur un type à disponibilité illimitée ou sur une ressource archivée. À ne pas confondre avec une réservation faite pour un contributeur."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "rendre-une-ressource-indisponible"
     ]
   },
   {
@@ -595,6 +828,50 @@
     "parent": "modele-de-souscription",
     "articles": [
       "creer-un-modele-de-souscription"
+    ]
+  },
+  {
+    "slug": "lettre-de-revision",
+    "term": "Lettre de révision",
+    "en": null,
+    "nature": "concept",
+    "definition": [
+      "Le PDF non modifiable, figé à l'émission, envoyé au contributeur pour lui notifier une révision.",
+      "Il rappelle l'ancien et le nouveau montants (HT et TTC), la date d'effet, l'indice ou le taux appliqué et le plafond éventuel, et précise que rien n'est à signer.",
+      "Elle parle du « montant de votre contribution », jamais du « loyer ». Elle reste consultable dans l'historique, même si la révision est annulée."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "reviser-chaque-annee-le-montant"
+    ]
+  },
+  {
+    "slug": "lien-permanent",
+    "term": "Lien permanent",
+    "en": null,
+    "nature": "concept",
+    "definition": [
+      "Adresse publique propre à un modèle de souscription, que le gérant active, régénère (l'ancien lien cesse de fonctionner) ou désactive. Il n'est actif que si le modèle est compatible. Il ne contient aucun secret personnel : il est fait pour être diffusé. À l'écran : « lien de souscription autonome », sur la carte Souscription autonome du modèle."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "souscrire-seul-a-un-modele-payant"
+    ]
+  },
+  {
+    "slug": "mandat",
+    "term": "Mandat",
+    "en": "Mandate",
+    "nature": "concept",
+    "definition": [
+      "L'autorisation qu'un contributeur donne à Cascade de débiter automatiquement ses contributions, sur un moyen enregistré une fois pour toutes : son IBAN (mandat de prélèvement SEPA) ou sa carte bancaire. Il appartient à l'organisation du contributeur, pas à une souscription : il suit les avenants et survit à la suppression d'une souscription. Un contributeur a au plus un mandat actif par moyen (un nouveau remplace l'ancien) ; un mandat SEPA et une carte peuvent coexister, chacun servant les souscriptions réglées par son moyen. Il s'enregistre depuis un lien reçu par e-mail, valable 30 jours, sans compte. Le gérant peut le révoquer ou le rétablir ; Cascade l'arrête aussi quand la banque ou Stripe y met fin. Pour une carte, ce n'est pas un mandat au sens juridique du SEPA : c'est l'autorisation de débit consentie à l'enregistrement. À ne pas confondre avec la demande de mandat (l'e-mail qui invite à l'enregistrer)."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "encaisser-par-stripe"
     ]
   },
   {
@@ -663,7 +940,8 @@
       "faire-un-avenant",
       "modifier-un-modele-de-souscription",
       "rediger-le-modele-de-contrat",
-      "consulter-l-historique-des-versions"
+      "consulter-l-historique-des-versions",
+      "faire-des-avenants-en-masse"
     ]
   },
   {
@@ -715,7 +993,13 @@
       "facturer-des-contributions",
       "inviter-plusieurs-contributeurs-en-masse",
       "consulter-la-liste-des-modeles",
-      "exporter-les-ventes-vers-la-comptabilite"
+      "exporter-les-ventes-vers-la-comptabilite",
+      "creer-des-contributions-en-masse",
+      "reviser-chaque-annee-le-montant",
+      "renouveler-chaque-annee-une-piece-justificative",
+      "gerer-les-types-de-ressources",
+      "faire-des-avenants-en-masse",
+      "souscrire-seul-a-un-modele-payant"
     ]
   },
   {
@@ -745,7 +1029,8 @@
     "articles": [
       "generer-automatiquement-les-contributions-recurrentes",
       "inviter-plusieurs-contributeurs-en-masse",
-      "consulter-la-liste-des-modeles"
+      "consulter-la-liste-des-modeles",
+      "souscrire-seul-a-un-modele-payant"
     ]
   },
   {
@@ -769,7 +1054,27 @@
       "generer-automatiquement-les-contributions-recurrentes",
       "modifier-une-souscription",
       "inviter-plusieurs-contributeurs-en-masse",
-      "consulter-et-filtrer-les-contributions"
+      "consulter-et-filtrer-les-contributions",
+      "creer-des-contributions-en-masse",
+      "reperer-et-regulariser-les-ecarts",
+      "reviser-chaque-annee-le-montant",
+      "faire-des-avenants-en-masse"
+    ]
+  },
+  {
+    "slug": "montant-theorique",
+    "term": "Montant théorique",
+    "en": null,
+    "nature": "concept",
+    "definition": [
+      "Ce que la génération automatique facturerait aujourd'hui pour la période d'une contribution, avec la version de la souscription en vigueur pour cette période, prorata compris.",
+      "Il vaut 0 € quand plus aucune version ne couvre la période (contrat terminé plus tôt).",
+      "Une version d'avenant pas encore signée n'est pas prise en compte."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "reperer-et-regulariser-les-ecarts"
     ]
   },
   {
@@ -801,7 +1106,8 @@
       "choisir-le-moyen-de-paiement-par-defaut",
       "configurer-la-facturation-automatique",
       "modifier-un-modele-de-souscription",
-      "inviter-plusieurs-contributeurs-en-masse"
+      "inviter-plusieurs-contributeurs-en-masse",
+      "encaisser-par-stripe"
     ]
   },
   {
@@ -854,7 +1160,9 @@
     "articles": [
       "marquer-une-contribution-comme-payee",
       "choisir-le-moyen-de-paiement-par-defaut",
-      "consulter-et-filtrer-les-contributions"
+      "consulter-et-filtrer-les-contributions",
+      "encaisser-par-stripe",
+      "souscrire-seul-a-un-modele-payant"
     ]
   },
   {
@@ -869,7 +1177,40 @@
     "parent": "section-recurrence",
     "articles": [
       "generer-automatiquement-les-contributions-recurrentes",
-      "consulter-la-liste-des-modeles"
+      "consulter-la-liste-des-modeles",
+      "souscrire-seul-a-un-modele-payant"
+    ]
+  },
+  {
+    "slug": "piece-annuelle",
+    "term": "Pièce annuelle",
+    "en": "Annual document",
+    "nature": "parametre",
+    "definition": [
+      "Un document justificatif du modèle de souscription marqué « Annuelle » : il a une échéance, le contributeur est relancé pour le renouveler.",
+      "Les autres documents sont ponctuels : déposés une fois à la signature, sans échéance ni relance.",
+      "N'existe qu'avec le mode d'adhésion Contrat."
+    ],
+    "values": null,
+    "parent": "documents-justificatifs",
+    "articles": [
+      "renouveler-chaque-annee-une-piece-justificative"
+    ]
+  },
+  {
+    "slug": "plafond-de-hausse",
+    "term": "Plafond de hausse",
+    "en": null,
+    "nature": "parametre",
+    "definition": [
+      "La hausse annuelle maximale facultative d'un modèle, valable pour l'indice comme pour le taux fixe.",
+      "Il ne limite jamais une baisse.",
+      "Quand il réduit la hausse, la révision porte le badge « Plafond appliqué »."
+    ],
+    "values": "0,01 % à 100 %",
+    "parent": null,
+    "articles": [
+      "reviser-chaque-annee-le-montant"
     ]
   },
   {
@@ -887,7 +1228,8 @@
     "articles": [
       "generer-automatiquement-les-contributions-recurrentes",
       "inviter-plusieurs-contributeurs-en-masse",
-      "consulter-la-liste-des-modeles"
+      "consulter-la-liste-des-modeles",
+      "souscrire-seul-a-un-modele-payant"
     ]
   },
   {
@@ -905,6 +1247,20 @@
       "creer-une-cascade",
       "modifier-les-reglages-de-la-cascade",
       "facturer-des-contributions"
+    ]
+  },
+  {
+    "slug": "realise-engage",
+    "term": "Réalisé / engagé",
+    "en": null,
+    "nature": "concept",
+    "definition": [
+      "Les deux parts d'une courbe d'occupation : le réalisé est ce qui a déjà été occupé jusqu'à aujourd'hui (trait plein), l'engagé est ce qui est déjà souscrit après aujourd'hui (pointillés). Le mois en cours porte les deux."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "suivre-l-occupation-des-ressources"
     ]
   },
   {
@@ -950,7 +1306,9 @@
     "articles": [
       "generer-automatiquement-les-contributions-recurrentes",
       "ce-que-cascade-fait-chaque-jour",
-      "consulter-la-liste-des-modeles"
+      "consulter-la-liste-des-modeles",
+      "reviser-chaque-annee-le-montant",
+      "souscrire-seul-a-un-modele-payant"
     ]
   },
   {
@@ -966,6 +1324,72 @@
     "parent": null,
     "articles": [
       "exporter-les-ventes-vers-la-comptabilite"
+    ]
+  },
+  {
+    "slug": "regularisation-d-ecart",
+    "term": "Régularisation d'écart",
+    "en": null,
+    "nature": "concept",
+    "definition": [
+      "Une contribution créée à la main, liée à la contribution dont elle comble l'écart : un complément si l'écart est positif, un avoir s'il est négatif.",
+      "Elle n'a ni plafond ni condition d'émission préalable, contrairement à un avoir ordinaire.",
+      "Plusieurs régularisations successives peuvent combler un même écart : l'écart restant diminue à chaque fois."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "reperer-et-regulariser-les-ecarts"
+    ]
+  },
+  {
+    "slug": "renouvellement-d-une-piece",
+    "term": "Renouvellement d'une pièce",
+    "en": "Document renewal",
+    "nature": "concept",
+    "definition": [
+      "Nouveau dépôt, par le contributeur, d'une pièce annuelle bientôt échue, échue ou rejetée, depuis le lien de la dernière relance reçue par e-mail.",
+      "Il passe par la validation du gérant comme un premier dépôt. Accepté, il devient la pièce en vigueur ; rejeté, la pièce précédente reste en vigueur.",
+      "Ne touche jamais au contrat, qui reste signé."
+    ],
+    "values": null,
+    "parent": "documents-justificatifs",
+    "articles": [
+      "renouveler-chaque-annee-une-piece-justificative"
+    ]
+  },
+  {
+    "slug": "ressource",
+    "term": "Ressource",
+    "en": null,
+    "nature": "concept",
+    "definition": [
+      "Un élément précis qu'une souscription peut réserver : une salle, un poste, un bureau. Elle appartient à un type de ressources, porte un titre unique dans ce type et une valeur pour chaque caractéristique du type."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "gerer-les-types-de-ressources",
+      "rendre-une-ressource-indisponible",
+      "suivre-l-occupation-des-ressources",
+      "souscrire-seul-a-un-modele-payant"
+    ]
+  },
+  {
+    "slug": "revision",
+    "term": "Révision",
+    "en": null,
+    "nature": "concept",
+    "definition": [
+      "La mise à jour annuelle du montant d'une souscription récurrente, selon un indice officiel ou un taux fixe, avec un plafond de hausse facultatif.",
+      "Elle crée une nouvelle version de la souscription sans avenant : rien n'est à signer, la version reprend le contrat déjà signé (même numéro) ou les conditions déjà acceptées.",
+      "Elle peut baisser le montant (indice en baisse) et n'est jamais rétroactive. Le gérant peut la reporter, l'abandonner pour l'année, ou l'annuler tant que la nouvelle version n'a pas commencé.",
+      "À éviter : « indexation » (exclut le taux fixe), « augmentation » (peut être une baisse), « avenant de révision » (une révision n'est pas un avenant)."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "reviser-chaque-annee-le-montant"
     ]
   },
   {
@@ -989,7 +1413,9 @@
       "valider-ou-rejeter-des-documents-justificatifs",
       "ajouter-un-contrat-sans-signature",
       "consulter-et-filtrer-les-souscriptions",
-      "modifier-une-souscription"
+      "modifier-une-souscription",
+      "reviser-chaque-annee-le-montant",
+      "souscrire-seul-a-un-modele-payant"
     ]
   },
   {
@@ -1025,7 +1451,43 @@
       "generer-automatiquement-les-contributions-recurrentes",
       "relancer-l-invitation-a-signer",
       "consulter-et-filtrer-les-contributions",
-      "consulter-la-liste-des-modeles"
+      "consulter-la-liste-des-modeles",
+      "creer-des-contributions-en-masse",
+      "reperer-et-regulariser-les-ecarts",
+      "reviser-chaque-annee-le-montant",
+      "renouveler-chaque-annee-une-piece-justificative",
+      "encaisser-par-stripe",
+      "faire-des-avenants-en-masse",
+      "souscrire-seul-a-un-modele-payant"
+    ]
+  },
+  {
+    "slug": "souscription-autonome",
+    "term": "Souscription autonome",
+    "en": null,
+    "nature": "concept",
+    "definition": [
+      "Souscription faite par un contributeur lui-même, depuis le lien permanent d'un modèle de souscription, sans intervention du gérant. Elle passe par une demande de souscription et ne devient une souscription qu'une fois validée (validation de l'e-mail et/ou paiement, selon le montant et si l'adresse est connue)."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "souscrire-seul-a-un-modele-payant"
+    ]
+  },
+  {
+    "slug": "taux-d-occupation",
+    "term": "Taux d'occupation",
+    "en": null,
+    "nature": "concept",
+    "definition": [
+      "Rapport, mois par mois, entre ce qui est occupé par les souscriptions et ce que les ressources offrent. Le temps se compte en heures pour un type de ressources à l'heure, en jours pour un type à la journée. Il peut être pondéré par le nombre de ressources, la capacité ou une surface. Un type illimité n'en a pas."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "rendre-une-ressource-indisponible",
+      "suivre-l-occupation-des-ressources"
     ]
   },
   {
@@ -1060,6 +1522,22 @@
     ]
   },
   {
+    "slug": "type-de-ressources",
+    "term": "Type de ressources",
+    "en": null,
+    "nature": "concept",
+    "definition": [
+      "Famille de ressources que les contributeurs peuvent réserver (salles de réunion, postes de coworking…). Il fixe pour toutes ses ressources le mode de disponibilité (illimitée, exclusive ou capacité N), la précision des réservations (à la journée ou à l'heure), les règles d'usage et les caractéristiques à renseigner."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "gerer-les-types-de-ressources",
+      "rendre-une-ressource-indisponible",
+      "suivre-l-occupation-des-ressources"
+    ]
+  },
+  {
     "slug": "version",
     "term": "Version",
     "en": "Version",
@@ -1077,7 +1555,24 @@
       "faire-un-avenant",
       "configurer-le-modele-d-avenant",
       "consulter-et-filtrer-les-souscriptions",
-      "annuler-une-souscription"
+      "annuler-une-souscription",
+      "reperer-et-regulariser-les-ecarts",
+      "reviser-chaque-annee-le-montant",
+      "faire-des-avenants-en-masse"
+    ]
+  },
+  {
+    "slug": "volume",
+    "term": "Volume",
+    "en": null,
+    "nature": "concept",
+    "definition": [
+      "Quantité occupée sur la période choisie, dans l'unité du type de ressources : heures réservées, jours occupés, places × heures, places × jours, ou m² occupés en moyenne quand on pondère par une surface. C'est la seule mesure d'un type illimité."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "suivre-l-occupation-des-ressources"
     ]
   }
 ]

@@ -6,7 +6,7 @@ order: 1
 actors: ["Gérant"]
 enBref: "Annule une souscription tant que son contrat n'est pas signé par les deux parties : elle est alors supprimée définitivement, avec son contrat."
 where: "Souscriptions › (le contributeur) › Annuler"
-status: valid
+status: review
 needs: ["creer-une-souscription"]
 glossary: ["avenant", "contrat", "contributeur", "historique", "souscription", "version"]
 video: ""
@@ -22,17 +22,17 @@ videoStatus: none
 
 ### 1. Ouvre la souscription
 
-Dans le menu, va dans **Souscriptions**, puis clique sur le nom du contributeur. Tu arrives sur la fiche de sa souscription (la dernière version, s'il y en a plusieurs).
+Dans le menu, va dans **Souscriptions**, puis clique sur le nom du contributeur. Tu arrives sur la fiche de sa souscription, en lecture seule (la dernière version, s'il y en a plusieurs).
 
 ![La liste des souscriptions, avec le nom du contributeur à ouvrir](/aide/annuler-une-souscription/annuler-souscription-01-liste.png)
 
 ### 2. Repère le bouton Annuler
 
-Le bouton rouge **Annuler** est en haut à droite de la fiche. Il annule la version que tu consultes.
+Quand la souscription n'a qu'une version et pas de contrat (l'**Historique** n'est alors pas affiché), le bouton rouge **Annuler** est en haut à droite de la fiche. Il annule cette version. Dès que l'**Historique** est affiché, on annule depuis la ligne de la version concernée (voir plus bas).
 
 ![Le bouton Annuler en haut à droite de la fiche](/aide/annuler-une-souscription/annuler-souscription-02-bouton-fiche.png)
 
-Le bloc **Historique**, en haut de la fiche, propose aussi un bouton **Annuler** sur les versions dont le contrat n'est pas signé, sous réserve des conditions liées aux contributions et aux prélèvements. Il sert à annuler une version précise, par exemple un avenant en cours alors que la version précédente est déjà signée (voir [Consulter l'historique des versions d'une souscription](/aide/souscriptions/consulter-l-historique-des-versions)).
+Le bloc **Historique**, sous la fiche, propose un bouton **Annuler** sur les versions dont le contrat n'est pas signé, sous réserve des conditions liées aux contributions et aux prélèvements. Il sert à annuler une version précise. Sur un avenant pas encore signé, le bouton s'appelle **Retirer l'avenant**, avec dessous « Pas encore signé : vous pouvez retirer l'avenant, le contrat signé continue. » : la fenêtre **Retirer cet avenant ?** rappelle ce qu'il change et précise que le contrat signé continue sans changement ; ses boutons sont **Garder l'avenant** et **Retirer l'avenant**. Tu reviens alors sur la version précédente avec le message « L'avenant a été retiré. Le contrat signé continue. » (voir [Consulter l'historique des versions d'une souscription](/aide/souscriptions/consulter-l-historique-des-versions)).
 
 ![Le bouton Annuler d'une version dans le bloc Historique](/aide/annuler-une-souscription/annuler-souscription-03-bouton-historique.png)
 
@@ -49,7 +49,7 @@ Tu reviens à la liste des souscriptions, avec le message « La souscription a b
 ## Et ensuite ?
 
 - **Ce qui est supprimé** : la version annulée et son contrat. Si c'était la seule version, la souscription disparaît entièrement de la liste. Le contributeur disparaît lui aussi de ta cascade s'il n'a aucune autre souscription chez toi.
-- **S'il y avait d'autres versions** (par exemple un avenant annulé) : les versions précédentes sont conservées et la souscription reste dans la liste.
+- **S'il y avait d'autres versions** (par exemple un avenant retiré) : les versions précédentes sont conservées et la souscription reste dans la liste. Tu reviens sur la version précédente (le message est « La révision a bien été annulée. » pour une révision), et non plus sur la liste.
 - **Contributions** : pour un modèle avec contrat, aucune contribution n'est générée automatiquement avant la signature des deux parties (voir [Ce que Cascade fait chaque jour](/aide/general/ce-que-cascade-fait-chaque-jour)). En adhésion simple, l'annulation reste possible même si des contributions existent : les contributions en attente et leurs paiements non réglés sont supprimés. Elle n'est pas possible si une contribution est facturée, payée ou corrigée par un avoir d'une autre version.
 - **Contributeur** : aucun e-mail ne lui est envoyé pour l'informer de l'annulation. Pense à le prévenir toi-même s'il avait déjà reçu une invitation.
 

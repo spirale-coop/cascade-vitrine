@@ -74,7 +74,23 @@
       "consulter-et-filtrer-les-souscriptions",
       "annuler-une-souscription",
       "relancer-l-invitation-a-signer",
-      "modifier-une-souscription"
+      "modifier-une-souscription",
+      "reperer-et-regulariser-les-ecarts",
+      "reviser-chaque-annee-le-montant",
+      "faire-des-avenants-en-masse"
+    ]
+  },
+  {
+    "slug": "avenant-en-masse",
+    "term": "Bulk amendment",
+    "nature": "concept",
+    "definition": [
+      "The same amendment (new amount and/or new end date) applied in one go to the subscriptions of a single subscription model. Each subscription receives its own amendment, identical to the one that would have been made from the subscription."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "faire-des-avenants-en-masse"
     ]
   },
   {
@@ -98,7 +114,23 @@
       "envoyer-la-facture-par-e-mail",
       "consulter-et-filtrer-les-contributions",
       "suivre-le-statut-d-une-facture-electronique",
-      "exporter-les-ventes-vers-la-comptabilite"
+      "exporter-les-ventes-vers-la-comptabilite",
+      "creer-des-contributions-en-masse",
+      "reperer-et-regulariser-les-ecarts"
+    ]
+  },
+  {
+    "slug": "caracteristique",
+    "term": "Characteristic",
+    "nature": "concept",
+    "definition": [
+      "Information describing the resources of a resource type (floor, area, equipment, number of seats…). It has a label and a type (text, number, selector, yes/no, area, amount), and can be required, shown when choosing the resource, or used as the capacity."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "gerer-les-types-de-ressources",
+      "suivre-l-occupation-des-ressources"
     ]
   },
   {
@@ -201,7 +233,9 @@
     "articles": [
       "connecter-le-compte-stripe",
       "choisir-le-moyen-de-paiement-par-defaut",
-      "modifier-les-reglages-de-la-cascade"
+      "modifier-les-reglages-de-la-cascade",
+      "encaisser-par-stripe",
+      "souscrire-seul-a-un-modele-payant"
     ]
   },
   {
@@ -251,7 +285,9 @@
       "annuler-une-souscription",
       "modifier-une-souscription",
       "inviter-plusieurs-contributeurs-en-masse",
-      "consulter-la-liste-des-modeles"
+      "consulter-la-liste-des-modeles",
+      "reviser-chaque-annee-le-montant",
+      "renouveler-chaque-annee-une-piece-justificative"
     ]
   },
   {
@@ -283,7 +319,14 @@
       "annuler-une-souscription",
       "modifier-une-souscription",
       "facturer-des-contributions",
-      "consulter-et-filtrer-les-contributions"
+      "consulter-et-filtrer-les-contributions",
+      "creer-des-contributions-en-masse",
+      "reperer-et-regulariser-les-ecarts",
+      "reviser-chaque-annee-le-montant",
+      "renouveler-chaque-annee-une-piece-justificative",
+      "encaisser-par-stripe",
+      "faire-des-avenants-en-masse",
+      "souscrire-seul-a-un-modele-payant"
     ]
   },
   {
@@ -314,7 +357,28 @@
       "envoyer-la-facture-par-e-mail",
       "consulter-et-filtrer-les-souscriptions",
       "modifier-une-souscription",
-      "suivre-le-statut-d-une-facture-electronique"
+      "suivre-le-statut-d-une-facture-electronique",
+      "creer-des-contributions-en-masse",
+      "reperer-et-regulariser-les-ecarts",
+      "reviser-chaque-annee-le-montant",
+      "encaisser-par-stripe",
+      "souscrire-seul-a-un-modele-payant"
+    ]
+  },
+  {
+    "slug": "creneau",
+    "term": "Time slot",
+    "nature": "concept",
+    "definition": [
+      "Period booked on a resource of an hourly type, with a start time and an end time. It follows the type's usage rules: slot step, minimum and maximum durations, bookable hours."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "gerer-les-types-de-ressources",
+      "rendre-une-ressource-indisponible",
+      "suivre-l-occupation-des-ressources",
+      "souscrire-seul-a-un-modele-payant"
     ]
   },
   {
@@ -327,7 +391,9 @@
     ],
     "values": "Week, Month, Quarter, Year",
     "parent": "recurrent",
-    "articles": []
+    "articles": [
+      "reviser-chaque-annee-le-montant"
+    ]
   },
   {
     "slug": "date-de-fin",
@@ -350,7 +416,8 @@
       "consulter-l-historique-des-versions",
       "generer-automatiquement-les-contributions-recurrentes",
       "modifier-une-souscription",
-      "inviter-plusieurs-contributeurs-en-masse"
+      "inviter-plusieurs-contributeurs-en-masse",
+      "faire-des-avenants-en-masse"
     ]
   },
   {
@@ -386,7 +453,52 @@
       "consulter-l-historique-des-versions",
       "generer-automatiquement-les-contributions-recurrentes",
       "modifier-une-souscription",
-      "inviter-plusieurs-contributeurs-en-masse"
+      "inviter-plusieurs-contributeurs-en-masse",
+      "creer-des-contributions-en-masse",
+      "reperer-et-regulariser-les-ecarts",
+      "reviser-chaque-annee-le-montant",
+      "faire-des-avenants-en-masse"
+    ]
+  },
+  {
+    "slug": "date-de-revision",
+    "term": "Review date",
+    "nature": "champ",
+    "definition": [
+      "The next review date of a subscription: always the start of a period (according to the model's recurrence).",
+      "It moves to the following year each time a review is applied or dropped.",
+      "Without a review date (or a reference index, in index mode), the subscription is \"to be configured\": no review is calculated or sent."
+    ],
+    "values": "A period start",
+    "parent": null,
+    "articles": [
+      "reviser-chaque-annee-le-montant"
+    ]
+  },
+  {
+    "slug": "debit",
+    "term": "Debit",
+    "nature": "concept",
+    "definition": [
+      "A payment that Cascade triggers itself via Stripe, with no action from the contributor, on the mandate they have registered: SEPA direct debit or card debit. It is created on the date planned for the contribution, Stripe confirms its outcome (in progress, paid, failed, disputed) and each debit appears on the Debits page. The manager can also schedule one by hand when a debit has failed or a contribution is only partially paid: the contributor is then notified at least 2 days in advance. \"Debit\" is used for both methods; \"direct debit\" refers only to SEPA."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "encaisser-par-stripe"
+    ]
+  },
+  {
+    "slug": "declencheur-d-un-paragraphe-d-avenant",
+    "term": "Amendment paragraph trigger",
+    "nature": "concept",
+    "definition": [
+      "Data from the amendment template (Amount excl. VAT, End date, a contract field…) whose change makes a paragraph appear in the amendment. A paragraph is included in a subscription's amendment only if one of its triggers changes for that subscription."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "faire-des-avenants-en-masse"
     ]
   },
   {
@@ -443,8 +555,36 @@
       "modifier-un-modele-de-souscription",
       "rediger-le-modele-de-contrat",
       "generer-automatiquement-les-contributions-recurrentes",
-      "modifier-une-souscription"
+      "modifier-une-souscription",
+      "encaisser-par-stripe",
+      "souscrire-seul-a-un-modele-payant"
     ]
+  },
+  {
+    "slug": "delai-de-prevenance",
+    "term": "Notice period",
+    "nature": "parametre",
+    "definition": [
+      "Number of days between sending the review letter and the review date (30 by default).",
+      "The review appears on the Reviews screen 15 days before its letter is sent.",
+      "A change only applies to upcoming reviews."
+    ],
+    "values": "1 to 365 days",
+    "parent": null,
+    "articles": [
+      "reviser-chaque-annee-le-montant"
+    ]
+  },
+  {
+    "slug": "demande-de-souscription",
+    "term": "Subscription request",
+    "nature": "concept",
+    "definition": [
+      "What a person has entered on the permanent link, as long as it has not been validated (email and/or payment). Tracked on the Subscription requests screen, separately from the subscription and contribution lists, it becomes a subscription once validated, expires or is invalidated. Avoid: \"pending subscription\"."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": []
   },
   {
     "slug": "designation",
@@ -457,7 +597,8 @@
     "parent": "facture",
     "articles": [
       "facturer-des-contributions",
-      "configurer-la-facturation-automatique"
+      "configurer-la-facturation-automatique",
+      "creer-des-contributions-en-masse"
     ]
   },
   {
@@ -479,7 +620,40 @@
       "contresigner-un-contrat",
       "envoyer-un-contrat-en-signature",
       "ajouter-un-contrat-sans-signature",
-      "rediger-le-modele-de-contrat"
+      "rediger-le-modele-de-contrat",
+      "renouveler-chaque-annee-une-piece-justificative"
+    ]
+  },
+  {
+    "slug": "ecart",
+    "term": "Gap",
+    "nature": "concept",
+    "definition": [
+      "The difference between the theoretical amount of an automatically created contribution and what has been invoiced for it (its amount, plus the gap adjustments already made).",
+      "Positive: the contributor still owes an amount. Negative: an amount is owed to them.",
+      "It mostly arises from an amendment whose effect goes back before its signature, on a period already invoiced or paid, which the amendment never regenerates.",
+      "It is recalculated each time the \"Contribution gaps\" page is displayed: it disappears as soon as it is fully closed."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "reperer-et-regulariser-les-ecarts"
+    ]
+  },
+  {
+    "slug": "echeance-d-une-piece",
+    "term": "Document expiry date",
+    "nature": "champ",
+    "definition": [
+      "The \"Valid until\" date of an accepted annual document, entered by the manager on acceptance (suggested: one year later).",
+      "Inclusive: the document is valid for the whole day shown and only expires the next day.",
+      "Indicators on the subscription: \"Expiring soon\" (last week and expiry day), \"Expired\" (from the next day).",
+      "The manager can correct it afterwards; this restarts the reminders."
+    ],
+    "values": null,
+    "parent": "documents-justificatifs",
+    "articles": [
+      "renouveler-chaque-annee-une-piece-justificative"
     ]
   },
   {
@@ -487,7 +661,7 @@
     "term": "Accounting export",
     "nature": null,
     "definition": [
-      "The file of a period's invoices for a provider (accounting software, e.g. Pennylane), imported as is.",
+      "The file of a period's invoices for a provider: accounting software (e.g. Pennylane) or a standard format (the FEC, which most accounting software can read), imported as is.",
       "Each download is recorded; an invoice is said to be exported to a provider as soon as it appears in one of its exports."
     ],
     "values": null,
@@ -519,7 +693,22 @@
       "consulter-et-filtrer-les-contributions",
       "consulter-la-liste-des-modeles",
       "suivre-le-statut-d-une-facture-electronique",
-      "exporter-les-ventes-vers-la-comptabilite"
+      "exporter-les-ventes-vers-la-comptabilite",
+      "reperer-et-regulariser-les-ecarts"
+    ]
+  },
+  {
+    "slug": "flux-ical",
+    "term": "iCal feed",
+    "nature": "concept",
+    "definition": [
+      "Link specific to a resource, to add to a calendar such as Google Calendar, which shows the periods when the resource is occupied. It cannot be used to book. Available for exclusive or capacity resource types."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "gerer-les-types-de-ressources",
+      "rendre-une-ressource-indisponible"
     ]
   },
   {
@@ -536,7 +725,8 @@
       "valider-ou-rejeter-des-documents-justificatifs",
       "definir-les-documents-justificatifs-demandes",
       "modifier-son-compte",
-      "se-connecter"
+      "se-connecter",
+      "renouveler-chaque-annee-une-piece-justificative"
     ]
   },
   {
@@ -551,7 +741,37 @@
     "parent": null,
     "articles": [
       "annuler-une-souscription",
-      "consulter-l-historique-des-versions"
+      "consulter-l-historique-des-versions",
+      "reviser-chaque-annee-le-montant"
+    ]
+  },
+  {
+    "slug": "indice-officiel",
+    "term": "Official index",
+    "nature": "concept",
+    "definition": [
+      "The value of an INSEE series for a period: IRL (rent reference index), ILC (commercial rent index) or ILAT (tertiary activities rent index), all three quarterly.",
+      "The index table is shared across the whole platform and updated every day from INSEE; Cascade administrators can complete or correct it.",
+      "A review is only calculated if the reference index and the new index (the same period one year later) are published. Otherwise it is \"awaiting index\"."
+    ],
+    "values": "IRL, ILC, ILAT",
+    "parent": null,
+    "articles": [
+      "reviser-chaque-annee-le-montant",
+      "ce-que-cascade-fait-chaque-jour"
+    ]
+  },
+  {
+    "slug": "indisponibilite",
+    "term": "Unavailability",
+    "nature": "concept",
+    "definition": [
+      "A period, with a start, an end and an optional reason, that the manager sets on a resource from its page: during that time, the whole resource (all the seats of a resource with capacity N) cannot hold any subscription, whether created by the manager or requested by the contributor through a self-service subscription. It follows the precision of the resource type (days, end included, or hourly slot, end excluded). It cannot be set on a period already occupied by a subscription or on another unavailability. It removes the period from what the resource offers, so works do not lower the occupancy rate. The reason is an internal note, visible to managers only. No effect on a type with unlimited availability or on an archived resource. Not to be confused with a booking made for a contributor."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "rendre-une-ressource-indisponible"
     ]
   },
   {
@@ -565,6 +785,47 @@
     "parent": "modele-de-souscription",
     "articles": [
       "creer-un-modele-de-souscription"
+    ]
+  },
+  {
+    "slug": "lettre-de-revision",
+    "term": "Review letter",
+    "nature": "concept",
+    "definition": [
+      "The non-editable PDF, frozen when issued, sent to the contributor to notify them of a review.",
+      "It states the old and new amounts (excl. and incl. VAT), the effective date, the index or rate applied and any cap, and specifies that nothing needs to be signed.",
+      "It refers to \"the amount of your contribution\", never to \"rent\". It can still be viewed in the history, even if the review is cancelled."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "reviser-chaque-annee-le-montant"
+    ]
+  },
+  {
+    "slug": "lien-permanent",
+    "term": "Permanent link",
+    "nature": "concept",
+    "definition": [
+      "Public address specific to a subscription model, which the manager activates, regenerates (the old link stops working) or deactivates. It is only active if the model is compatible. It contains no personal secret: it is meant to be shared. On screen: \"self-service subscription link\", on the model's Self-service subscription card."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "souscrire-seul-a-un-modele-payant"
+    ]
+  },
+  {
+    "slug": "mandat",
+    "term": "Mandate",
+    "nature": "concept",
+    "definition": [
+      "The authorization a contributor gives Cascade to debit their contributions automatically, using a method registered once and for all: their IBAN (SEPA direct debit mandate) or their bank card. It belongs to the contributor's organization, not to a subscription: it follows amendments and survives the deletion of a subscription. A contributor has at most one active mandate per method (a new one replaces the old one); a SEPA mandate and a card can coexist, each serving the subscriptions paid by its method. It is registered from a link received by email, valid for 30 days, without an account. The manager can revoke or restore it; Cascade also stops it when the bank or Stripe ends it. For a card, it is not a mandate in the legal SEPA sense: it is the debit authorization given at registration. Not to be confused with the mandate request (the email inviting the contributor to register it)."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "encaisser-par-stripe"
     ]
   },
   {
@@ -629,7 +890,8 @@
       "faire-un-avenant",
       "modifier-un-modele-de-souscription",
       "rediger-le-modele-de-contrat",
-      "consulter-l-historique-des-versions"
+      "consulter-l-historique-des-versions",
+      "faire-des-avenants-en-masse"
     ]
   },
   {
@@ -679,7 +941,13 @@
       "facturer-des-contributions",
       "inviter-plusieurs-contributeurs-en-masse",
       "consulter-la-liste-des-modeles",
-      "exporter-les-ventes-vers-la-comptabilite"
+      "exporter-les-ventes-vers-la-comptabilite",
+      "creer-des-contributions-en-masse",
+      "reviser-chaque-annee-le-montant",
+      "renouveler-chaque-annee-une-piece-justificative",
+      "gerer-les-types-de-ressources",
+      "faire-des-avenants-en-masse",
+      "souscrire-seul-a-un-modele-payant"
     ]
   },
   {
@@ -707,7 +975,8 @@
     "articles": [
       "generer-automatiquement-les-contributions-recurrentes",
       "inviter-plusieurs-contributeurs-en-masse",
-      "consulter-la-liste-des-modeles"
+      "consulter-la-liste-des-modeles",
+      "souscrire-seul-a-un-modele-payant"
     ]
   },
   {
@@ -730,7 +999,26 @@
       "generer-automatiquement-les-contributions-recurrentes",
       "modifier-une-souscription",
       "inviter-plusieurs-contributeurs-en-masse",
-      "consulter-et-filtrer-les-contributions"
+      "consulter-et-filtrer-les-contributions",
+      "creer-des-contributions-en-masse",
+      "reperer-et-regulariser-les-ecarts",
+      "reviser-chaque-annee-le-montant",
+      "faire-des-avenants-en-masse"
+    ]
+  },
+  {
+    "slug": "montant-theorique",
+    "term": "Theoretical amount",
+    "nature": "concept",
+    "definition": [
+      "What automatic generation would invoice today for a contribution's period, using the version of the subscription in force for that period, proration included.",
+      "It is €0 when no version covers the period any more (contract ended earlier).",
+      "An amendment version that has not yet been signed is not taken into account."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "reperer-et-regulariser-les-ecarts"
     ]
   },
   {
@@ -760,7 +1048,8 @@
       "choisir-le-moyen-de-paiement-par-defaut",
       "configurer-la-facturation-automatique",
       "modifier-un-modele-de-souscription",
-      "inviter-plusieurs-contributeurs-en-masse"
+      "inviter-plusieurs-contributeurs-en-masse",
+      "encaisser-par-stripe"
     ]
   },
   {
@@ -810,7 +1099,9 @@
     "articles": [
       "marquer-une-contribution-comme-payee",
       "choisir-le-moyen-de-paiement-par-defaut",
-      "consulter-et-filtrer-les-contributions"
+      "consulter-et-filtrer-les-contributions",
+      "encaisser-par-stripe",
+      "souscrire-seul-a-un-modele-payant"
     ]
   },
   {
@@ -824,7 +1115,38 @@
     "parent": "section-recurrence",
     "articles": [
       "generer-automatiquement-les-contributions-recurrentes",
-      "consulter-la-liste-des-modeles"
+      "consulter-la-liste-des-modeles",
+      "souscrire-seul-a-un-modele-payant"
+    ]
+  },
+  {
+    "slug": "piece-annuelle",
+    "term": "Annual document",
+    "nature": "parametre",
+    "definition": [
+      "A supporting document of the subscription model marked \"Annual\": it has an expiry date, and the contributor is reminded to renew it.",
+      "The other documents are one-off: uploaded once at signature, with no expiry date or reminder.",
+      "Only exists with the Contract membership method."
+    ],
+    "values": null,
+    "parent": "documents-justificatifs",
+    "articles": [
+      "renouveler-chaque-annee-une-piece-justificative"
+    ]
+  },
+  {
+    "slug": "plafond-de-hausse",
+    "term": "Increase cap",
+    "nature": "parametre",
+    "definition": [
+      "The optional maximum annual increase of a model, valid for both the index and the fixed rate.",
+      "It never limits a decrease.",
+      "When it reduces the increase, the review carries the \"Cap applied\" badge."
+    ],
+    "values": "0.01% to 100%",
+    "parent": null,
+    "articles": [
+      "reviser-chaque-annee-le-montant"
     ]
   },
   {
@@ -841,7 +1163,8 @@
     "articles": [
       "generer-automatiquement-les-contributions-recurrentes",
       "inviter-plusieurs-contributeurs-en-masse",
-      "consulter-la-liste-des-modeles"
+      "consulter-la-liste-des-modeles",
+      "souscrire-seul-a-un-modele-payant"
     ]
   },
   {
@@ -858,6 +1181,19 @@
       "creer-une-cascade",
       "modifier-les-reglages-de-la-cascade",
       "facturer-des-contributions"
+    ]
+  },
+  {
+    "slug": "realise-engage",
+    "term": "Actual / committed",
+    "nature": "concept",
+    "definition": [
+      "The two parts of an occupancy curve: the actual is what has already been occupied up to today (solid line), the committed is what is already subscribed after today (dotted line). The current month shows both."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "suivre-l-occupation-des-ressources"
     ]
   },
   {
@@ -900,7 +1236,9 @@
     "articles": [
       "generer-automatiquement-les-contributions-recurrentes",
       "ce-que-cascade-fait-chaque-jour",
-      "consulter-la-liste-des-modeles"
+      "consulter-la-liste-des-modeles",
+      "reviser-chaque-annee-le-montant",
+      "souscrire-seul-a-un-modele-payant"
     ]
   },
   {
@@ -915,6 +1253,68 @@
     "parent": null,
     "articles": [
       "exporter-les-ventes-vers-la-comptabilite"
+    ]
+  },
+  {
+    "slug": "regularisation-d-ecart",
+    "term": "Gap adjustment",
+    "nature": "concept",
+    "definition": [
+      "A contribution created by hand, linked to the contribution whose gap it closes: an additional charge if the gap is positive, a credit note if it is negative.",
+      "It has no cap and no prior issuing condition, unlike an ordinary credit note.",
+      "Several successive adjustments can close the same gap: the remaining gap decreases each time."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "reperer-et-regulariser-les-ecarts"
+    ]
+  },
+  {
+    "slug": "renouvellement-d-une-piece",
+    "term": "Document renewal",
+    "nature": "concept",
+    "definition": [
+      "New upload, by the contributor, of an annual document that is about to expire, has expired or was rejected, from the link in the last reminder received by email.",
+      "It goes through the manager's approval like a first upload. If approved, it becomes the document in force; if rejected, the previous document remains in force.",
+      "Never affects the contract, which remains signed."
+    ],
+    "values": null,
+    "parent": "documents-justificatifs",
+    "articles": [
+      "renouveler-chaque-annee-une-piece-justificative"
+    ]
+  },
+  {
+    "slug": "ressource",
+    "term": "Resource",
+    "nature": "concept",
+    "definition": [
+      "A specific item that a subscription can book: a room, a desk, an office. It belongs to a resource type, has a unique title within that type and a value for each characteristic of the type."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "gerer-les-types-de-ressources",
+      "rendre-une-ressource-indisponible",
+      "suivre-l-occupation-des-ressources",
+      "souscrire-seul-a-un-modele-payant"
+    ]
+  },
+  {
+    "slug": "revision",
+    "term": "Review",
+    "nature": "concept",
+    "definition": [
+      "The annual update of the amount of a recurring subscription, based on an official index or a fixed rate, with an optional increase cap.",
+      "It creates a new version of the subscription without an amendment: nothing needs to be signed, and the version reuses the contract already signed (same number) or the conditions already accepted.",
+      "It can lower the amount (falling index) and is never retroactive. The manager can postpone it, drop it for the year, or cancel it as long as the new version has not started.",
+      "Avoid: \"indexation\" (excludes the fixed rate), \"increase\" (it can be a decrease), \"review amendment\" (a review is not an amendment)."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "reviser-chaque-annee-le-montant"
     ]
   },
   {
@@ -937,7 +1337,9 @@
       "valider-ou-rejeter-des-documents-justificatifs",
       "ajouter-un-contrat-sans-signature",
       "consulter-et-filtrer-les-souscriptions",
-      "modifier-une-souscription"
+      "modifier-une-souscription",
+      "reviser-chaque-annee-le-montant",
+      "souscrire-seul-a-un-modele-payant"
     ]
   },
   {
@@ -972,7 +1374,41 @@
       "generer-automatiquement-les-contributions-recurrentes",
       "relancer-l-invitation-a-signer",
       "consulter-et-filtrer-les-contributions",
-      "consulter-la-liste-des-modeles"
+      "consulter-la-liste-des-modeles",
+      "creer-des-contributions-en-masse",
+      "reperer-et-regulariser-les-ecarts",
+      "reviser-chaque-annee-le-montant",
+      "renouveler-chaque-annee-une-piece-justificative",
+      "encaisser-par-stripe",
+      "faire-des-avenants-en-masse",
+      "souscrire-seul-a-un-modele-payant"
+    ]
+  },
+  {
+    "slug": "souscription-autonome",
+    "term": "Self-service subscription",
+    "nature": "concept",
+    "definition": [
+      "Subscription made by a contributor themselves, from the permanent link of a subscription model, without the manager's involvement. It goes through a subscription request and only becomes a subscription once validated (email validation and/or payment, depending on the amount and on whether the address is known)."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "souscrire-seul-a-un-modele-payant"
+    ]
+  },
+  {
+    "slug": "taux-d-occupation",
+    "term": "Occupancy rate",
+    "nature": "concept",
+    "definition": [
+      "Ratio, month by month, between what is occupied by subscriptions and what the resources offer. Time is counted in hours for an hourly resource type and in days for a daily type. It can be weighted by the number of resources, the capacity or an area. An unlimited type has none."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "rendre-une-ressource-indisponible",
+      "suivre-l-occupation-des-ressources"
     ]
   },
   {
@@ -1005,6 +1441,21 @@
     ]
   },
   {
+    "slug": "type-de-ressources",
+    "term": "Resource type",
+    "nature": "concept",
+    "definition": [
+      "Family of resources that contributors can book (meeting rooms, coworking desks…). It sets for all its resources the availability mode (unlimited, exclusive or capacity N), the booking precision (by day or by hour), the usage rules and the characteristics to fill in."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "gerer-les-types-de-ressources",
+      "rendre-une-ressource-indisponible",
+      "suivre-l-occupation-des-ressources"
+    ]
+  },
+  {
     "slug": "version",
     "term": "Version",
     "nature": "concept",
@@ -1021,7 +1472,23 @@
       "faire-un-avenant",
       "configurer-le-modele-d-avenant",
       "consulter-et-filtrer-les-souscriptions",
-      "annuler-une-souscription"
+      "annuler-une-souscription",
+      "reperer-et-regulariser-les-ecarts",
+      "reviser-chaque-annee-le-montant",
+      "faire-des-avenants-en-masse"
+    ]
+  },
+  {
+    "slug": "volume",
+    "term": "Volume",
+    "nature": "concept",
+    "definition": [
+      "Quantity occupied over the chosen period, in the resource type's unit: hours booked, days occupied, seats × hours, seats × days, or average m² occupied when weighting by an area. It is the only measure for an unlimited type."
+    ],
+    "values": null,
+    "parent": null,
+    "articles": [
+      "suivre-l-occupation-des-ressources"
     ]
   }
 ]

@@ -8,6 +8,7 @@ export const AIDE_MODULES: AideModule[] = [
   { slug: 'general', icon: 'i-lucide-compass' },
   { slug: 'cascade-et-organisation', icon: 'i-lucide-building-2' },
   { slug: 'modeles-de-souscription', icon: 'i-lucide-layout-template' },
+  { slug: 'ressources', icon: 'i-lucide-door-open' },
   { slug: 'souscriptions', icon: 'i-lucide-users-round' },
   { slug: 'contrats-et-signature', icon: 'i-lucide-file-signature' },
   { slug: 'documents-justificatifs', icon: 'i-lucide-files' },

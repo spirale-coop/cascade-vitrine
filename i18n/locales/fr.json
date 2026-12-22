@@ -1229,6 +1229,10 @@
         "title": "Modèles de souscription",
         "description": "Définir vos règles : récurrence, montant, facturation, paiement, contrat."
       },
+      "ressources": {
+        "title": "Ressources",
+        "description": "Décrire les salles et espaces à réserver, et suivre leur occupation."
+      },
       "souscriptions": {
         "title": "Souscriptions",
         "description": "Inviter des contributeurs, suivre et modifier leurs souscriptions."

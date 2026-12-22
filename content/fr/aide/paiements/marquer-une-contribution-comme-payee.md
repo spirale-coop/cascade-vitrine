@@ -2,7 +2,7 @@
 title: "Marquer une contribution comme payée"
 module: "Paiements"
 moduleSlug: paiements
-order: 2
+order: 3
 actors: ["Gérant"]
 enBref: "Enregistre sur une contribution un paiement reçu en dehors de l'application : virement, chèque ou espèces. Son statut se met à jour tout seul, payée si tout est réglé, partiellement payée sinon."
 where: "Contributions › ⋮ en bout de ligne › Ajouter un paiement"
