@@ -13,6 +13,46 @@ description: Ce document retrace les évolutions et corrections apportées à l'
 ::
 
 ::page-prose
+## 10 décembre 2026
+
+### Souscription autonome : un lien à partager :changelog-tag{type="feature"}
+
+Vos contributeurs peuvent maintenant souscrire seuls à un modèle gratuit, sans que vous ayez à les inviter. Activez un lien permanent sur le modèle et partagez-le : la personne saisit son adresse e-mail, reçoit un lien de validation, choisit sa structure, et sa souscription démarre aussitôt. Seules les adresses autorisées par l'une de vos structures contributrices peuvent souscrire, et l'écran « Demandes de souscription » vous permet de suivre les demandes en cours.
+
+### Reçu fiscal annuel :changelog-tag{type="feature"}
+
+Pour un don mensuel, plus besoin d'envoyer douze reçus par an : un modèle récurrent peut désormais émettre un seul reçu fiscal annuel par donateur. Envoyé à partir du 10 janvier, il récapitule tous les versements de l'année.
+
+## 9 décembre 2026
+
+### Statut de TVA de votre organisation :changelog-tag{type="feature"}
+
+Franchise en base, activité exonérée ou TVA facturée : indiquez votre statut dans les paramètres de la cascade. Vos factures portent alors automatiquement la bonne mention légale, et la facture électronique en tient compte.
+
+### Moyens de paiement autorisés par modèle :changelog-tag{type="feature"}
+
+Chaque modèle de souscription précise maintenant les moyens de paiement qu'il accepte, en plus de son moyen par défaut. Seuls ceux-là sont proposés sur ses souscriptions.
+
+### Réservation de salles : règles d'usage et ressource dans les contrats :changelog-tag{type="feature"}
+
+Pour un type de ressources réservé à l'heure, fixez le pas des créneaux, les durées minimale et maximale et les plages d'ouverture : un créneau hors règles est refusé. Vos contrats peuvent aussi citer la ressource réservée (titre, surface, étage…), sans champ à remplir à la main.
+
+### Prélèvement sans mandat : la contribution reste en prélèvement :changelog-tag{type="improvement"}
+
+Quand un contributeur n'a pas encore signé son mandat SEPA au moment de la facture, sa contribution ne bascule plus en virement. Elle sera prélevée une fois le mandat signé, après un e-mail qui lui en annonce la date ; en attendant, la liste des contributions signale « Pas de mandat actif ».
+
+### Contrats : les valeurs saisies toujours affichées comme du texte :changelog-tag{type="security"}
+
+Les informations reportées dans un contrat, qu'elles soient saisies par vous ou par le contributeur, sont désormais toujours affichées telles quelles, sans jamais être interprétées comme du code.
+
+### Changement de taux de TVA : paiements attendus recalculés :changelog-tag{type="fix"}
+
+Quand le taux de TVA d'un modèle change, le montant attendu des contributions pas encore facturées est recalculé aussitôt : prélèvements et paiements correspondent au montant de la future facture.
+
+### Modifier une souscription qui démarre en cours de période :changelog-tag{type="fix"}
+
+Une souscription qui démarre en cours de mois se modifie de nouveau sans erreur : sa date de prise d'effet actuelle est conservée.
+
 ## 8 décembre 2026
 
 ### Réservation de salles : une ressource sur chaque souscription :changelog-tag{type="feature"}
@@ -43,7 +83,7 @@ L'écran Exports produit, pour un mois choisi, un fichier Excel des occupants de
 
 ## 6 décembre 2026
 
-### Factures et avoirs émis inaltérables :changelog-tag{type="improvement"}
+### Factures et avoirs émis inaltérables :changelog-tag{type="security"}
 
 Une facture ou un avoir émis ne peut plus être modifié ni supprimé, comme l'exige la réglementation : une erreur se corrige par un avoir, puis une nouvelle facture. Le PDF est figé à l'émission, et le préfixe d'une cascade ne peut plus changer une fois qu'elle a facturé.
 
