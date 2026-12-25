@@ -37,11 +37,43 @@ note: "Montants hors taxes. Chaque membre peut aussi choisir de contribuer à un
 ---
 ::
 
+::pricing-simulator
+---
+headline: Simulateur
+title: "Combien vous coûterait Cascade ?"
+description: "Entrez vos montants : le coût se calcule tout de suite, frais bancaires compris."
+labels:
+  volume: Montant encaissé par an
+  averagePayment: Paiement moyen par contributeur et par mois
+  sepaShare: Part des paiements en prélèvement SEPA
+  currentTitle: Votre solution actuelle
+  currentHint: "Facultatif, pour comparer."
+  currentRate: Taux
+  currentFixed: Prix fixe par an
+  hoursSaved: Temps gagné par contributeur et par mois
+  hoursUnit: h
+  reset: Réinitialiser
+  total: Votre coût annuel avec Cascade
+  ofVolume: du montant encaissé
+  membership: Adhésion
+  contribution: "Contribution à l'usage (1,2 %)"
+  bankFees: Frais bancaires
+  current: Votre solution actuelle
+  cheaper: "de moins par an avec Cascade"
+  dearer: "de plus par an avec Cascade"
+  same: Le même coût avec Cascade
+  timeTitle: Temps de gestion gagné
+  perMonth: par mois
+  timeHint: "Estimation pour environ {count} contributeurs, selon le temps gagné que vous indiquez."
+note: "Montants hors taxes, sur une année pleine, avec un paiement par contributeur et par mois. Les frais bancaires de votre solution actuelle ne comptent que si vous les incluez dans son taux ou son prix fixe."
+---
+::
+
 ::pricing-examples
 ---
 headline: Exemples
-title: "Et pour votre organisation ?"
-description: "Des ordres de grandeur selon le montant encaissé via Cascade sur une année."
+title: "Quelques ordres de grandeur."
+description: "Le coût selon le montant encaissé via Cascade sur une année."
 volumeLabel: Montant encaissé par an
 contributionLabel: Adhésion + contribution
 bankFeesLabel: Frais bancaires

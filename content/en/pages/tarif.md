@@ -37,11 +37,43 @@ note: "Amounts exclude tax. Members can also choose to contribute at a higher ra
 ---
 ::
 
+::pricing-simulator
+---
+headline: Simulator
+title: "What would Cascade cost you?"
+description: "Enter your amounts and see the cost right away, bank fees included."
+labels:
+  volume: Amount collected per year
+  averagePayment: Average payment per contributor per month
+  sepaShare: Share of payments by SEPA direct debit
+  currentTitle: Your current solution
+  currentHint: "Optional, to compare."
+  currentRate: Rate
+  currentFixed: Fixed yearly price
+  hoursSaved: Time saved per contributor per month
+  hoursUnit: h
+  reset: Reset
+  total: Your annual cost with Cascade
+  ofVolume: of the amount collected
+  membership: Membership
+  contribution: "Usage contribution (1.2%)"
+  bankFees: Bank fees
+  current: Your current solution
+  cheaper: "less per year with Cascade"
+  dearer: "more per year with Cascade"
+  same: The same cost with Cascade
+  timeTitle: Admin time saved
+  perMonth: per month
+  timeHint: "Estimate for about {count} contributors, based on the time saved you enter."
+note: "Amounts exclude tax, over a full year, with one payment per contributor per month. Your current solution's bank fees only count if you include them in its rate or fixed price."
+---
+::
+
 ::pricing-examples
 ---
 headline: Examples
-title: "What about your organization?"
-description: "Rough figures based on the amount collected through Cascade over a year."
+title: "Some rough figures."
+description: "The cost based on the amount collected through Cascade over a year."
 volumeLabel: Amount collected per year
 contributionLabel: Membership + contribution
 bankFeesLabel: Bank fees
