@@ -121,6 +121,20 @@ principles:
 ---
 ::
 
+::pricing-target
+---
+headline: 2027 target
+title: "Once the target is reached, the rate goes down for everyone."
+description: "The target covers a small team, its tools and a safety margin. When contributions exceed it, the surplus doesn't become profit: it lowers the rate."
+targetLabel: "The target for 2027"
+targetHint: "It is reached when members together collect about {volume} a year."
+chartLabel: "The rate, based on the amount collected by all members"
+upTo: "Up to {volume}"
+volumes: [30000000, 40000000, 60000000]
+note: "Calculated with a constant target and no other funding. The target is voted again every year."
+---
+::
+
 ::cta
 ---
 title: Want a projection for your organization?

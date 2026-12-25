@@ -121,6 +121,20 @@ principles:
 ---
 ::
 
+::pricing-target
+---
+headline: Objectif 2027
+title: "Une fois l'objectif atteint, le taux baisse pour tout le monde."
+description: "L'objectif couvre une petite équipe, ses outils et une marge de sécurité. Quand les contributions le dépassent, le surplus ne devient pas un profit : il fait baisser le taux."
+targetLabel: "L'objectif pour 2027"
+targetHint: "Il est atteint quand les membres encaissent ensemble environ {volume} par an."
+chartLabel: "Le taux, selon le montant encaissé par l'ensemble des membres"
+upTo: "Jusqu'à {volume}"
+volumes: [30000000, 40000000, 60000000]
+note: "Calcul à objectif constant et sans autre financement. L'objectif est revoté chaque année."
+---
+::
+
 ::cta
 ---
 title: Une projection pour votre organisation ?

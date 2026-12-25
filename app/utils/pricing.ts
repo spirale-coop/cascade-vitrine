@@ -6,7 +6,14 @@ export const PRICING = {
   /** Stripe fees, passed on at cost. */
   sepaFee: 0.35,
   cardRate: 0.015,
-  cardFee: 0.25
+  cardFee: 0.25,
+  /** Yearly target voted by the members, in euros. */
+  target: 304000
+}
+
+/** The target spread over what all members collect, never above the capped rate. */
+export function rateForVolume(volume: number) {
+  return volume > 0 ? Math.min(PRICING.rate, PRICING.target / volume) : PRICING.rate
 }
 
 export interface PricingInput {
