@@ -17,6 +17,7 @@ const colorModeTooltip = computed(() => colorMode.value === 'dark' ? t('nav.ligh
 const links = computed(() => [
   { label: t('nav.pourQui'), to: localePath('/pour-qui') },
   { label: t('nav.fonctionnalites'), to: localePath('/fonctionnalites') },
+  { label: t('nav.tarif'), to: localePath('/tarif') },
   { label: t('nav.contributionAdaptative'), to: localePath('/contribution-adaptative') },
   { label: t('nav.manifeste'), to: localePath('/manifeste') },
   { label: t('nav.laFederation'), to: localePath('/la-federation') }
@@ -28,6 +29,7 @@ const footerColumns = computed(() => [
     links: [
       { label: t('nav.pourQui'), to: localePath('/pour-qui') },
       { label: t('nav.fonctionnalites'), to: localePath('/fonctionnalites') },
+      { label: t('nav.tarif'), to: localePath('/tarif') },
       { label: t('nav.contributionAdaptative'), to: localePath('/contribution-adaptative') }
     ]
   },
@@ -68,7 +70,17 @@ const otherLocalePath = computed(() => {
 
 <template>
   <div>
-    <UHeader :to="localePath('/')" :ui="{ container: 'max-w-none' }">
+    <!-- The full menu needs more than Nuxt UI's `lg` (1024px): keep the burger menu until `xl`. -->
+    <UHeader
+      :to="localePath('/')"
+      :ui="{
+        container: 'max-w-none',
+        center: 'lg:hidden xl:flex',
+        toggle: 'lg:inline-flex xl:hidden',
+        content: 'lg:flex xl:hidden',
+        overlay: 'lg:block xl:hidden'
+      }"
+    >
       <template #title>
         <AppLogo />
       </template>
