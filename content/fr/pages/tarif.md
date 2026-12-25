@@ -13,7 +13,7 @@ backLabel: Retour
 
 ::pricing
 ---
-headline: Tarif proposé pour 2027
+headline: Tarif 2027
 title: "Un tarif qui appartient à celles et ceux qui le paient."
 description: "Les organisations qui utilisent Cascade en sont membres. Chaque année, elles votent ensemble l'objectif à financer. Trois règles, les mêmes pour tout le monde."
 rules:

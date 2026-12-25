@@ -13,7 +13,7 @@ backLabel: Back
 
 ::pricing
 ---
-headline: Proposed pricing for 2027
+headline: 2027 pricing
 title: "Pricing that belongs to the people who pay it."
 description: "The organizations that use Cascade are its members. Every year, they vote together on the target to fund. Three rules, the same for everyone."
 rules:
